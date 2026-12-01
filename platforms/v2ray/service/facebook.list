@@ -547,14 +547,3 @@ domain:wwwmfacebook.com
 domain:yogalayout.com
 domain:zuckerberg.com
 domain:zuckerberg.net
-
-# ── Rabbit-Spec（9 条）──
-full:fbcdn-a.akamaihd.net
-domain:analytics.facebook.com
-domain:developers.facebook.com
-domain:fb.gg
-domain:fb.watch
-domain:fbwat.ch
-domain:fna.fbcdn.net
-domain:pixel.facebook.com
-domain:tfbnw.net

@@ -182,9 +182,6 @@ domain:youtubemobilesupport.com
 domain:yt.be
 domain:ytimg.com
 
-# ── Rabbit-Spec（5 条）──
+# ── Rabbit-Spec（2 条）──
 full:youtubei.googleapis.com
 full:yt3.ggpht.com
-full:yt3.googleusercontent.com
-domain:ads.youtube.com
-domain:yt3.ggpht.com

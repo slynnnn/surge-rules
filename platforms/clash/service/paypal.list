@@ -248,6 +248,3 @@ DOMAIN-SUFFIX,xoom.io
 DOMAIN-SUFFIX,xoom.net.cn
 DOMAIN-SUFFIX,xoom.us
 DOMAIN-SUFFIX,xoomcom.com
-
-# ── Rabbit-Spec（1 条）──
-DOMAIN,venmo.s3.amazonaws.com

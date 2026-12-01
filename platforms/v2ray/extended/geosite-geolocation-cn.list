@@ -1,6 +1,6 @@
 # v2ray/extended/geosite-geolocation-cn.list — geosite 源格式（domain:/full:/keyword:/regexp:），由 surge-rules 自动转换
 
-# ── 默认（5458 条）──
+# ── 默认（5461 条）──
 full:ai.zhaomi.cn
 full:api.blipsandchitz.me
 full:app.moegirl.org.cn
@@ -103,8 +103,6 @@ domain:123860.com
 domain:123912.com
 domain:123952.com
 domain:123957.com
-domain:123juzi.com
-domain:123juzi.net
 domain:123pan.cn
 domain:123pan.com
 domain:123panpay.com
@@ -1005,6 +1003,9 @@ domain:chaoxingv.com
 domain:chashebao.com
 domain:chat.top
 domain:chatglm.cn
+domain:chatterfly.cn
+domain:chatterfly.tencent.com
+domain:chatterflycdn.com
 domain:chaz.fun
 domain:chazhengla.com
 domain:chazidian.com
@@ -2033,6 +2034,7 @@ domain:gitcode.com
 domain:gitcode.net
 domain:gitee.com
 domain:gitee.io
+domain:giteeusercontent.com
 domain:gitv.cn
 domain:gitv.tv
 domain:gjgbdszt.cn
@@ -4802,6 +4804,7 @@ domain:woodo.cn
 domain:wooyun.org
 domain:woozooo.com
 domain:workbuddy.cn
+domain:workbuddy.host
 domain:workercn.cn
 domain:worktile.com
 domain:worldofship.cn

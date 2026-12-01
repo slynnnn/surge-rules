@@ -1,5 +1,5 @@
 # service/spotify.list — 按服务细分类（四源合并去重）
-# 规则数：43
+# 规则数：33
 # 由 scripts/build.py 生成，勿手改；改源请改 build.py
 
 # ── blackmatrix7（31 条）──
@@ -35,16 +35,6 @@ IP-CIDR,35.186.224.47/32
 PROCESS-NAME,com.spotify.music
 USER-AGENT,Spotify*
 
-# ── Rabbit-Spec（12 条）──
-DOMAIN,adeventtracker.spotify.com
-DOMAIN,adstudio-assets.scdn.co
-DOMAIN,audio-ak-spotify-com.akamaized.net
-DOMAIN,bloodhound.spotify.com
-DOMAIN,heads4-ak-spotify-com.akamaized.net
+# ── Rabbit-Spec（2 条）──
 DOMAIN-KEYWORD,-spotify-
-DOMAIN-KEYWORD,-spotify-com
 DOMAIN-KEYWORD,spotify.com
-DOMAIN-SUFFIX,lifeatspotify.com
-DOMAIN-SUFFIX,spotify.com.edgesuite.net
-DOMAIN-SUFFIX,spotify.link
-DOMAIN-SUFFIX,spotifyforvendors.com

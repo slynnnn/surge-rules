@@ -1,7 +1,6 @@
 # quantumultx/company/meta.list — 由 surge-rules 自动转换（源：rules/company/meta.list）
 
-# ── facebook（592 条）──
-HOST,fbcdn-a.akamaihd.net,Meta
+# ── facebook（579 条）──
 HOST-KEYWORD,facebook,Meta
 HOST-KEYWORD,fbcdn,Meta
 HOST-SUFFIX,aboutfacebook.com,Meta
@@ -14,7 +13,6 @@ HOST-SUFFIX,acheter-followers-instagram.com,Meta
 HOST-SUFFIX,acheterdesfollowersinstagram.com,Meta
 HOST-SUFFIX,acheterfollowersinstagram.com,Meta
 HOST-SUFFIX,advancediddetection.com,Meta
-HOST-SUFFIX,analytics.facebook.com,Meta
 HOST-SUFFIX,askfacebook.net,Meta
 HOST-SUFFIX,askfacebook.org,Meta
 HOST-SUFFIX,atdmt2.com,Meta
@@ -39,7 +37,6 @@ HOST-SUFFIX,como-hackearfacebook.com,Meta
 HOST-SUFFIX,componentkit.org,Meta
 HOST-SUFFIX,crowdtangle.com,Meta
 HOST-SUFFIX,dacebook.com,Meta
-HOST-SUFFIX,developers.facebook.com,Meta
 HOST-SUFFIX,dlfacebook.com,Meta
 HOST-SUFFIX,dotfacebook.com,Meta
 HOST-SUFFIX,dotfacebook.net,Meta
@@ -300,9 +297,7 @@ HOST-SUFFIX,favebook.com,Meta
 HOST-SUFFIX,faycbok.com,Meta
 HOST-SUFFIX,fb.careers,Meta
 HOST-SUFFIX,fb.com,Meta
-HOST-SUFFIX,fb.gg,Meta
 HOST-SUFFIX,fb.me,Meta
-HOST-SUFFIX,fb.watch,Meta
 HOST-SUFFIX,fbacebook.com,Meta
 HOST-SUFFIX,fbaddins.com,Meta
 HOST-SUFFIX,fbbmarket.com,Meta
@@ -331,7 +326,6 @@ HOST-SUFFIX,fbthirdpartypixel.com,Meta
 HOST-SUFFIX,fbthirdpartypixel.net,Meta
 HOST-SUFFIX,fbthirdpartypixel.org,Meta
 HOST-SUFFIX,fburl.com,Meta
-HOST-SUFFIX,fbwat.ch,Meta
 HOST-SUFFIX,fbworkmail.com,Meta
 HOST-SUFFIX,fcacebook.com,Meta
 HOST-SUFFIX,fcaebook.com,Meta
@@ -361,7 +355,6 @@ HOST-SUFFIX,flow.dev,Meta
 HOST-SUFFIX,flow.org,Meta
 HOST-SUFFIX,flowtype.org,Meta
 HOST-SUFFIX,fmcebook.com,Meta
-HOST-SUFFIX,fna.fbcdn.net,Meta
 HOST-SUFFIX,fnacebook.com,Meta
 HOST-SUFFIX,fosebook.com,Meta
 HOST-SUFFIX,fpacebook.com,Meta
@@ -507,7 +500,6 @@ HOST-SUFFIX,opencreate.org,Meta
 HOST-SUFFIX,opengraphprotocol.com,Meta
 HOST-SUFFIX,opengraphprotocol.org,Meta
 HOST-SUFFIX,parse.com,Meta
-HOST-SUFFIX,pixel.facebook.com,Meta
 HOST-SUFFIX,powersunitedvr.com,Meta
 HOST-SUFFIX,pyrobot.org,Meta
 HOST-SUFFIX,reachtheworldonfacebook.com,Meta
@@ -524,7 +516,6 @@ HOST-SUFFIX,sportsfacebook.com,Meta
 HOST-SUFFIX,sportstream.com,Meta
 HOST-SUFFIX,supportfacebook.com,Meta
 HOST-SUFFIX,terragraph.com,Meta
-HOST-SUFFIX,tfbnw.net,Meta
 HOST-SUFFIX,thefacebook.com,Meta
 HOST-SUFFIX,thefacebook.net,Meta
 HOST-SUFFIX,thefind.com,Meta
@@ -567,14 +558,10 @@ IP-CIDR,108.177.8.0/21,Meta
 IP-CIDR,119.235.224.0/24,Meta
 IP-CIDR,119.235.232.0/24,Meta
 IP-CIDR,119.235.236.0/23,Meta
-IP-CIDR,119.235.236.0/24,Meta
-IP-CIDR,119.235.237.0/24,Meta
 IP-CIDR,129.134.0.0/17,Meta
 IP-CIDR,157.240.0.0/17,Meta
 IP-CIDR,169.45.248.118/32,Meta
 IP-CIDR,173.252.64.0/18,Meta
-IP-CIDR,173.252.64.0/19,Meta
-IP-CIDR,173.252.96.0/19,Meta
 IP-CIDR,179.60.192.0/22,Meta
 IP-CIDR,185.60.216.0/22,Meta
 IP-CIDR,204.15.20.0/22,Meta

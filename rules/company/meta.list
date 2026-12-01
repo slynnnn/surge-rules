@@ -1,9 +1,8 @@
 # company/meta.list — 按企业细分类（旗下服务打包）
-# 规则数：617
+# 规则数：604
 # 由 scripts/build.py 生成，勿手改；改源请改 build.py
 
-# ── facebook（593 条）──
-DOMAIN,fbcdn-a.akamaihd.net
+# ── facebook（580 条）──
 DOMAIN-KEYWORD,facebook
 DOMAIN-KEYWORD,fbcdn
 DOMAIN-SUFFIX,aboutfacebook.com
@@ -16,7 +15,6 @@ DOMAIN-SUFFIX,acheter-followers-instagram.com
 DOMAIN-SUFFIX,acheterdesfollowersinstagram.com
 DOMAIN-SUFFIX,acheterfollowersinstagram.com
 DOMAIN-SUFFIX,advancediddetection.com
-DOMAIN-SUFFIX,analytics.facebook.com
 DOMAIN-SUFFIX,askfacebook.net
 DOMAIN-SUFFIX,askfacebook.org
 DOMAIN-SUFFIX,atdmt2.com
@@ -41,7 +39,6 @@ DOMAIN-SUFFIX,como-hackearfacebook.com
 DOMAIN-SUFFIX,componentkit.org
 DOMAIN-SUFFIX,crowdtangle.com
 DOMAIN-SUFFIX,dacebook.com
-DOMAIN-SUFFIX,developers.facebook.com
 DOMAIN-SUFFIX,dlfacebook.com
 DOMAIN-SUFFIX,dotfacebook.com
 DOMAIN-SUFFIX,dotfacebook.net
@@ -302,9 +299,7 @@ DOMAIN-SUFFIX,favebook.com
 DOMAIN-SUFFIX,faycbok.com
 DOMAIN-SUFFIX,fb.careers
 DOMAIN-SUFFIX,fb.com
-DOMAIN-SUFFIX,fb.gg
 DOMAIN-SUFFIX,fb.me
-DOMAIN-SUFFIX,fb.watch
 DOMAIN-SUFFIX,fbacebook.com
 DOMAIN-SUFFIX,fbaddins.com
 DOMAIN-SUFFIX,fbbmarket.com
@@ -333,7 +328,6 @@ DOMAIN-SUFFIX,fbthirdpartypixel.com
 DOMAIN-SUFFIX,fbthirdpartypixel.net
 DOMAIN-SUFFIX,fbthirdpartypixel.org
 DOMAIN-SUFFIX,fburl.com
-DOMAIN-SUFFIX,fbwat.ch
 DOMAIN-SUFFIX,fbworkmail.com
 DOMAIN-SUFFIX,fcacebook.com
 DOMAIN-SUFFIX,fcaebook.com
@@ -363,7 +357,6 @@ DOMAIN-SUFFIX,flow.dev
 DOMAIN-SUFFIX,flow.org
 DOMAIN-SUFFIX,flowtype.org
 DOMAIN-SUFFIX,fmcebook.com
-DOMAIN-SUFFIX,fna.fbcdn.net
 DOMAIN-SUFFIX,fnacebook.com
 DOMAIN-SUFFIX,fosebook.com
 DOMAIN-SUFFIX,fpacebook.com
@@ -509,7 +502,6 @@ DOMAIN-SUFFIX,opencreate.org
 DOMAIN-SUFFIX,opengraphprotocol.com
 DOMAIN-SUFFIX,opengraphprotocol.org
 DOMAIN-SUFFIX,parse.com
-DOMAIN-SUFFIX,pixel.facebook.com
 DOMAIN-SUFFIX,powersunitedvr.com
 DOMAIN-SUFFIX,pyrobot.org
 DOMAIN-SUFFIX,reachtheworldonfacebook.com
@@ -526,7 +518,6 @@ DOMAIN-SUFFIX,sportsfacebook.com
 DOMAIN-SUFFIX,sportstream.com
 DOMAIN-SUFFIX,supportfacebook.com
 DOMAIN-SUFFIX,terragraph.com
-DOMAIN-SUFFIX,tfbnw.net
 DOMAIN-SUFFIX,thefacebook.com
 DOMAIN-SUFFIX,thefacebook.net
 DOMAIN-SUFFIX,thefind.com
@@ -570,14 +561,10 @@ IP-CIDR,108.177.8.0/21
 IP-CIDR,119.235.224.0/24
 IP-CIDR,119.235.232.0/24
 IP-CIDR,119.235.236.0/23
-IP-CIDR,119.235.236.0/24
-IP-CIDR,119.235.237.0/24
 IP-CIDR,129.134.0.0/17
 IP-CIDR,157.240.0.0/17
 IP-CIDR,169.45.248.118/32
 IP-CIDR,173.252.64.0/18
-IP-CIDR,173.252.64.0/19
-IP-CIDR,173.252.96.0/19
 IP-CIDR,179.60.192.0/22
 IP-CIDR,185.60.216.0/22
 IP-CIDR,204.15.20.0/22

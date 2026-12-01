@@ -129,11 +129,6 @@ USER-AGENT,Bilibili*,Bilibili
 USER-AGENT,bili*,Bilibili
 USER-AGENT,bili-inter*,Bilibili
 
-# ── Rabbit-Spec（7 条）──
+# ── Rabbit-Spec（2 条）──
 HOST,apiintl.biliapi.net,Bilibili
 HOST,upos-hz-mirrorakam.akamaized.net,Bilibili
-HOST-SUFFIX,bilicomic.com,Bilibili
-HOST-SUFFIX,huasheng.cn,Bilibili
-HOST-SUFFIX,maoer.com,Bilibili
-HOST-SUFFIX,missevan.com,Bilibili
-HOST-SUFFIX,updream.cn,Bilibili

@@ -1,7 +1,8 @@
 # quantumultx/merged/social.list — 由 surge-rules 自动转换（源：rules/merged/social.list）
 
-# ── Telegram（47 条）──
+# ── Telegram（48 条）──
 HOST,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe,Social
+HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,Social
 HOST,api.imem.app,Social
 HOST,api.swiftgram.app,Social
 HOST-KEYWORD,nicegram,Social
@@ -84,8 +85,7 @@ IP-CIDR,202.160.128.0/22,Social
 IP-CIDR,209.237.192.0/19,Social
 IP-CIDR,69.195.160.0/19,Social
 
-# ── Facebook（592 条）──
-HOST,fbcdn-a.akamaihd.net,Social
+# ── Facebook（579 条）──
 HOST-KEYWORD,facebook,Social
 HOST-KEYWORD,fbcdn,Social
 HOST-SUFFIX,aboutfacebook.com,Social
@@ -98,7 +98,6 @@ HOST-SUFFIX,acheter-followers-instagram.com,Social
 HOST-SUFFIX,acheterdesfollowersinstagram.com,Social
 HOST-SUFFIX,acheterfollowersinstagram.com,Social
 HOST-SUFFIX,advancediddetection.com,Social
-HOST-SUFFIX,analytics.facebook.com,Social
 HOST-SUFFIX,askfacebook.net,Social
 HOST-SUFFIX,askfacebook.org,Social
 HOST-SUFFIX,atdmt2.com,Social
@@ -123,7 +122,6 @@ HOST-SUFFIX,como-hackearfacebook.com,Social
 HOST-SUFFIX,componentkit.org,Social
 HOST-SUFFIX,crowdtangle.com,Social
 HOST-SUFFIX,dacebook.com,Social
-HOST-SUFFIX,developers.facebook.com,Social
 HOST-SUFFIX,dlfacebook.com,Social
 HOST-SUFFIX,dotfacebook.com,Social
 HOST-SUFFIX,dotfacebook.net,Social
@@ -384,9 +382,7 @@ HOST-SUFFIX,favebook.com,Social
 HOST-SUFFIX,faycbok.com,Social
 HOST-SUFFIX,fb.careers,Social
 HOST-SUFFIX,fb.com,Social
-HOST-SUFFIX,fb.gg,Social
 HOST-SUFFIX,fb.me,Social
-HOST-SUFFIX,fb.watch,Social
 HOST-SUFFIX,fbacebook.com,Social
 HOST-SUFFIX,fbaddins.com,Social
 HOST-SUFFIX,fbbmarket.com,Social
@@ -415,7 +411,6 @@ HOST-SUFFIX,fbthirdpartypixel.com,Social
 HOST-SUFFIX,fbthirdpartypixel.net,Social
 HOST-SUFFIX,fbthirdpartypixel.org,Social
 HOST-SUFFIX,fburl.com,Social
-HOST-SUFFIX,fbwat.ch,Social
 HOST-SUFFIX,fbworkmail.com,Social
 HOST-SUFFIX,fcacebook.com,Social
 HOST-SUFFIX,fcaebook.com,Social
@@ -445,7 +440,6 @@ HOST-SUFFIX,flow.dev,Social
 HOST-SUFFIX,flow.org,Social
 HOST-SUFFIX,flowtype.org,Social
 HOST-SUFFIX,fmcebook.com,Social
-HOST-SUFFIX,fna.fbcdn.net,Social
 HOST-SUFFIX,fnacebook.com,Social
 HOST-SUFFIX,fosebook.com,Social
 HOST-SUFFIX,fpacebook.com,Social
@@ -591,7 +585,6 @@ HOST-SUFFIX,opencreate.org,Social
 HOST-SUFFIX,opengraphprotocol.com,Social
 HOST-SUFFIX,opengraphprotocol.org,Social
 HOST-SUFFIX,parse.com,Social
-HOST-SUFFIX,pixel.facebook.com,Social
 HOST-SUFFIX,powersunitedvr.com,Social
 HOST-SUFFIX,pyrobot.org,Social
 HOST-SUFFIX,reachtheworldonfacebook.com,Social
@@ -608,7 +601,6 @@ HOST-SUFFIX,sportsfacebook.com,Social
 HOST-SUFFIX,sportstream.com,Social
 HOST-SUFFIX,supportfacebook.com,Social
 HOST-SUFFIX,terragraph.com,Social
-HOST-SUFFIX,tfbnw.net,Social
 HOST-SUFFIX,thefacebook.com,Social
 HOST-SUFFIX,thefacebook.net,Social
 HOST-SUFFIX,thefind.com,Social
@@ -651,14 +643,10 @@ IP-CIDR,108.177.8.0/21,Social
 IP-CIDR,119.235.224.0/24,Social
 IP-CIDR,119.235.232.0/24,Social
 IP-CIDR,119.235.236.0/23,Social
-IP-CIDR,119.235.236.0/24,Social
-IP-CIDR,119.235.237.0/24,Social
 IP-CIDR,129.134.0.0/17,Social
 IP-CIDR,157.240.0.0/17,Social
 IP-CIDR,169.45.248.118/32,Social
 IP-CIDR,173.252.64.0/18,Social
-IP-CIDR,173.252.64.0/19,Social
-IP-CIDR,173.252.96.0/19,Social
 IP-CIDR,179.60.192.0/22,Social
 IP-CIDR,185.60.216.0/22,Social
 IP-CIDR,204.15.20.0/22,Social

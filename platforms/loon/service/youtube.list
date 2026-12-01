@@ -192,9 +192,6 @@ USER-AGENT,YouTubeMusic*
 USER-AGENT,com.google.ios.youtube*
 USER-AGENT,com.google.ios.youtubemusic*
 
-# ── Rabbit-Spec（5 条）──
+# ── Rabbit-Spec（2 条）──
 DOMAIN,youtubei.googleapis.com
 DOMAIN,yt3.ggpht.com
-DOMAIN,yt3.googleusercontent.com
-DOMAIN-SUFFIX,ads.youtube.com
-DOMAIN-SUFFIX,yt3.ggpht.com

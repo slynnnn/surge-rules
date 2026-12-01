@@ -1,6 +1,7 @@
 # quantumultx/extended/geosite-microsoft.list — 由 surge-rules 自动转换（源：rules/extended/geosite-microsoft.list）
 
-# ── 默认（760 条）──
+# ── 默认（761 条）──
+HOST,aurora-customization-usw2.lithium.com,Geosite-microsoft
 HOST,az764295.vo.msecnd.net,Geosite-microsoft
 HOST,azure.microsoft.com,Geosite-microsoft
 HOST,azuremarketplace.microsoft.com,Geosite-microsoft

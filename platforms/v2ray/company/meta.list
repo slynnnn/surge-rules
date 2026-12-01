@@ -1,7 +1,6 @@
 # v2ray/company/meta.list — geosite 源格式（domain:/full:/keyword:/regexp:），由 surge-rules 自动转换
 
-# ── facebook（555 条）──
-full:fbcdn-a.akamaihd.net
+# ── facebook（546 条）──
 keyword:facebook
 keyword:fbcdn
 domain:aboutfacebook.com
@@ -14,7 +13,6 @@ domain:acheter-followers-instagram.com
 domain:acheterdesfollowersinstagram.com
 domain:acheterfollowersinstagram.com
 domain:advancediddetection.com
-domain:analytics.facebook.com
 domain:askfacebook.net
 domain:askfacebook.org
 domain:atdmt2.com
@@ -39,7 +37,6 @@ domain:como-hackearfacebook.com
 domain:componentkit.org
 domain:crowdtangle.com
 domain:dacebook.com
-domain:developers.facebook.com
 domain:dlfacebook.com
 domain:dotfacebook.com
 domain:dotfacebook.net
@@ -300,9 +297,7 @@ domain:favebook.com
 domain:faycbok.com
 domain:fb.careers
 domain:fb.com
-domain:fb.gg
 domain:fb.me
-domain:fb.watch
 domain:fbacebook.com
 domain:fbaddins.com
 domain:fbbmarket.com
@@ -331,7 +326,6 @@ domain:fbthirdpartypixel.com
 domain:fbthirdpartypixel.net
 domain:fbthirdpartypixel.org
 domain:fburl.com
-domain:fbwat.ch
 domain:fbworkmail.com
 domain:fcacebook.com
 domain:fcaebook.com
@@ -361,7 +355,6 @@ domain:flow.dev
 domain:flow.org
 domain:flowtype.org
 domain:fmcebook.com
-domain:fna.fbcdn.net
 domain:fnacebook.com
 domain:fosebook.com
 domain:fpacebook.com
@@ -507,7 +500,6 @@ domain:opencreate.org
 domain:opengraphprotocol.com
 domain:opengraphprotocol.org
 domain:parse.com
-domain:pixel.facebook.com
 domain:powersunitedvr.com
 domain:pyrobot.org
 domain:reachtheworldonfacebook.com
@@ -524,7 +516,6 @@ domain:sportsfacebook.com
 domain:sportstream.com
 domain:supportfacebook.com
 domain:terragraph.com
-domain:tfbnw.net
 domain:thefacebook.com
 domain:thefacebook.net
 domain:thefind.com

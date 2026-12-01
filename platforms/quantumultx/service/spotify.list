@@ -32,16 +32,6 @@ IP-CIDR,104.154.127.126/32,Spotify
 IP-CIDR,35.186.224.47/32,Spotify
 USER-AGENT,Spotify*,Spotify
 
-# ── Rabbit-Spec（12 条）──
-HOST,adeventtracker.spotify.com,Spotify
-HOST,adstudio-assets.scdn.co,Spotify
-HOST,audio-ak-spotify-com.akamaized.net,Spotify
-HOST,bloodhound.spotify.com,Spotify
-HOST,heads4-ak-spotify-com.akamaized.net,Spotify
+# ── Rabbit-Spec（2 条）──
 HOST-KEYWORD,-spotify-,Spotify
-HOST-KEYWORD,-spotify-com,Spotify
 HOST-KEYWORD,spotify.com,Spotify
-HOST-SUFFIX,lifeatspotify.com,Spotify
-HOST-SUFFIX,spotify.com.edgesuite.net,Spotify
-HOST-SUFFIX,spotify.link,Spotify
-HOST-SUFFIX,spotifyforvendors.com,Spotify

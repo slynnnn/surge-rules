@@ -1,6 +1,6 @@
 # quantumultx/extended/gfwlist.list — 由 surge-rules 自动转换（源：rules/extended/gfwlist.txt）
 
-# ── 域名集（4409 条）──
+# ── 域名集（4412 条）──
 HOST,000webhost.com,Gfwlist
 HOST,0rz.tw,Gfwlist
 HOST,1-apple.com.tw,Gfwlist
@@ -135,6 +135,7 @@ HOST,agoogleaday.com,Gfwlist
 HOST,agro.hk,Gfwlist
 HOST,ai.dev,Gfwlist
 HOST,ai.studio,Gfwlist
+HOST,aicu.cc,Gfwlist
 HOST,aidc.com.tw,Gfwlist
 HOST,aihub.top,Gfwlist
 HOST,aiosearch.com,Gfwlist
@@ -897,6 +898,7 @@ HOST,dalianmeng.org,Gfwlist
 HOST,daliulian.org,Gfwlist
 HOST,danbooru.donmai.us,Gfwlist
 HOST,danke4china.net,Gfwlist
+HOST,danmakus.com,Gfwlist
 HOST,darmau.co,Gfwlist
 HOST,darpa.mil,Gfwlist
 HOST,darrenliuwei.com,Gfwlist
@@ -3350,6 +3352,7 @@ HOST,southmongolia.org,Gfwlist
 HOST,southnews.com.tw,Gfwlist
 HOST,southpark.cc.com,Gfwlist
 HOST,sowers.org.hk,Gfwlist
+HOST,spacedesk.net,Gfwlist
 HOST,spaceforce.mil,Gfwlist
 HOST,spaces.hightail.com,Gfwlist
 HOST,spacex.com,Gfwlist

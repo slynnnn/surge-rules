@@ -1,6 +1,6 @@
 # v2ray/extended/geosite-geolocation-not-cn.list — geosite 源格式（domain:/full:/keyword:/regexp:），由 surge-rules 自动转换
 
-# ── 默认（27228 条）──
+# ── 默认（27251 条）──
 full:1password.drift.click
 full:3dns-1.adobe.com
 full:3dns-2.adobe.com
@@ -62,6 +62,7 @@ full:asahishimbun.sc.omtrdc.net
 full:assets.ppy.sh
 full:audio-ak-spotify-com.akamaized.net
 full:audio4-ak-spotify-com.akamaized.net
+full:aurora-customization-usw2.lithium.com
 full:avatargarenanow-a.akamaihd.net
 full:az764295.vo.msecnd.net
 full:azure.microsoft.com
@@ -107,6 +108,7 @@ full:copilot-telemetry-service.githubusercontent.com
 full:copilot-telemetry.githubusercontent.com
 full:copilot-workspace.githubnext.com
 full:copilotprodattachments.blob.core.windows.net
+full:courses.myecnu.org
 full:crl.microsoft.com
 full:crl.versign.net
 full:csis-prod.s3.amazonaws.com
@@ -1841,6 +1843,7 @@ domain:ai7995.site
 domain:ai91porn.cc
 domain:aiaa.org
 domain:aiasahi.jp
+domain:aicu.cc
 domain:aidc.com.tw
 domain:aihub.top
 domain:aimei133.com
@@ -2118,6 +2121,7 @@ domain:alibabacloud.com.hk
 domain:alibabacloud.com.my
 domain:alibabacloud.com.sg
 domain:alibabacloud.com.tw
+domain:alibabacloudsso.com
 domain:alicloud.com
 domain:alienware.ae
 domain:alienware.at
@@ -5580,6 +5584,7 @@ domain:cabletv.com.hk
 domain:cabletvdirectv.com
 domain:cachefly.com
 domain:cachefly.net
+domain:cachix.org
 domain:cacnw.com
 domain:cactusvpn.com
 domain:cad-mep.com
@@ -7032,6 +7037,7 @@ domain:dandanplay.com
 domain:dandanplay.net
 domain:dandanzan.cc
 domain:danke4china.net
+domain:danmakus.com
 domain:danmarkbeatsbydrdre.com
 domain:danskpornofilm.com
 domain:dansmovies.com
@@ -9417,10 +9423,12 @@ domain:fastindianporn.com
 domain:fastlane.ci
 domain:fastlane.tools
 domain:fastly-edge.com
+domain:fastly-insights.com
 domain:fastly-terrarium.com
 domain:fastly.com
 domain:fastly.io
 domain:fastly.net
+domain:fastlydns.net
 domain:fastlylabs.com
 domain:fastlylb.net
 domain:fastpic.ru
@@ -9483,6 +9491,7 @@ domain:fc2cn.com
 domain:fc2ppv.tv
 domain:fcacebook.com
 domain:fcaebook.com
+domain:fce.gg
 domain:fcebook.com
 domain:fcebookk.com
 domain:fcfacebook.com
@@ -15693,12 +15702,14 @@ domain:megaad.nz
 domain:megacamz.com
 domain:megaeth.com
 domain:megafilmporno.com
+domain:megafon.cloud
 domain:megafon.com
 domain:megafon.ru
 domain:megafonpro.ru
 domain:megalodon.jp
 domain:megamon.co.kr
 domain:megapay.nz
+domain:megapbx.ru
 domain:megaphone.fm
 domain:megapornfreehd.com
 domain:megaporno.com.br
@@ -15706,6 +15717,7 @@ domain:megapornpics.com
 domain:megaproxy.com
 domain:megas4.com
 domain:megasrv.de
+domain:megatech-it.ru
 domain:megatitsminka.com
 domain:megogo.net
 domain:megurineluka.com
@@ -15799,6 +15811,7 @@ domain:mgo-images.com
 domain:mgo.com
 domain:mgoon.com
 domain:mgstage.com
+domain:mgts.ru
 domain:mh4u.org
 domain:mhcb.ru
 domain:mhcbr.ru
@@ -16369,6 +16382,7 @@ domain:mobile.de
 domain:mobile01.com
 domain:mobilefacebook.com
 domain:mobileicq.com
+domain:mobileid.ru
 domain:mobileinternational.com
 domain:mobilemarketo.com
 domain:mobileme.dk
@@ -16762,6 +16776,7 @@ domain:mulheresafoder.com
 domain:mullvad.net
 domain:mult34.com
 domain:multicurrencycashpassport.com
+domain:multifon.ru
 domain:multiply.com
 domain:multiplydiversity.com
 domain:multporn.net
@@ -17990,6 +18005,7 @@ domain:o365weve.com
 domain:o3o.ca
 domain:o3t.ru
 domain:o3team.ru
+domain:o7.com
 domain:oaistatic.com
 domain:oaistatsig.com
 domain:oaiusercontent.com
@@ -18193,6 +18209,7 @@ domain:onion.city
 domain:onion.ly
 domain:onionshare.org
 domain:onkakao.net
+domain:onlime.ru
 domain:online-deals.net
 domain:online-instagram.com
 domain:online.recoveryversion.org
@@ -20508,6 +20525,7 @@ domain:rosemarydoll.com
 domain:roshy.tv
 domain:rossiyasegodnya.com
 domain:rostaxi.org
+domain:rostelecom-rb.ru
 domain:rostelecom.ru
 domain:rou.video
 domain:roudao6.buzz
@@ -21703,6 +21721,7 @@ domain:sngb.ru
 domain:snjulebu.com
 domain:snk-corp.co.jp
 domain:snk-corp.info
+domain:snkesports.com
 domain:snkplaymore.info
 domain:snmc.io
 domain:snow.me
@@ -21929,6 +21948,7 @@ domain:soyjak.party
 domain:soyjak.st
 domain:sp.cool
 domain:spacebattles.com
+domain:spacedesk.net
 domain:spaceexplored.com
 domain:spaceforce.mil
 domain:spacely.com.au
@@ -21957,6 +21977,7 @@ domain:spatial.io
 domain:spb.com
 domain:spbexchange.ru
 domain:spcc-sp.com
+domain:spd-mgts.ru
 domain:speakerdeck.com
 domain:spearhead.kr
 domain:spectraltube.com
@@ -24652,6 +24673,7 @@ domain:viu.com
 domain:viu.tv
 domain:vivaldi.com
 domain:vivaxnxx.com
+domain:vivox.com
 domain:vivthomas.com
 domain:vixen.com
 domain:vixengroup.com
@@ -26014,6 +26036,7 @@ domain:xn--czq75pvv1aj5c.org
 domain:xn--d1abkf4ap.fun
 domain:xn--d1acpjx3f.xn--p1ai
 domain:xn--d4ty0ojsqzfd.com
+domain:xn--e1aapchhekkk.xn--p1ai
 domain:xn--e1adjldbbpv.xn--90ais
 domain:xn--e1aigb.xn--p1ai
 domain:xn--fiq80y.hk

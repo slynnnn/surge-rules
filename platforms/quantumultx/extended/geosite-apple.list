@@ -1,6 +1,6 @@
 # quantumultx/extended/geosite-apple.list — 由 surge-rules 自动转换（源：rules/extended/geosite-apple.list）
 
-# ── 默认（1666 条）──
+# ── 默认（1671 条）──
 HOST,a1.mzstatic.com,Geosite-apple
 HOST,a2.mzstatic.com,Geosite-apple
 HOST,a3.mzstatic.com,Geosite-apple
@@ -25,7 +25,6 @@ HOST,app-site-association.cdn-apple.com,Geosite-apple
 HOST,appldnld.apple.com,Geosite-apple
 HOST,appldnld.g.aaplimg.com,Geosite-apple
 HOST,apple-tv-plus-press.apple.com,Geosite-apple
-HOST,apple.com.akadns.net,Geosite-apple
 HOST,appleid.cdn-apple.com,Geosite-apple
 HOST,appleworldwidedeveloper.hb-api.omtrdc.net,Geosite-apple
 HOST,appleworldwidedeveloper.sc.omtrdc.net,Geosite-apple
@@ -70,7 +69,6 @@ HOST,clientflow.apple.com.akadns.net,Geosite-apple
 HOST,cma.itunes.apple.com,Geosite-apple
 HOST,cn-smp-paymentservices.apple.com,Geosite-apple
 HOST,communities.apple.com,Geosite-apple
-HOST,configuration-lb.ls-apple.com.akadns.net,Geosite-apple
 HOST,configuration.apple.com,Geosite-apple
 HOST,configuration.apple.com.akadns.net,Geosite-apple
 HOST,configuration.ls.apple.com,Geosite-apple
@@ -186,7 +184,6 @@ HOST,podcasts.itunes.apple.com,Geosite-apple
 HOST,probe.siri.apple.com,Geosite-apple
 HOST,prod-support.apple-support.akadns.net,Geosite-apple
 HOST,publicassets.cdn-apple.com,Geosite-apple
-HOST,push-apple.com.akadns.net,Geosite-apple
 HOST,radio.itunes.apple.com,Geosite-apple
 HOST,s.mzstatic.com,Geosite-apple
 HOST,s1.mzstatic.com,Geosite-apple
@@ -251,7 +248,6 @@ HOST,weather-data.apple.com.akadns.net,Geosite-apple
 HOST,weather-map.apple.com,Geosite-apple
 HOST,weather-map2.apple.com,Geosite-apple
 HOST,weatherkit.apple.com,Geosite-apple
-HOST,www-cdn.icloud.com.akadns.net,Geosite-apple
 HOST,www.apple.com,Geosite-apple
 HOST,www.apple.com.edgekey.net.globalredir.akadns.net,Geosite-apple
 HOST,www.support.apple.com,Geosite-apple
@@ -349,6 +345,7 @@ HOST-SUFFIX,apple-store.cn,Geosite-apple
 HOST-SUFFIX,apple-store.net,Geosite-apple
 HOST-SUFFIX,apple-store.wang,Geosite-apple
 HOST-SUFFIX,apple-studies.com,Geosite-apple
+HOST-SUFFIX,apple-support.akadns.net,Geosite-apple
 HOST-SUFFIX,apple-usa.net,Geosite-apple
 HOST-SUFFIX,apple-watch.com.ru,Geosite-apple
 HOST-SUFFIX,apple.ae,Geosite-apple
@@ -372,6 +369,7 @@ HOST-SUFFIX,apple.co.th,Geosite-apple
 HOST-SUFFIX,apple.co.uk,Geosite-apple
 HOST-SUFFIX,apple.com,Geosite-apple
 HOST-SUFFIX,apple.com.af,Geosite-apple
+HOST-SUFFIX,apple.com.akadns.net,Geosite-apple
 HOST-SUFFIX,apple.com.au,Geosite-apple
 HOST-SUFFIX,apple.com.bo,Geosite-apple
 HOST-SUFFIX,apple.com.br,Geosite-apple
@@ -379,6 +377,7 @@ HOST-SUFFIX,apple.com.cn,Geosite-apple
 HOST-SUFFIX,apple.com.co,Geosite-apple
 HOST-SUFFIX,apple.com.de,Geosite-apple
 HOST-SUFFIX,apple.com.do,Geosite-apple
+HOST-SUFFIX,apple.com.edgekey.net,Geosite-apple
 HOST-SUFFIX,apple.com.gr,Geosite-apple
 HOST-SUFFIX,apple.com.gy,Geosite-apple
 HOST-SUFFIX,apple.com.jm,Geosite-apple
@@ -980,6 +979,7 @@ HOST-SUFFIX,casquemonsterbeatsbydre2013.com,Geosite-apple
 HOST-SUFFIX,casquesbeatsaudio.com,Geosite-apple
 HOST-SUFFIX,catalina.hk,Geosite-apple
 HOST-SUFFIX,cdn-apple.com,Geosite-apple
+HOST-SUFFIX,cdn-apple.com.akadns.net,Geosite-apple
 HOST-SUFFIX,cheap-beats-by-dre.net,Geosite-apple
 HOST-SUFFIX,cheap-beatsbydre.com,Geosite-apple
 HOST-SUFFIX,cheapbagshoes.com,Geosite-apple
@@ -1195,7 +1195,9 @@ HOST-SUFFIX,icloud-isupport.com,Geosite-apple
 HOST-SUFFIX,icloud-sandbox.com,Geosite-apple
 HOST-SUFFIX,icloud.ch,Geosite-apple
 HOST-SUFFIX,icloud.com,Geosite-apple
+HOST-SUFFIX,icloud.com.akadns.net,Geosite-apple
 HOST-SUFFIX,icloud.com.cn,Geosite-apple
+HOST-SUFFIX,icloud.com.edgekey.net,Geosite-apple
 HOST-SUFFIX,icloud.de,Geosite-apple
 HOST-SUFFIX,icloud.ee,Geosite-apple
 HOST-SUFFIX,icloud.fi,Geosite-apple
@@ -1422,6 +1424,7 @@ HOST-SUFFIX,livephotos.tv,Geosite-apple
 HOST-SUFFIX,lojaiphone.com.br,Geosite-apple
 HOST-SUFFIX,lovebeatsdr.com,Geosite-apple
 HOST-SUFFIX,lovemarca.com,Geosite-apple
+HOST-SUFFIX,ls-apple.com.akadns.net,Geosite-apple
 HOST-SUFFIX,mac-mini.com,Geosite-apple
 HOST-SUFFIX,mac.com,Geosite-apple
 HOST-SUFFIX,mac.com.au,Geosite-apple
@@ -1568,6 +1571,7 @@ HOST-SUFFIX,onlineapplestore.com,Geosite-apple
 HOST-SUFFIX,onlinemonsterbeatsonsale.com,Geosite-apple
 HOST-SUFFIX,onlyiphone5case.com,Geosite-apple
 HOST-SUFFIX,onsalekey.com,Geosite-apple
+HOST-SUFFIX,origin-apple.com.akadns.net,Geosite-apple
 HOST-SUFFIX,outletbeatsshop.com,Geosite-apple
 HOST-SUFFIX,overapple.com,Geosite-apple
 HOST-SUFFIX,pascherbeatsmonster.com,Geosite-apple
@@ -1579,6 +1583,7 @@ HOST-SUFFIX,powerbook.eu,Geosite-apple
 HOST-SUFFIX,promonsterbeatsbydre.com,Geosite-apple
 HOST-SUFFIX,prostudiobeatscybersale.com,Geosite-apple
 HOST-SUFFIX,pullstring.net,Geosite-apple
+HOST-SUFFIX,push-apple.com.akadns.net,Geosite-apple
 HOST-SUFFIX,quatrowireless.com,Geosite-apple
 HOST-SUFFIX,quicktime.cc,Geosite-apple
 HOST-SUFFIX,quicktime.com,Geosite-apple

@@ -29,16 +29,6 @@ domain:spotifynewsroom.jp
 domain:spotilocal.com
 domain:tospotify.com
 
-# ── Rabbit-Spec（12 条）──
-full:adeventtracker.spotify.com
-full:adstudio-assets.scdn.co
-full:audio-ak-spotify-com.akamaized.net
-full:bloodhound.spotify.com
-full:heads4-ak-spotify-com.akamaized.net
+# ── Rabbit-Spec（2 条）──
 keyword:-spotify-
-keyword:-spotify-com
 keyword:spotify.com
-domain:lifeatspotify.com
-domain:spotify.com.edgesuite.net
-domain:spotify.link
-domain:spotifyforvendors.com

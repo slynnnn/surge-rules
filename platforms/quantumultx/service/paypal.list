@@ -249,6 +249,3 @@ HOST-SUFFIX,xoom.net.cn,Paypal
 HOST-SUFFIX,xoom.us,Paypal
 HOST-SUFFIX,xoomcom.com,Paypal
 USER-AGENT,PayPal*,Paypal
-
-# ── Rabbit-Spec（1 条）──
-HOST,venmo.s3.amazonaws.com,Paypal

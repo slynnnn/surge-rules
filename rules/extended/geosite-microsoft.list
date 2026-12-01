@@ -1,8 +1,9 @@
 # extended/geosite-microsoft.list — MetaCubeX geosite:microsoft
 # 源：MetaCubeX/meta-rules-dat（GPL-3.0）
-# 规则数：760
+# 规则数：761
 # 扩展集：不进 Ochiai.conf 默认引用链，按 rules/extended/README.md 说明按需引用
 
+DOMAIN,aurora-customization-usw2.lithium.com
 DOMAIN,az764295.vo.msecnd.net
 DOMAIN,azure.microsoft.com
 DOMAIN,azuremarketplace.microsoft.com

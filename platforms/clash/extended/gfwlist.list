@@ -1,6 +1,6 @@
 # clash/extended/gfwlist.list — 由 surge-rules 自动转换（源：rules/extended/gfwlist.txt）
 
-# ── 域名集（4409 条）──
+# ── 域名集（4412 条）──
 DOMAIN,000webhost.com
 DOMAIN,0rz.tw
 DOMAIN,1-apple.com.tw
@@ -135,6 +135,7 @@ DOMAIN,agoogleaday.com
 DOMAIN,agro.hk
 DOMAIN,ai.dev
 DOMAIN,ai.studio
+DOMAIN,aicu.cc
 DOMAIN,aidc.com.tw
 DOMAIN,aihub.top
 DOMAIN,aiosearch.com
@@ -897,6 +898,7 @@ DOMAIN,dalianmeng.org
 DOMAIN,daliulian.org
 DOMAIN,danbooru.donmai.us
 DOMAIN,danke4china.net
+DOMAIN,danmakus.com
 DOMAIN,darmau.co
 DOMAIN,darpa.mil
 DOMAIN,darrenliuwei.com
@@ -3350,6 +3352,7 @@ DOMAIN,southmongolia.org
 DOMAIN,southnews.com.tw
 DOMAIN,southpark.cc.com
 DOMAIN,sowers.org.hk
+DOMAIN,spacedesk.net
 DOMAIN,spaceforce.mil
 DOMAIN,spaces.hightail.com
 DOMAIN,spacex.com

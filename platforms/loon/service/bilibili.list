@@ -129,11 +129,6 @@ USER-AGENT,Bilibili*
 USER-AGENT,bili*
 USER-AGENT,bili-inter*
 
-# ── Rabbit-Spec（7 条）──
+# ── Rabbit-Spec（2 条）──
 DOMAIN,apiintl.biliapi.net
 DOMAIN,upos-hz-mirrorakam.akamaized.net
-DOMAIN-SUFFIX,bilicomic.com
-DOMAIN-SUFFIX,huasheng.cn
-DOMAIN-SUFFIX,maoer.com
-DOMAIN-SUFFIX,missevan.com
-DOMAIN-SUFFIX,updream.cn

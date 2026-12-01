@@ -1,6 +1,7 @@
 # v2ray/extended/geosite-microsoft.list — geosite 源格式（domain:/full:/keyword:/regexp:），由 surge-rules 自动转换
 
-# ── 默认（760 条）──
+# ── 默认（761 条）──
+full:aurora-customization-usw2.lithium.com
 full:az764295.vo.msecnd.net
 full:azure.microsoft.com
 full:azuremarketplace.microsoft.com

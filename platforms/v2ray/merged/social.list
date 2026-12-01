@@ -1,7 +1,8 @@
 # v2ray/merged/social.list — geosite 源格式（domain:/full:/keyword:/regexp:），由 surge-rules 自动转换
 
-# ── Telegram（26 条）──
+# ── Telegram（27 条）──
 full:7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+full:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 full:api.imem.app
 full:api.swiftgram.app
 keyword:nicegram
@@ -57,8 +58,7 @@ domain:twvid.com
 domain:vine.co
 domain:x.com
 
-# ── Facebook（555 条）──
-full:fbcdn-a.akamaihd.net
+# ── Facebook（546 条）──
 keyword:facebook
 keyword:fbcdn
 domain:aboutfacebook.com
@@ -71,7 +71,6 @@ domain:acheter-followers-instagram.com
 domain:acheterdesfollowersinstagram.com
 domain:acheterfollowersinstagram.com
 domain:advancediddetection.com
-domain:analytics.facebook.com
 domain:askfacebook.net
 domain:askfacebook.org
 domain:atdmt2.com
@@ -96,7 +95,6 @@ domain:como-hackearfacebook.com
 domain:componentkit.org
 domain:crowdtangle.com
 domain:dacebook.com
-domain:developers.facebook.com
 domain:dlfacebook.com
 domain:dotfacebook.com
 domain:dotfacebook.net
@@ -357,9 +355,7 @@ domain:favebook.com
 domain:faycbok.com
 domain:fb.careers
 domain:fb.com
-domain:fb.gg
 domain:fb.me
-domain:fb.watch
 domain:fbacebook.com
 domain:fbaddins.com
 domain:fbbmarket.com
@@ -388,7 +384,6 @@ domain:fbthirdpartypixel.com
 domain:fbthirdpartypixel.net
 domain:fbthirdpartypixel.org
 domain:fburl.com
-domain:fbwat.ch
 domain:fbworkmail.com
 domain:fcacebook.com
 domain:fcaebook.com
@@ -418,7 +413,6 @@ domain:flow.dev
 domain:flow.org
 domain:flowtype.org
 domain:fmcebook.com
-domain:fna.fbcdn.net
 domain:fnacebook.com
 domain:fosebook.com
 domain:fpacebook.com
@@ -564,7 +558,6 @@ domain:opencreate.org
 domain:opengraphprotocol.com
 domain:opengraphprotocol.org
 domain:parse.com
-domain:pixel.facebook.com
 domain:powersunitedvr.com
 domain:pyrobot.org
 domain:reachtheworldonfacebook.com
@@ -581,7 +574,6 @@ domain:sportsfacebook.com
 domain:sportstream.com
 domain:supportfacebook.com
 domain:terragraph.com
-domain:tfbnw.net
 domain:thefacebook.com
 domain:thefacebook.net
 domain:thefind.com

@@ -1,6 +1,6 @@
 # quantumultx/extended/geosite-geolocation-cn.list — 由 surge-rules 自动转换（源：rules/extended/geosite-geolocation-cn.list）
 
-# ── 默认（5458 条）──
+# ── 默认（5461 条）──
 HOST,ai.zhaomi.cn,Geosite-geolocation-cn
 HOST,api.blipsandchitz.me,Geosite-geolocation-cn
 HOST,app.moegirl.org.cn,Geosite-geolocation-cn
@@ -103,8 +103,6 @@ HOST-SUFFIX,123860.com,Geosite-geolocation-cn
 HOST-SUFFIX,123912.com,Geosite-geolocation-cn
 HOST-SUFFIX,123952.com,Geosite-geolocation-cn
 HOST-SUFFIX,123957.com,Geosite-geolocation-cn
-HOST-SUFFIX,123juzi.com,Geosite-geolocation-cn
-HOST-SUFFIX,123juzi.net,Geosite-geolocation-cn
 HOST-SUFFIX,123pan.cn,Geosite-geolocation-cn
 HOST-SUFFIX,123pan.com,Geosite-geolocation-cn
 HOST-SUFFIX,123panpay.com,Geosite-geolocation-cn
@@ -1005,6 +1003,9 @@ HOST-SUFFIX,chaoxingv.com,Geosite-geolocation-cn
 HOST-SUFFIX,chashebao.com,Geosite-geolocation-cn
 HOST-SUFFIX,chat.top,Geosite-geolocation-cn
 HOST-SUFFIX,chatglm.cn,Geosite-geolocation-cn
+HOST-SUFFIX,chatterfly.cn,Geosite-geolocation-cn
+HOST-SUFFIX,chatterfly.tencent.com,Geosite-geolocation-cn
+HOST-SUFFIX,chatterflycdn.com,Geosite-geolocation-cn
 HOST-SUFFIX,chaz.fun,Geosite-geolocation-cn
 HOST-SUFFIX,chazhengla.com,Geosite-geolocation-cn
 HOST-SUFFIX,chazidian.com,Geosite-geolocation-cn
@@ -2033,6 +2034,7 @@ HOST-SUFFIX,gitcode.com,Geosite-geolocation-cn
 HOST-SUFFIX,gitcode.net,Geosite-geolocation-cn
 HOST-SUFFIX,gitee.com,Geosite-geolocation-cn
 HOST-SUFFIX,gitee.io,Geosite-geolocation-cn
+HOST-SUFFIX,giteeusercontent.com,Geosite-geolocation-cn
 HOST-SUFFIX,gitv.cn,Geosite-geolocation-cn
 HOST-SUFFIX,gitv.tv,Geosite-geolocation-cn
 HOST-SUFFIX,gjgbdszt.cn,Geosite-geolocation-cn
@@ -4802,6 +4804,7 @@ HOST-SUFFIX,woodo.cn,Geosite-geolocation-cn
 HOST-SUFFIX,wooyun.org,Geosite-geolocation-cn
 HOST-SUFFIX,woozooo.com,Geosite-geolocation-cn
 HOST-SUFFIX,workbuddy.cn,Geosite-geolocation-cn
+HOST-SUFFIX,workbuddy.host,Geosite-geolocation-cn
 HOST-SUFFIX,workercn.cn,Geosite-geolocation-cn
 HOST-SUFFIX,worktile.com,Geosite-geolocation-cn
 HOST-SUFFIX,worldofship.cn,Geosite-geolocation-cn

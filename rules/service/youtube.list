@@ -1,5 +1,5 @@
 # service/youtube.list — 按服务细分类（四源合并去重）
-# 规则数：195
+# 规则数：192
 # 由 scripts/build.py 生成，勿手改；改源请改 build.py
 
 # ── blackmatrix7（190 条）──
@@ -194,9 +194,6 @@ USER-AGENT,YouTubeMusic*
 USER-AGENT,com.google.ios.youtube*
 USER-AGENT,com.google.ios.youtubemusic*
 
-# ── Rabbit-Spec（5 条）──
+# ── Rabbit-Spec（2 条）──
 DOMAIN,youtubei.googleapis.com
 DOMAIN,yt3.ggpht.com
-DOMAIN,yt3.googleusercontent.com
-DOMAIN-SUFFIX,ads.youtube.com
-DOMAIN-SUFFIX,yt3.ggpht.com

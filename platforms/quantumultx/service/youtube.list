@@ -192,9 +192,6 @@ USER-AGENT,YouTubeMusic*,Youtube
 USER-AGENT,com.google.ios.youtube*,Youtube
 USER-AGENT,com.google.ios.youtubemusic*,Youtube
 
-# ── Rabbit-Spec（5 条）──
+# ── Rabbit-Spec（2 条）──
 HOST,youtubei.googleapis.com,Youtube
 HOST,yt3.ggpht.com,Youtube
-HOST,yt3.googleusercontent.com,Youtube
-HOST-SUFFIX,ads.youtube.com,Youtube
-HOST-SUFFIX,yt3.ggpht.com,Youtube

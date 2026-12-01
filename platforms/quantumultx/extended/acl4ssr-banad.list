@@ -1,6 +1,6 @@
 # quantumultx/extended/acl4ssr-banad.list — 由 surge-rules 自动转换（源：rules/extended/acl4ssr-banad.list）
 
-# ── 默认（1598 条）──
+# ── 默认（1597 条）──
 HOST,adsmind.apdcdn.tc.qq.com,Acl4ssr-banad
 HOST,adsmind.gdtimg.com,Acl4ssr-banad
 HOST,adsmind.tc.qq.com,Acl4ssr-banad
@@ -1327,7 +1327,6 @@ HOST-SUFFIX,synacast.com,Acl4ssr-banad
 HOST-SUFFIX,syndication-o.twitter.com,Acl4ssr-banad
 HOST-SUFFIX,syndication.twitter.com,Acl4ssr-banad
 HOST-SUFFIX,sys.zhangyue.com,Acl4ssr-banad
-HOST-SUFFIX,sysdig.com,Acl4ssr-banad
 HOST-SUFFIX,t-e.flyme.cn,Acl4ssr-banad
 HOST-SUFFIX,t-flow.flyme.cn,Acl4ssr-banad
 HOST-SUFFIX,t.cr-nielsen.com,Acl4ssr-banad

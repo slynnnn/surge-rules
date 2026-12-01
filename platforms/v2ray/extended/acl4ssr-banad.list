@@ -1,6 +1,6 @@
 # v2ray/extended/acl4ssr-banad.list — geosite 源格式（domain:/full:/keyword:/regexp:），由 surge-rules 自动转换
 
-# ── 默认（1579 条）──
+# ── 默认（1578 条）──
 full:adsmind.apdcdn.tc.qq.com
 full:adsmind.gdtimg.com
 full:adsmind.tc.qq.com
@@ -1327,7 +1327,6 @@ domain:synacast.com
 domain:syndication-o.twitter.com
 domain:syndication.twitter.com
 domain:sys.zhangyue.com
-domain:sysdig.com
 domain:t-e.flyme.cn
 domain:t-flow.flyme.cn
 domain:t.cr-nielsen.com

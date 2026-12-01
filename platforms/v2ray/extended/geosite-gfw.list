@@ -1,6 +1,6 @@
 # v2ray/extended/geosite-gfw.list — geosite 源格式（domain:/full:/keyword:/regexp:），由 surge-rules 自动转换
 
-# ── 默认（4462 条）──
+# ── 默认（4465 条）──
 domain:000webhost.com
 domain:0rz.tw
 domain:1-apple.com.tw
@@ -136,6 +136,7 @@ domain:agoogleaday.com
 domain:agro.hk
 domain:ai.dev
 domain:ai.studio
+domain:aicu.cc
 domain:aidc.com.tw
 domain:aihub.top
 domain:aiosearch.com
@@ -959,6 +960,7 @@ domain:dalianmeng.org
 domain:daliulian.org
 domain:danbooru.donmai.us
 domain:danke4china.net
+domain:danmakus.com
 domain:darmau.co
 domain:darpa.mil
 domain:darrenliuwei.com
@@ -3406,6 +3408,7 @@ domain:southmongolia.org
 domain:southnews.com.tw
 domain:southpark.cc.com
 domain:sowers.org.hk
+domain:spacedesk.net
 domain:spaceforce.mil
 domain:spaces.hightail.com
 domain:spacex.com

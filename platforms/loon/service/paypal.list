@@ -249,6 +249,3 @@ DOMAIN-SUFFIX,xoom.net.cn
 DOMAIN-SUFFIX,xoom.us
 DOMAIN-SUFFIX,xoomcom.com
 USER-AGENT,PayPal*
-
-# ── Rabbit-Spec（1 条）──
-DOMAIN,venmo.s3.amazonaws.com

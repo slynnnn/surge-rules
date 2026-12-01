@@ -117,11 +117,6 @@ domain:upos-hz-mirrorakam.akamaized.net
 domain:uposdash-302-bilivideo.yfcdn.net
 domain:yo9.com
 
-# ── Rabbit-Spec（7 条）──
+# ── Rabbit-Spec（2 条）──
 full:apiintl.biliapi.net
 full:upos-hz-mirrorakam.akamaized.net
-domain:bilicomic.com
-domain:huasheng.cn
-domain:maoer.com
-domain:missevan.com
-domain:updream.cn

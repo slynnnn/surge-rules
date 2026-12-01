@@ -1,6 +1,6 @@
 # quantumultx/extended/geosite-gfw.list — 由 surge-rules 自动转换（源：rules/extended/geosite-gfw.list）
 
-# ── 默认（4462 条）──
+# ── 默认（4465 条）──
 HOST-SUFFIX,000webhost.com,Geosite-gfw
 HOST-SUFFIX,0rz.tw,Geosite-gfw
 HOST-SUFFIX,1-apple.com.tw,Geosite-gfw
@@ -136,6 +136,7 @@ HOST-SUFFIX,agoogleaday.com,Geosite-gfw
 HOST-SUFFIX,agro.hk,Geosite-gfw
 HOST-SUFFIX,ai.dev,Geosite-gfw
 HOST-SUFFIX,ai.studio,Geosite-gfw
+HOST-SUFFIX,aicu.cc,Geosite-gfw
 HOST-SUFFIX,aidc.com.tw,Geosite-gfw
 HOST-SUFFIX,aihub.top,Geosite-gfw
 HOST-SUFFIX,aiosearch.com,Geosite-gfw
@@ -959,6 +960,7 @@ HOST-SUFFIX,dalianmeng.org,Geosite-gfw
 HOST-SUFFIX,daliulian.org,Geosite-gfw
 HOST-SUFFIX,danbooru.donmai.us,Geosite-gfw
 HOST-SUFFIX,danke4china.net,Geosite-gfw
+HOST-SUFFIX,danmakus.com,Geosite-gfw
 HOST-SUFFIX,darmau.co,Geosite-gfw
 HOST-SUFFIX,darpa.mil,Geosite-gfw
 HOST-SUFFIX,darrenliuwei.com,Geosite-gfw
@@ -3406,6 +3408,7 @@ HOST-SUFFIX,southmongolia.org,Geosite-gfw
 HOST-SUFFIX,southnews.com.tw,Geosite-gfw
 HOST-SUFFIX,southpark.cc.com,Geosite-gfw
 HOST-SUFFIX,sowers.org.hk,Geosite-gfw
+HOST-SUFFIX,spacedesk.net,Geosite-gfw
 HOST-SUFFIX,spaceforce.mil,Geosite-gfw
 HOST-SUFFIX,spaces.hightail.com,Geosite-gfw
 HOST-SUFFIX,spacex.com,Geosite-gfw

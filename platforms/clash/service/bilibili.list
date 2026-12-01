@@ -131,11 +131,6 @@ PROCESS-NAME,com.bilibili.comic.intl
 PROCESS-NAME,tv.danmaku.bili
 PROCESS-NAME,tv.danmaku.bilibilihd
 
-# ── Rabbit-Spec（7 条）──
+# ── Rabbit-Spec（2 条）──
 DOMAIN,apiintl.biliapi.net
 DOMAIN,upos-hz-mirrorakam.akamaized.net
-DOMAIN-SUFFIX,bilicomic.com
-DOMAIN-SUFFIX,huasheng.cn
-DOMAIN-SUFFIX,maoer.com
-DOMAIN-SUFFIX,missevan.com
-DOMAIN-SUFFIX,updream.cn

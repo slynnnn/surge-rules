@@ -1,6 +1,7 @@
 # clash/extended/geosite-microsoft.list — 由 surge-rules 自动转换（源：rules/extended/geosite-microsoft.list）
 
-# ── 默认（760 条）──
+# ── 默认（761 条）──
+DOMAIN,aurora-customization-usw2.lithium.com
 DOMAIN,az764295.vo.msecnd.net
 DOMAIN,azure.microsoft.com
 DOMAIN,azuremarketplace.microsoft.com
