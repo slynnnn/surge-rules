@@ -1,15 +1,27 @@
-# Bybit — Bybit 全系域名专用规则集（原 Surge/QX 本地逐条规则收编，2026-12-05）
-# 走向由引用方决定：Surge → 台湾组；QX → 🇹🇼 TaiWan
+# Bybit — Bybit 全系域名专用规则集（域名以站主 QX 实装清单为准，2026-12-05）
+# 走向由引用方决定：Surge → 台湾组；QX → TaiWan
 DOMAIN-SUFFIX,bybit.com
 DOMAIN-SUFFIX,bybitglobal.com
+DOMAIN-SUFFIX,bytick.com
 DOMAIN-SUFFIX,bybit.biz
+DOMAIN-SUFFIX,bybdc6.com
+DOMAIN-SUFFIX,bycsi.com
+DOMAIN-SUFFIX,byapis.com
+DOMAIN-SUFFIX,bycbe.com
+DOMAIN-SUFFIX,bymj.io
+DOMAIN-SUFFIX,byabcde.com
+DOMAIN-SUFFIX,byapps.net
+DOMAIN-SUFFIX,byd3c3.com
 DOMAIN-SUFFIX,bybit-global.com
 DOMAIN-SUFFIX,bybit.cloud
 DOMAIN-SUFFIX,bybit.nl
 DOMAIN-SUFFIX,bybit.com.hk
+DOMAIN-SUFFIX,byhkbit.com
+DOMAIN-SUFFIX,bycloud.org
 DOMAIN-SUFFIX,bybit.eu
 DOMAIN-SUFFIX,bybit.kz
 DOMAIN-SUFFIX,bybit.tr
 DOMAIN-SUFFIX,bybit.id
+DOMAIN-SUFFIX,spark-fintech.com
 DOMAIN-SUFFIX,bybit-exchange.github.io
 DOMAIN,bybit.ada.support
