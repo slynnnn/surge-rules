@@ -1,6 +1,10 @@
 # AVC — AV 相关站点专用规则集
 # 维护：Lady / surge-rules 仓；Surge 用 RULE-SET 引用、QX 用 filter_remote 引用，指向同一文件
-# 口径：只收 AV 相关站（资料库/播放源/片商/社区/磁力/导航）；自家站 sakuav.com、javkan.com 不入此表（各配置本地直连）
+# 口径：只收 AV 相关站（自家站/资料库/播放源/片商/社区/磁力/导航），全部同表同走向
+
+# ===== 〇、自家站 =====
+DOMAIN-SUFFIX,sakuav.com
+DOMAIN-SUFFIX,javkan.com
 # 更新：2026-12-05 首版
 
 # ===== 一、JAV 资料库 / 番号检索 =====
