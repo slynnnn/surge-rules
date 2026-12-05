@@ -7,7 +7,11 @@ DOMAIN-SUFFIX,missav.com
 DOMAIN-SUFFIX,missav123.com
 # ===== 分片拉取（大流量本体） =====
 DOMAIN-SUFFIX,helvid.com
-DOMAIN-SUFFIX,upload18.com
+DOMAIN-SUFFIX,upload18.to
 # ===== 分片 CDN =====
 DOMAIN-SUFFIX,mrstcdn.store
 DOMAIN-SUFFIX,surrit.com
+DOMAIN-SUFFIX,streamtape.com
+DOMAIN-SUFFIX,streamtape.to
+DOMAIN-SUFFIX,streamtape.net
+DOMAIN-SUFFIX,voe.sx
