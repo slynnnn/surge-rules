@@ -1,4 +1,4 @@
-# FS — 项目大流量专用规则集（2026-12-05 v2：扩为全项目大流量域名）
+# FS — 项目大流量专用规则集（2026-12-07 v3：加模型与开发下载组；v2 2026-12-05 扩为全项目大流量域名）
 # 用途：凡项目拉取/下载的大流量域名统一走 Download 组（112 桥），不走台湾/Global
 # OneDrive 不入此表：走直连
 # ===== 帧搜拉取链 =====
@@ -29,3 +29,9 @@ DOMAIN-SUFFIX,pikpak.com
 DOMAIN-SUFFIX,terabox.com
 DOMAIN-SUFFIX,teraboxapp.com
 DOMAIN-SUFFIX,115.com
+# ===== 模型与开发下载（Mac mini 本地模型线，2026-12-07 站主令） =====
+DOMAIN-SUFFIX,huggingface.co
+DOMAIN-SUFFIX,hf.co
+DOMAIN-SUFFIX,github.com
+DOMAIN-SUFFIX,githubusercontent.com
+DOMAIN-SUFFIX,lmstudio.ai
