@@ -1,6 +1,6 @@
 # v2ray/extended/geosite-gfw.list — geosite 源格式（domain:/full:/keyword:/regexp:），由 surge-rules 自动转换
 
-# ── 默认（4465 条）──
+# ── 默认（4468 条）──
 domain:000webhost.com
 domain:0rz.tw
 domain:1-apple.com.tw
@@ -3075,6 +3075,7 @@ domain:putty.org
 domain:pximg.net
 domain:python.com.tw
 domain:qbittorrent.org
+domain:qgcmz.com
 domain:qgirl.com.tw
 domain:qi-gong.me
 domain:qianbai.tw
@@ -4080,6 +4081,7 @@ domain:vultryhw.com
 domain:w-pool.com
 domain:w3s.link
 domain:waffle1999.com
+domain:waifulabs.com
 domain:wainao.me
 domain:walletconnect.com
 domain:walletconnect.org
@@ -4312,6 +4314,7 @@ domain:xn--ngstr-lra8j.com
 domain:xn--noss43i.com
 domain:xn--oiq.cc
 domain:xn--p8j9a0d9c9a.xn--q9jyb4c
+domain:xn--tiq30f9x7a5ym3tz.com
 domain:xn--u2u927b.com
 domain:xn--vuqv2cf7wzyig79c.com
 domain:xnpool.com

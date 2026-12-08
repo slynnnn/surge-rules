@@ -1,7 +1,6 @@
 # loon/merged/social.list — 由 surge-rules 自动转换（源：rules/merged/social.list）
 
-# ── Telegram（53 条）──
-DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+# ── Telegram（52 条）──
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,api.imem.app
 DOMAIN,api.swiftgram.app
@@ -677,10 +676,8 @@ DOMAIN-KEYWORD,instagram
 DOMAIN-SUFFIX,graph-fallback.instagram.com
 DOMAIN-SUFFIX,graph.instagram.com
 
-# ── WhatsApp（18 条）──
-DOMAIN,graph.facebook.com
+# ── WhatsApp（16 条）──
 DOMAIN-KEYWORD,whatsapp
-DOMAIN-SUFFIX,bintray.com
 IP-CIDR,108.168.174.0/16
 IP-CIDR,158.85.224.160/27
 IP-CIDR,158.85.46.128/27

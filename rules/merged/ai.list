@@ -1,5 +1,5 @@
 # ai.list — 多源合一（blackmatrix7 + LceAn + Rabbit-Spec + Sukka）
-# 规则数：433
+# 规则数：439
 # 由 scripts/build.py 生成，勿手改；改源请改 build.py
 
 # ── OpenAI / ChatGPT / Sora（35 条）──
@@ -82,14 +82,11 @@ DOMAIN-SUFFIX,challenges.cloudflare.com
 DOMAIN-SUFFIX,edgeservices.bing.com
 IP-ASN,14061
 
-# ── 其他 AI（Grok / Perplexity / Poe / Meta AI / Cursor 等聚合）（358 条）──
-DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+# ── 其他 AI（Grok / Perplexity / Poe / Meta AI / Cursor 等聚合）（364 条）──
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,ai.developer.meta.com
-DOMAIN,ai.meta.com
 DOMAIN,aicode.googleapis.com
 DOMAIN,aida.googleapis.com
-DOMAIN,aidemos.meta.com
 DOMAIN,aisandbox-pa.googleapis.com
 DOMAIN,alkalicore-pa.clients6.google.com
 DOMAIN,anthropic-com.ghost.io
@@ -147,6 +144,8 @@ DOMAIN,llama.developer.meta.com
 DOMAIN,notebooklm-pa.googleapis.com
 DOMAIN,notebooklm.googleapis.com
 DOMAIN,o1158394.ingest.us.sentry.io
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,o207216.ingest.us.sentry.io
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,openai.qualtrics.com
@@ -168,9 +167,11 @@ DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,ai.azure.com
 DOMAIN-SUFFIX,ai.cloudflare.com
 DOMAIN-SUFFIX,ai.google.dev
+DOMAIN-SUFFIX,ai.meta.com
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,aicode.googleapis.com
 DOMAIN-SUFFIX,aida.googleapis.com
+DOMAIN-SUFFIX,aidemos.meta.com
 DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
 DOMAIN-SUFFIX,aistudio.google.com
 DOMAIN-SUFFIX,ampcode.com
@@ -293,6 +294,7 @@ DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,grok.x.com
 DOMAIN-SUFFIX,grokbot.com
 DOMAIN-SUFFIX,grokipedia.com
+DOMAIN-SUFFIX,grokusercontent.com
 DOMAIN-SUFFIX,groq.com
 DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com
 DOMAIN-SUFFIX,guzzoni.apple.com
@@ -365,6 +367,7 @@ DOMAIN-SUFFIX,opal.google
 DOMAIN-SUFFIX,opal.google.com
 DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,openai.org
+DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,openart.ai
 DOMAIN-SUFFIX,openclaw.ai
 DOMAIN-SUFFIX,opencode.ai
@@ -396,12 +399,14 @@ DOMAIN-SUFFIX,replit.dev
 DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
 DOMAIN-SUFFIX,runway.com
 DOMAIN-SUFFIX,runwayml.com
+DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,sf16-short-sg.bytedapm.com
 DOMAIN-SUFFIX,sider.ai
 DOMAIN-SUFFIX,sillylittleguy.org
 DOMAIN-SUFFIX,smoot.apple.com
 DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,sourcegraph.com
+DOMAIN-SUFFIX,spacexsi.com
 DOMAIN-SUFFIX,spicywriter.com
 DOMAIN-SUFFIX,sso.amazonaws.com
 DOMAIN-SUFFIX,stability.ai
@@ -426,6 +431,7 @@ DOMAIN-SUFFIX,typesafe.ai
 DOMAIN-SUFFIX,udio.com
 DOMAIN-SUFFIX,v0.app
 DOMAIN-SUFFIX,v0.dev
+DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,windsurf.build
 DOMAIN-SUFFIX,windsurf.com
 DOMAIN-SUFFIX,x.ai

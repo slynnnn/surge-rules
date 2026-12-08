@@ -36,7 +36,7 @@ CATEGORIES = {
         f"{BM7}/Telegram/Telegram.list", f"{BM7}/Twitter/Twitter.list",
         f"{BM7}/Facebook/Facebook.list", f"{BM7}/Instagram/Instagram.list",
         f"{LCE}/Telegram.list", f"{LCE}/Twitter.list", f"{LCE}/Facebook.list", f"{LCE}/Instagram.list",
-        f"{RAB}/Telegram.list", f"{RAB}/Facebook.list", f"{RAB}/Instagram.list", f"{RAB}/Whatsapp.list",
+        f"{RAB}/Telegram.list", f"{RAB}/Facebook.list", f"{RAB}/Instagram.list", f"{RAB}/WhatsApp.list",
     ],
     "global": [
         f"{BM7}/Apple/Apple.list", f"{BM7}/Google/Google.list", f"{BM7}/Microsoft/Microsoft.list",
@@ -86,7 +86,7 @@ SERVICES = {
     "twitter":   [f"{BM7}/Twitter/Twitter.list", f"{LCE}/Twitter.list"],
     "facebook":  [f"{BM7}/Facebook/Facebook.list", f"{LCE}/Facebook.list", f"{RAB}/Facebook.list"],
     "instagram": [f"{BM7}/Instagram/Instagram.list", f"{LCE}/Instagram.list", f"{RAB}/Instagram.list"],
-    "whatsapp":  [f"{RAB}/Whatsapp.list"],
+    "whatsapp":  [f"{RAB}/WhatsApp.list"],
     "google":    [f"{BM7}/Google/Google.list", f"{LCE}/Google.list", f"{RAB}/Google.list"],
     "apple":     [f"{BM7}/Apple/Apple.list", f"{RAB}/Apple.list"],
     "microsoft": [f"{BM7}/Microsoft/Microsoft.list", f"{LCE}/Microsoft.list", f"{RAB}/Microsoft.list"],
@@ -372,7 +372,7 @@ def main():
             ("Twitter / X", [f"{BM7}/Twitter/Twitter.list", f"{LCE}/Twitter.list"]),
             ("Facebook", [f"{BM7}/Facebook/Facebook.list", f"{LCE}/Facebook.list", f"{RAB}/Facebook.list"]),
             ("Instagram", [f"{BM7}/Instagram/Instagram.list", f"{LCE}/Instagram.list", f"{RAB}/Instagram.list"]),
-            ("WhatsApp", [f"{RAB}/Whatsapp.list"]),
+            ("WhatsApp", [f"{RAB}/WhatsApp.list"]),
         ],
         "global": [
             ("Google", [f"{BM7}/Google/Google.list", f"{LCE}/Google.list", f"{RAB}/Google.list"]),

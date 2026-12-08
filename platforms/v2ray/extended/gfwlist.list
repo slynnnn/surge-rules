@@ -1,6 +1,6 @@
 # v2ray/extended/gfwlist.list — geosite 源格式（domain:/full:/keyword:/regexp:），由 surge-rules 自动转换
 
-# ── 域名集（4412 条）──
+# ── 域名集（4415 条）──
 full:000webhost.com
 full:0rz.tw
 full:1-apple.com.tw
@@ -3019,6 +3019,7 @@ full:putty.org
 full:pximg.net
 full:python.com.tw
 full:qbittorrent.org
+full:qgcmz.com
 full:qgirl.com.tw
 full:qi-gong.me
 full:qianbai.tw
@@ -4023,6 +4024,7 @@ full:vultryhw.com
 full:w-pool.com
 full:w3s.link
 full:waffle1999.com
+full:waifulabs.com
 full:wainao.me
 full:walletconnect.com
 full:walletconnect.org
@@ -4259,6 +4261,7 @@ full:xn--ngstr-lra8j.com
 full:xn--noss43i.com
 full:xn--oiq.cc
 full:xn--p8j9a0d9c9a.xn--q9jyb4c
+full:xn--tiq30f9x7a5ym3tz.com
 full:xn--u2u927b.com
 full:xn--vuqv2cf7wzyig79c.com
 full:xnpool.com

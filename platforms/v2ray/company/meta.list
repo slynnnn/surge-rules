@@ -553,10 +553,8 @@ keyword:instagram
 domain:graph-fallback.instagram.com
 domain:graph.instagram.com
 
-# ── whatsapp（3 条）──
-full:graph.facebook.com
+# ── whatsapp（1 条）──
 keyword:whatsapp
-domain:bintray.com
 
 # ── 仓内补充（3 条）──
 domain:meta.ai

@@ -1,21 +1,7 @@
 # quantumultx/service/whatsapp.list — 由 surge-rules 自动转换（源：rules/service/whatsapp.list）
 
-# ── Rabbit-Spec（30 条）──
-HOST,graph.facebook.com,Whatsapp
+# ── Rabbit-Spec（16 条）──
 HOST-KEYWORD,whatsapp,Whatsapp
-HOST-SUFFIX,bintray.com,Whatsapp
-HOST-SUFFIX,wa.me,Whatsapp
-HOST-SUFFIX,whatsapp-plus.info,Whatsapp
-HOST-SUFFIX,whatsapp-plus.me,Whatsapp
-HOST-SUFFIX,whatsapp-plus.net,Whatsapp
-HOST-SUFFIX,whatsapp.biz,Whatsapp
-HOST-SUFFIX,whatsapp.cc,Whatsapp
-HOST-SUFFIX,whatsapp.com,Whatsapp
-HOST-SUFFIX,whatsapp.info,Whatsapp
-HOST-SUFFIX,whatsapp.net,Whatsapp
-HOST-SUFFIX,whatsapp.org,Whatsapp
-HOST-SUFFIX,whatsapp.tv,Whatsapp
-HOST-SUFFIX,whatsappbrand.com,Whatsapp
 IP-CIDR,108.168.174.0/16,Whatsapp
 IP-CIDR,158.85.224.160/27,Whatsapp
 IP-CIDR,158.85.46.128/27,Whatsapp

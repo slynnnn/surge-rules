@@ -76,14 +76,11 @@ domain:bing-shopping.microsoft-falcon.io
 domain:challenges.cloudflare.com
 domain:edgeservices.bing.com
 
-# ── 其他 AI（351 条）──
-full:7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+# ── 其他 AI（357 条）──
 full:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 full:ai.developer.meta.com
-full:ai.meta.com
 full:aicode.googleapis.com
 full:aida.googleapis.com
-full:aidemos.meta.com
 full:aisandbox-pa.googleapis.com
 full:alkalicore-pa.clients6.google.com
 full:anthropic-com.ghost.io
@@ -141,6 +138,8 @@ full:llama.developer.meta.com
 full:notebooklm-pa.googleapis.com
 full:notebooklm.googleapis.com
 full:o1158394.ingest.us.sentry.io
+full:o207216.ingest.sentry.io
+full:o207216.ingest.us.sentry.io
 full:o33249.ingest.sentry.io
 full:o33249.ingest.us.sentry.io
 full:openai.qualtrics.com
@@ -162,9 +161,11 @@ domain:agentclientprotocol.com
 domain:ai.azure.com
 domain:ai.cloudflare.com
 domain:ai.google.dev
+domain:ai.meta.com
 domain:ai.studio
 domain:aicode.googleapis.com
 domain:aida.googleapis.com
+domain:aidemos.meta.com
 domain:aisandbox-pa.googleapis.com
 domain:aistudio.google.com
 domain:ampcode.com
@@ -287,6 +288,7 @@ domain:grok.com
 domain:grok.x.com
 domain:grokbot.com
 domain:grokipedia.com
+domain:grokusercontent.com
 domain:groq.com
 domain:gspe1-ssl.ls.apple.com
 domain:guzzoni.apple.com
@@ -359,6 +361,7 @@ domain:opal.google
 domain:opal.google.com
 domain:openai.com.cdn.cloudflare.net
 domain:openai.org
+domain:openaimerge.com
 domain:openart.ai
 domain:openclaw.ai
 domain:opencode.ai
@@ -390,12 +393,14 @@ domain:replit.dev
 domain:robinfrontend-pa.googleapis.com
 domain:runway.com
 domain:runwayml.com
+domain:searchgpt.com
 domain:sf16-short-sg.bytedapm.com
 domain:sider.ai
 domain:sillylittleguy.org
 domain:smoot.apple.com
 domain:sora.com
 domain:sourcegraph.com
+domain:spacexsi.com
 domain:spicywriter.com
 domain:sso.amazonaws.com
 domain:stability.ai
@@ -420,6 +425,7 @@ domain:typesafe.ai
 domain:udio.com
 domain:v0.app
 domain:v0.dev
+domain:vibes.ai
 domain:windsurf.build
 domain:windsurf.com
 domain:x.ai

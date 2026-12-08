@@ -1,23 +1,9 @@
 # service/whatsapp.list — 按服务细分类（四源合并去重）
-# 规则数：30
+# 规则数：16
 # 由 scripts/build.py 生成，勿手改；改源请改 build.py
 
-# ── Rabbit-Spec（30 条）──
-DOMAIN,graph.facebook.com
+# ── Rabbit-Spec（16 条）──
 DOMAIN-KEYWORD,whatsapp
-DOMAIN-SUFFIX,bintray.com
-DOMAIN-SUFFIX,wa.me
-DOMAIN-SUFFIX,whatsapp-plus.info
-DOMAIN-SUFFIX,whatsapp-plus.me
-DOMAIN-SUFFIX,whatsapp-plus.net
-DOMAIN-SUFFIX,whatsapp.biz
-DOMAIN-SUFFIX,whatsapp.cc
-DOMAIN-SUFFIX,whatsapp.com
-DOMAIN-SUFFIX,whatsapp.info
-DOMAIN-SUFFIX,whatsapp.net
-DOMAIN-SUFFIX,whatsapp.org
-DOMAIN-SUFFIX,whatsapp.tv
-DOMAIN-SUFFIX,whatsappbrand.com
 IP-CIDR,108.168.174.0/16
 IP-CIDR,158.85.224.160/27
 IP-CIDR,158.85.46.128/27

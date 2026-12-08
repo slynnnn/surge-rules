@@ -1,6 +1,6 @@
 # clash/extended/gfwlist.list — 由 surge-rules 自动转换（源：rules/extended/gfwlist.txt）
 
-# ── 域名集（4412 条）──
+# ── 域名集（4415 条）──
 DOMAIN,000webhost.com
 DOMAIN,0rz.tw
 DOMAIN,1-apple.com.tw
@@ -3019,6 +3019,7 @@ DOMAIN,putty.org
 DOMAIN,pximg.net
 DOMAIN,python.com.tw
 DOMAIN,qbittorrent.org
+DOMAIN,qgcmz.com
 DOMAIN,qgirl.com.tw
 DOMAIN,qi-gong.me
 DOMAIN,qianbai.tw
@@ -4023,6 +4024,7 @@ DOMAIN,vultryhw.com
 DOMAIN,w-pool.com
 DOMAIN,w3s.link
 DOMAIN,waffle1999.com
+DOMAIN,waifulabs.com
 DOMAIN,wainao.me
 DOMAIN,walletconnect.com
 DOMAIN,walletconnect.org
@@ -4259,6 +4261,7 @@ DOMAIN,xn--ngstr-lra8j.com
 DOMAIN,xn--noss43i.com
 DOMAIN,xn--oiq.cc
 DOMAIN,xn--p8j9a0d9c9a.xn--q9jyb4c
+DOMAIN,xn--tiq30f9x7a5ym3tz.com
 DOMAIN,xn--u2u927b.com
 DOMAIN,xn--vuqv2cf7wzyig79c.com
 DOMAIN,xnpool.com

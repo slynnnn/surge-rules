@@ -1,6 +1,6 @@
 # quantumultx/extended/gfwlist.list — 由 surge-rules 自动转换（源：rules/extended/gfwlist.txt）
 
-# ── 域名集（4412 条）──
+# ── 域名集（4415 条）──
 HOST,000webhost.com,Gfwlist
 HOST,0rz.tw,Gfwlist
 HOST,1-apple.com.tw,Gfwlist
@@ -3019,6 +3019,7 @@ HOST,putty.org,Gfwlist
 HOST,pximg.net,Gfwlist
 HOST,python.com.tw,Gfwlist
 HOST,qbittorrent.org,Gfwlist
+HOST,qgcmz.com,Gfwlist
 HOST,qgirl.com.tw,Gfwlist
 HOST,qi-gong.me,Gfwlist
 HOST,qianbai.tw,Gfwlist
@@ -4023,6 +4024,7 @@ HOST,vultryhw.com,Gfwlist
 HOST,w-pool.com,Gfwlist
 HOST,w3s.link,Gfwlist
 HOST,waffle1999.com,Gfwlist
+HOST,waifulabs.com,Gfwlist
 HOST,wainao.me,Gfwlist
 HOST,walletconnect.com,Gfwlist
 HOST,walletconnect.org,Gfwlist
@@ -4259,6 +4261,7 @@ HOST,xn--ngstr-lra8j.com,Gfwlist
 HOST,xn--noss43i.com,Gfwlist
 HOST,xn--oiq.cc,Gfwlist
 HOST,xn--p8j9a0d9c9a.xn--q9jyb4c,Gfwlist
+HOST,xn--tiq30f9x7a5ym3tz.com,Gfwlist
 HOST,xn--u2u927b.com,Gfwlist
 HOST,xn--vuqv2cf7wzyig79c.com,Gfwlist
 HOST,xnpool.com,Gfwlist

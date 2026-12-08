@@ -1,6 +1,6 @@
 # quantumultx/extended/geosite-gfw.list — 由 surge-rules 自动转换（源：rules/extended/geosite-gfw.list）
 
-# ── 默认（4465 条）──
+# ── 默认（4468 条）──
 HOST-SUFFIX,000webhost.com,Geosite-gfw
 HOST-SUFFIX,0rz.tw,Geosite-gfw
 HOST-SUFFIX,1-apple.com.tw,Geosite-gfw
@@ -3075,6 +3075,7 @@ HOST-SUFFIX,putty.org,Geosite-gfw
 HOST-SUFFIX,pximg.net,Geosite-gfw
 HOST-SUFFIX,python.com.tw,Geosite-gfw
 HOST-SUFFIX,qbittorrent.org,Geosite-gfw
+HOST-SUFFIX,qgcmz.com,Geosite-gfw
 HOST-SUFFIX,qgirl.com.tw,Geosite-gfw
 HOST-SUFFIX,qi-gong.me,Geosite-gfw
 HOST-SUFFIX,qianbai.tw,Geosite-gfw
@@ -4080,6 +4081,7 @@ HOST-SUFFIX,vultryhw.com,Geosite-gfw
 HOST-SUFFIX,w-pool.com,Geosite-gfw
 HOST-SUFFIX,w3s.link,Geosite-gfw
 HOST-SUFFIX,waffle1999.com,Geosite-gfw
+HOST-SUFFIX,waifulabs.com,Geosite-gfw
 HOST-SUFFIX,wainao.me,Geosite-gfw
 HOST-SUFFIX,walletconnect.com,Geosite-gfw
 HOST-SUFFIX,walletconnect.org,Geosite-gfw
@@ -4312,6 +4314,7 @@ HOST-SUFFIX,xn--ngstr-lra8j.com,Geosite-gfw
 HOST-SUFFIX,xn--noss43i.com,Geosite-gfw
 HOST-SUFFIX,xn--oiq.cc,Geosite-gfw
 HOST-SUFFIX,xn--p8j9a0d9c9a.xn--q9jyb4c,Geosite-gfw
+HOST-SUFFIX,xn--tiq30f9x7a5ym3tz.com,Geosite-gfw
 HOST-SUFFIX,xn--u2u927b.com,Geosite-gfw
 HOST-SUFFIX,xn--vuqv2cf7wzyig79c.com,Geosite-gfw
 HOST-SUFFIX,xnpool.com,Geosite-gfw

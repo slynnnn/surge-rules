@@ -1,6 +1,6 @@
 # quantumultx/extended/geosite-geolocation-not-cn.list — 由 surge-rules 自动转换（源：rules/extended/geosite-geolocation-not-cn.list）
 
-# ── 默认（27251 条）──
+# ── 默认（27261 条）──
 HOST,1password.drift.click,Geosite-geolocation-not-cn
 HOST,3dns-1.adobe.com,Geosite-geolocation-not-cn
 HOST,3dns-2.adobe.com,Geosite-geolocation-not-cn
@@ -50,7 +50,6 @@ HOST,api.viu.now.com,Geosite-geolocation-not-cn
 HOST,apkmirror.disqus.com,Geosite-geolocation-not-cn
 HOST,apl-hamivideo.cdn.hinet.net,Geosite-geolocation-not-cn
 HOST,apple-tv-plus-press.apple.com,Geosite-geolocation-not-cn
-HOST,apple.com.akadns.net,Geosite-geolocation-not-cn
 HOST,appleworldwidedeveloper.hb-api.omtrdc.net,Geosite-geolocation-not-cn
 HOST,appleworldwidedeveloper.sc.omtrdc.net,Geosite-geolocation-not-cn
 HOST,appsgenaiserver-pa.clients.google.com,Geosite-geolocation-not-cn
@@ -102,7 +101,6 @@ HOST,clients1.google.com,Geosite-geolocation-not-cn
 HOST,cloudaicompanion.googleapis.com,Geosite-geolocation-not-cn
 HOST,cloudcode-pa.googleapis.com,Geosite-geolocation-not-cn
 HOST,cloudsync-prod.s3.amazonaws.com,Geosite-geolocation-not-cn
-HOST,configuration-lb.ls-apple.com.akadns.net,Geosite-geolocation-not-cn
 HOST,copilot-proxy.githubusercontent.com,Geosite-geolocation-not-cn
 HOST,copilot-telemetry-service.githubusercontent.com,Geosite-geolocation-not-cn
 HOST,copilot-telemetry.githubusercontent.com,Geosite-geolocation-not-cn
@@ -415,7 +413,6 @@ HOST,psg-int-eastus.cloudapp.net,Geosite-geolocation-not-cn
 HOST,pubg1.battleye.com,Geosite-geolocation-not-cn
 HOST,public-us-pingsx.api.clonoth.com,Geosite-geolocation-not-cn
 HOST,publicca.googleapis.com,Geosite-geolocation-not-cn
-HOST,push-apple.com.akadns.net,Geosite-geolocation-not-cn
 HOST,pvr-hamivideo.cdn.hinet.net,Geosite-geolocation-not-cn
 HOST,q676790b.pmhcjk.com,Geosite-geolocation-not-cn
 HOST,qualcomm.sc.omtrdc.net,Geosite-geolocation-not-cn
@@ -768,7 +765,6 @@ HOST,wwis-dubc1-vip96.adobe.com,Geosite-geolocation-not-cn
 HOST,wwis-dubc1-vip97.adobe.com,Geosite-geolocation-not-cn
 HOST,wwis-dubc1-vip98.adobe.com,Geosite-geolocation-not-cn
 HOST,wwis-dubc1-vip99.adobe.com,Geosite-geolocation-not-cn
-HOST,www-cdn.icloud.com.akadns.net,Geosite-geolocation-not-cn
 HOST,www.microsoft.com,Geosite-geolocation-not-cn
 HOST,www.quora.com.cdn.cloudflare.net,Geosite-geolocation-not-cn
 HOST,xtls.github.io,Geosite-geolocation-not-cn
@@ -5547,6 +5543,9 @@ HOST-SUFFIX,bybit-global.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,bybit.biz,Geosite-geolocation-not-cn
 HOST-SUFFIX,bybit.cloud,Geosite-geolocation-not-cn
 HOST-SUFFIX,bybit.com,Geosite-geolocation-not-cn
+HOST-SUFFIX,bybit.eu,Geosite-geolocation-not-cn
+HOST-SUFFIX,bybit.kz,Geosite-geolocation-not-cn
+HOST-SUFFIX,bybit.org,Geosite-geolocation-not-cn
 HOST-SUFFIX,bybitglobal.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,bycbe.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,bycsi.com,Geosite-geolocation-not-cn
@@ -9557,7 +9556,9 @@ HOST-SUFFIX,fetishshrine.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,fetlife.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,ff.im,Geosite-geolocation-not-cn
 HOST-SUFFIX,ffacebook.com,Geosite-geolocation-not-cn
+HOST-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,ffddff.com,Geosite-geolocation-not-cn
+HOST-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de,Geosite-geolocation-not-cn
 HOST-SUFFIX,fffdm.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,fffucked.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,fflick.com,Geosite-geolocation-not-cn
@@ -18263,6 +18264,7 @@ HOST-SUFFIX,opac-project.eu,Geosite-geolocation-not-cn
 HOST-SUFFIX,open.firstory.me,Geosite-geolocation-not-cn
 HOST-SUFFIX,openai.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,openai.org,Geosite-geolocation-not-cn
+HOST-SUFFIX,openaimerge.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,openamt.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,openapiplatform.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,openapiservice.com,Geosite-geolocation-not-cn
@@ -18748,6 +18750,7 @@ HOST-SUFFIX,paysitesreviews.net,Geosite-geolocation-not-cn
 HOST-SUFFIX,paywb.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,paywb.ru,Geosite-geolocation-not-cn
 HOST-SUFFIX,payypal.com,Geosite-geolocation-not-cn
+HOST-SUFFIX,payzonaecom.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,pbabes.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,pbjar1205.pro,Geosite-geolocation-not-cn
 HOST-SUFFIX,pbs.org,Geosite-geolocation-not-cn
@@ -19910,6 +19913,7 @@ HOST-SUFFIX,qcmod.xyz,Geosite-geolocation-not-cn
 HOST-SUFFIX,qcomgeo2.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,qctconnect.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,qdiehzz7.me,Geosite-geolocation-not-cn
+HOST-SUFFIX,qgcmz.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,qgirl.com.tw,Geosite-geolocation-not-cn
 HOST-SUFFIX,qi-gong.me,Geosite-geolocation-not-cn
 HOST-SUFFIX,qianbai.tw,Geosite-geolocation-not-cn
@@ -20963,6 +20967,7 @@ HOST-SUFFIX,seaporn.org,Geosite-geolocation-not-cn
 HOST-SUFFIX,search.aol.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,search.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,search.xxx,Geosite-geolocation-not-cn
+HOST-SUFFIX,searchgpt.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,searchlightpictures.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,searx.me,Geosite-geolocation-not-cn
 HOST-SUFFIX,seasidestory.tokyo,Geosite-geolocation-not-cn
@@ -24416,6 +24421,7 @@ HOST-SUFFIX,viacomcbspressexpress.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,viber.co,Geosite-geolocation-not-cn
 HOST-SUFFIX,viber.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,viber.me,Geosite-geolocation-not-cn
+HOST-SUFFIX,vibes.ai,Geosite-geolocation-not-cn
 HOST-SUFFIX,victimsofcommunism.org,Geosite-geolocation-not-cn
 HOST-SUFFIX,vid.me,Geosite-geolocation-not-cn
 HOST-SUFFIX,vidble.com,Geosite-geolocation-not-cn
@@ -25107,6 +25113,7 @@ HOST-SUFFIX,waa.tw,Geosite-geolocation-not-cn
 HOST-SUFFIX,waccas.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,wadax.ne.jp,Geosite-geolocation-not-cn
 HOST-SUFFIX,waffle1999.com,Geosite-geolocation-not-cn
+HOST-SUFFIX,waifulabs.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,waildberies.ru,Geosite-geolocation-not-cn
 HOST-SUFFIX,wainao.me,Geosite-geolocation-not-cn
 HOST-SUFFIX,waisongcha.com,Geosite-geolocation-not-cn
@@ -25711,6 +25718,7 @@ HOST-SUFFIX,wsjmediakit.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,wsjplus.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,wsjshop.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,wsjwine.com,Geosite-geolocation-not-cn
+HOST-SUFFIX,wsot2022.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,wtfpass.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,wtfpeople.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,wtmobile.com,Geosite-geolocation-not-cn
@@ -26086,6 +26094,7 @@ HOST-SUFFIX,xn--r8jwklh769hk43amcfoyl3z3a.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,xn--ruq8a011kt6y.xn--hxt814e,Geosite-geolocation-not-cn
 HOST-SUFFIX,xn--sgt856gbjl.cc,Geosite-geolocation-not-cn
 HOST-SUFFIX,xn--sjqr38j.com,Geosite-geolocation-not-cn
+HOST-SUFFIX,xn--tiq30f9x7a5ym3tz.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,xn--tkry91n.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,xn--u2u927b.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,xn--ubt498knmf.com,Geosite-geolocation-not-cn
@@ -26658,6 +26667,7 @@ HOST-SUFFIX,yazhouse8.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,yb-payment.ru,Geosite-geolocation-not-cn
 HOST-SUFFIX,yccdn.ru,Geosite-geolocation-not-cn
 HOST-SUFFIX,yclients.com,Geosite-geolocation-not-cn
+HOST-SUFFIX,yclients.ru,Geosite-geolocation-not-cn
 HOST-SUFFIX,ycombinator.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,ydb.tech,Geosite-geolocation-not-cn
 HOST-SUFFIX,ydn.com.tw,Geosite-geolocation-not-cn

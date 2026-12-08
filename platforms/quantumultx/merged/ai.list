@@ -78,14 +78,11 @@ HOST-SUFFIX,bing-shopping.microsoft-falcon.io,AI
 HOST-SUFFIX,challenges.cloudflare.com,AI
 HOST-SUFFIX,edgeservices.bing.com,AI
 
-# ── 其他 AI（356 条）──
-HOST,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe,AI
+# ── 其他 AI（362 条）──
 HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,AI
 HOST,ai.developer.meta.com,AI
-HOST,ai.meta.com,AI
 HOST,aicode.googleapis.com,AI
 HOST,aida.googleapis.com,AI
-HOST,aidemos.meta.com,AI
 HOST,aisandbox-pa.googleapis.com,AI
 HOST,alkalicore-pa.clients6.google.com,AI
 HOST,anthropic-com.ghost.io,AI
@@ -143,6 +140,8 @@ HOST,llama.developer.meta.com,AI
 HOST,notebooklm-pa.googleapis.com,AI
 HOST,notebooklm.googleapis.com,AI
 HOST,o1158394.ingest.us.sentry.io,AI
+HOST,o207216.ingest.sentry.io,AI
+HOST,o207216.ingest.us.sentry.io,AI
 HOST,o33249.ingest.sentry.io,AI
 HOST,o33249.ingest.us.sentry.io,AI
 HOST,openai.qualtrics.com,AI
@@ -164,9 +163,11 @@ HOST-SUFFIX,agentclientprotocol.com,AI
 HOST-SUFFIX,ai.azure.com,AI
 HOST-SUFFIX,ai.cloudflare.com,AI
 HOST-SUFFIX,ai.google.dev,AI
+HOST-SUFFIX,ai.meta.com,AI
 HOST-SUFFIX,ai.studio,AI
 HOST-SUFFIX,aicode.googleapis.com,AI
 HOST-SUFFIX,aida.googleapis.com,AI
+HOST-SUFFIX,aidemos.meta.com,AI
 HOST-SUFFIX,aisandbox-pa.googleapis.com,AI
 HOST-SUFFIX,aistudio.google.com,AI
 HOST-SUFFIX,ampcode.com,AI
@@ -289,6 +290,7 @@ HOST-SUFFIX,grok.com,AI
 HOST-SUFFIX,grok.x.com,AI
 HOST-SUFFIX,grokbot.com,AI
 HOST-SUFFIX,grokipedia.com,AI
+HOST-SUFFIX,grokusercontent.com,AI
 HOST-SUFFIX,groq.com,AI
 HOST-SUFFIX,gspe1-ssl.ls.apple.com,AI
 HOST-SUFFIX,guzzoni.apple.com,AI
@@ -361,6 +363,7 @@ HOST-SUFFIX,opal.google,AI
 HOST-SUFFIX,opal.google.com,AI
 HOST-SUFFIX,openai.com.cdn.cloudflare.net,AI
 HOST-SUFFIX,openai.org,AI
+HOST-SUFFIX,openaimerge.com,AI
 HOST-SUFFIX,openart.ai,AI
 HOST-SUFFIX,openclaw.ai,AI
 HOST-SUFFIX,opencode.ai,AI
@@ -392,12 +395,14 @@ HOST-SUFFIX,replit.dev,AI
 HOST-SUFFIX,robinfrontend-pa.googleapis.com,AI
 HOST-SUFFIX,runway.com,AI
 HOST-SUFFIX,runwayml.com,AI
+HOST-SUFFIX,searchgpt.com,AI
 HOST-SUFFIX,sf16-short-sg.bytedapm.com,AI
 HOST-SUFFIX,sider.ai,AI
 HOST-SUFFIX,sillylittleguy.org,AI
 HOST-SUFFIX,smoot.apple.com,AI
 HOST-SUFFIX,sora.com,AI
 HOST-SUFFIX,sourcegraph.com,AI
+HOST-SUFFIX,spacexsi.com,AI
 HOST-SUFFIX,spicywriter.com,AI
 HOST-SUFFIX,sso.amazonaws.com,AI
 HOST-SUFFIX,stability.ai,AI
@@ -422,6 +427,7 @@ HOST-SUFFIX,typesafe.ai,AI
 HOST-SUFFIX,udio.com,AI
 HOST-SUFFIX,v0.app,AI
 HOST-SUFFIX,v0.dev,AI
+HOST-SUFFIX,vibes.ai,AI
 HOST-SUFFIX,windsurf.build,AI
 HOST-SUFFIX,windsurf.com,AI
 HOST-SUFFIX,x.ai,AI

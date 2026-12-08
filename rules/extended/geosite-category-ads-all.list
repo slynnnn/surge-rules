@@ -1,6 +1,6 @@
 # extended/geosite-category-ads-all.list — MetaCubeX geosite:category-ads-all
 # 源：MetaCubeX/meta-rules-dat（GPL-3.0）
-# 规则数：909
+# 规则数：911
 # 扩展集：不进 Ochiai.conf 默认引用链，按 rules/extended/README.md 说明按需引用
 
 DOMAIN,1l-hit.mail.ru
@@ -103,6 +103,8 @@ DOMAIN,mc.yango.com
 DOMAIN,metrics.21-school.ru
 DOMAIN,metrika.kontur.ru
 DOMAIN,new-adv.ozon.ru
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,o207216.ingest.us.sentry.io
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,o4504926511693824.ingest.sentry.io

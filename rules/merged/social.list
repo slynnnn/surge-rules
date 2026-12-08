@@ -1,9 +1,8 @@
 # social.list — 多源合一（blackmatrix7 + LceAn + Rabbit-Spec + Sukka）
-# 规则数：693
+# 规则数：690
 # 由 scripts/build.py 生成，勿手改；改源请改 build.py
 
-# ── Telegram（59 条）──
-DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+# ── Telegram（58 条）──
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,api.imem.app
 DOMAIN,api.swiftgram.app
@@ -685,10 +684,8 @@ DOMAIN-KEYWORD,instagram
 DOMAIN-SUFFIX,graph-fallback.instagram.com
 DOMAIN-SUFFIX,graph.instagram.com
 
-# ── WhatsApp（18 条）──
-DOMAIN,graph.facebook.com
+# ── WhatsApp（16 条）──
 DOMAIN-KEYWORD,whatsapp
-DOMAIN-SUFFIX,bintray.com
 IP-CIDR,108.168.174.0/16
 IP-CIDR,158.85.224.160/27
 IP-CIDR,158.85.46.128/27

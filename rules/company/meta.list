@@ -1,5 +1,5 @@
 # company/meta.list — 按企业细分类（旗下服务打包）
-# 规则数：604
+# 规则数：602
 # 由 scripts/build.py 生成，勿手改；改源请改 build.py
 
 # ── facebook（580 条）──
@@ -589,10 +589,8 @@ DOMAIN-KEYWORD,instagram
 DOMAIN-SUFFIX,graph-fallback.instagram.com
 DOMAIN-SUFFIX,graph.instagram.com
 
-# ── whatsapp（18 条）──
-DOMAIN,graph.facebook.com
+# ── whatsapp（16 条）──
 DOMAIN-KEYWORD,whatsapp
-DOMAIN-SUFFIX,bintray.com
 IP-CIDR,108.168.174.0/16
 IP-CIDR,158.85.224.160/27
 IP-CIDR,158.85.46.128/27

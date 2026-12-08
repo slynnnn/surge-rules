@@ -586,10 +586,8 @@ HOST-KEYWORD,instagram,Meta
 HOST-SUFFIX,graph-fallback.instagram.com,Meta
 HOST-SUFFIX,graph.instagram.com,Meta
 
-# ── whatsapp（18 条）──
-HOST,graph.facebook.com,Meta
+# ── whatsapp（16 条）──
 HOST-KEYWORD,whatsapp,Meta
-HOST-SUFFIX,bintray.com,Meta
 IP-CIDR,108.168.174.0/16,Meta
 IP-CIDR,158.85.224.160/27,Meta
 IP-CIDR,158.85.46.128/27,Meta

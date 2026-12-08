@@ -1804,7 +1804,7 @@ IP-CIDR,208.64.200.0/22
 IP-CIDR,208.78.164.0/22
 IP-CIDR,45.121.184.0/24
 
-# ── Sukka 全球（1178 条）──
+# ── Sukka 全球（1179 条）──
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,ccmdl.adobe.com
 DOMAIN,community.oneplus.com
@@ -2714,6 +2714,7 @@ DOMAIN-SUFFIX,signal.art
 DOMAIN-SUFFIX,signal.org
 DOMAIN-SUFFIX,signalusers.org
 DOMAIN-SUFFIX,silca.cc
+DOMAIN-SUFFIX,singaporeair.com
 DOMAIN-SUFFIX,sk
 DOMAIN-SUFFIX,sketch.cloud
 DOMAIN-SUFFIX,sketch.com

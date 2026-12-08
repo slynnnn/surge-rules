@@ -1,6 +1,6 @@
 # extended/gfwlist.txt — GFWList 域名集
 # 源：gfwlist/gfwlist（LGPL-2.1）
-# 域名数：4412
+# 域名数：4415
 # 扩展集：不进 Ochiai.conf 默认引用链，按 rules/extended/README.md 说明按需引用
 
 000webhost.com
@@ -3021,6 +3021,7 @@ putty.org
 pximg.net
 python.com.tw
 qbittorrent.org
+qgcmz.com
 qgirl.com.tw
 qi-gong.me
 qianbai.tw
@@ -4025,6 +4026,7 @@ vultryhw.com
 w-pool.com
 w3s.link
 waffle1999.com
+waifulabs.com
 wainao.me
 walletconnect.com
 walletconnect.org
@@ -4261,6 +4263,7 @@ xn--ngstr-lra8j.com
 xn--noss43i.com
 xn--oiq.cc
 xn--p8j9a0d9c9a.xn--q9jyb4c
+xn--tiq30f9x7a5ym3tz.com
 xn--u2u927b.com
 xn--vuqv2cf7wzyig79c.com
 xnpool.com
