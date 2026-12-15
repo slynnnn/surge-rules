@@ -1,6 +1,6 @@
 # extended/geosite-geolocation-cn.list — MetaCubeX geosite:geolocation-cn
 # 源：MetaCubeX/meta-rules-dat（GPL-3.0）
-# 规则数：5574
+# 规则数：5571
 # 扩展集：不进 Ochiai.conf 默认引用链，按 rules/extended/README.md 说明按需引用
 
 DOMAIN,ai.zhaomi.cn
@@ -416,7 +416,6 @@ DOMAIN-SUFFIX,88y.cn
 DOMAIN-SUFFIX,8btc.com
 DOMAIN-SUFFIX,8m2.net
 DOMAIN-SUFFIX,8uri.cn
-DOMAIN-SUFFIX,900.la
 DOMAIN-SUFFIX,900cha.com
 DOMAIN-SUFFIX,91.com
 DOMAIN-SUFFIX,917.com
@@ -539,7 +538,6 @@ DOMAIN-SUFFIX,akikocorp.cn
 DOMAIN-SUFFIX,akspeedy.com
 DOMAIN-SUFFIX,aldwx.com
 DOMAIN-SUFFIX,ali213.net
-DOMAIN-SUFFIX,alicloudccp.com
 DOMAIN-SUFFIX,aligames.com
 DOMAIN-SUFFIX,alipan.com
 DOMAIN-SUFFIX,alittle-tea.com
@@ -3898,6 +3896,7 @@ DOMAIN-SUFFIX,qingsongchou.com
 DOMAIN-SUFFIX,qingstor.com
 DOMAIN-SUFFIX,qingting.fm
 DOMAIN-SUFFIX,qingtingai.net
+DOMAIN-SUFFIX,qingtingfm.com
 DOMAIN-SUFFIX,qiniu.com
 DOMAIN-SUFFIX,qiniucdn.com
 DOMAIN-SUFFIX,qiniudn.com
@@ -3964,8 +3963,6 @@ DOMAIN-SUFFIX,qwdjapp.com
 DOMAIN-SUFFIX,qweather.com
 DOMAIN-SUFFIX,qweather.net
 DOMAIN-SUFFIX,qweatherapi.com
-DOMAIN-SUFFIX,qwen.ai
-DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qwps.cn
 DOMAIN-SUFFIX,qyer.com
 DOMAIN-SUFFIX,qyerstatic.com

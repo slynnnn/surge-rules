@@ -1,6 +1,6 @@
 # quantumultx/extended/gfwlist.list — 由 surge-rules 自动转换（源：rules/extended/gfwlist.txt）
 
-# ── 域名集（4415 条）──
+# ── 域名集（4417 条）──
 HOST,000webhost.com,Gfwlist
 HOST,0rz.tw,Gfwlist
 HOST,1-apple.com.tw,Gfwlist
@@ -546,6 +546,7 @@ HOST,business.page,Gfwlist
 HOST,businessinsider.com,Gfwlist
 HOST,businesstoday.com.tw,Gfwlist
 HOST,busu.org,Gfwlist
+HOST,buygpt.pro,Gfwlist
 HOST,buzzorange.com,Gfwlist
 HOST,buzzsprout.com,Gfwlist
 HOST,bvpn.com,Gfwlist
@@ -788,6 +789,7 @@ HOST,codeshare.io,Gfwlist
 HOST,codeskulptor.org,Gfwlist
 HOST,cofacts.tw,Gfwlist
 HOST,coffeemanga.to,Gfwlist
+HOST,cohere.com,Gfwlist
 HOST,coinbase.com,Gfwlist
 HOST,coinbene.com,Gfwlist
 HOST,coinex.com,Gfwlist

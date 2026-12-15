@@ -1,6 +1,6 @@
 # quantumultx/extended/geosite-gfw.list — 由 surge-rules 自动转换（源：rules/extended/geosite-gfw.list）
 
-# ── 默认（4468 条）──
+# ── 默认（4470 条）──
 HOST-SUFFIX,000webhost.com,Geosite-gfw
 HOST-SUFFIX,0rz.tw,Geosite-gfw
 HOST-SUFFIX,1-apple.com.tw,Geosite-gfw
@@ -611,6 +611,7 @@ HOST-SUFFIX,business.page,Geosite-gfw
 HOST-SUFFIX,businessinsider.com,Geosite-gfw
 HOST-SUFFIX,businesstoday.com.tw,Geosite-gfw
 HOST-SUFFIX,busu.org,Geosite-gfw
+HOST-SUFFIX,buygpt.pro,Geosite-gfw
 HOST-SUFFIX,buzzorange.com,Geosite-gfw
 HOST-SUFFIX,buzzsprout.com,Geosite-gfw
 HOST-SUFFIX,bvpn.com,Geosite-gfw
@@ -850,6 +851,7 @@ HOST-SUFFIX,codeshare.io,Geosite-gfw
 HOST-SUFFIX,codeskulptor.org,Geosite-gfw
 HOST-SUFFIX,cofacts.tw,Geosite-gfw
 HOST-SUFFIX,coffeemanga.to,Geosite-gfw
+HOST-SUFFIX,cohere.com,Geosite-gfw
 HOST-SUFFIX,coinbase.com,Geosite-gfw
 HOST-SUFFIX,coinbene.com,Geosite-gfw
 HOST-SUFFIX,coinex.com,Geosite-gfw

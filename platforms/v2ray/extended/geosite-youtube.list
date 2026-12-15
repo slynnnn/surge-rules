@@ -1,6 +1,6 @@
 # v2ray/extended/geosite-youtube.list — geosite 源格式（domain:/full:/keyword:/regexp:），由 surge-rules 自动转换
 
-# ── 默认（190 条）──
+# ── 默认（191 条）──
 full:3
 full:c
 full:e
@@ -22,6 +22,7 @@ domain:wide-youtube.l.google.com
 domain:withyoutube.com
 domain:youtu.be
 domain:youtube
+domain:youtube-3rd-party.com
 domain:youtube-nocookie.com
 domain:youtube-ui.l.google.com
 domain:youtube.ae

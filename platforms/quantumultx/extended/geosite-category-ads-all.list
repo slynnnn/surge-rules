@@ -1,6 +1,6 @@
 # quantumultx/extended/geosite-category-ads-all.list — 由 surge-rules 自动转换（源：rules/extended/geosite-category-ads-all.list）
 
-# ── 默认（911 条）──
+# ── 默认（916 条）──
 HOST,1l-hit.mail.ru,Geosite-category-ads-all
 HOST,1l-hit.vkplay.ru,Geosite-category-ads-all
 HOST,ad-channel.diwodiwo.xyz,Geosite-category-ads-all
@@ -165,7 +165,6 @@ HOST,xray.mail.ru,Geosite-category-ads-all
 HOST-SUFFIX,1rx.io,Geosite-category-ads-all
 HOST-SUFFIX,2mdn-cn.net,Geosite-category-ads-all
 HOST-SUFFIX,2mdn.net,Geosite-category-ads-all
-HOST-SUFFIX,51.la,Geosite-category-ads-all
 HOST-SUFFIX,51y5.net,Geosite-category-ads-all
 HOST-SUFFIX,7box.vip,Geosite-category-ads-all
 HOST-SUFFIX,a.adtng.com,Geosite-category-ads-all
@@ -176,6 +175,8 @@ HOST-SUFFIX,a.youdao.com,Geosite-category-ads-all
 HOST-SUFFIX,aaid.umeng.com,Geosite-category-ads-all
 HOST-SUFFIX,aaxads.com,Geosite-category-ads-all
 HOST-SUFFIX,acjs.aliyun.com,Geosite-category-ads-all
+HOST-SUFFIX,ad-cdn.qingting.fm,Geosite-category-ads-all
+HOST-SUFFIX,ad-cdn.qtfm.cn,Geosite-category-ads-all
 HOST-SUFFIX,ad-delivery.net,Geosite-category-ads-all
 HOST-SUFFIX,ad-srv.net,Geosite-category-ads-all
 HOST-SUFFIX,ad.12306.cn,Geosite-category-ads-all
@@ -191,7 +192,9 @@ HOST-SUFFIX,ad.m.iqiyi.com,Geosite-category-ads-all
 HOST-SUFFIX,ad.mail.ru,Geosite-category-ads-all
 HOST-SUFFIX,ad.mi.com,Geosite-category-ads-all
 HOST-SUFFIX,ad.mobile.youku.com,Geosite-category-ads-all
+HOST-SUFFIX,ad.qingting.fm,Geosite-category-ads-all
 HOST-SUFFIX,ad.qq.com,Geosite-category-ads-all
+HOST-SUFFIX,ad.qtfm.cn,Geosite-category-ads-all
 HOST-SUFFIX,ad.qun.qq.com,Geosite-category-ads-all
 HOST-SUFFIX,ad.sina.com.cn,Geosite-category-ads-all
 HOST-SUFFIX,ad.tencentmusic.com,Geosite-category-ads-all
@@ -238,6 +241,8 @@ HOST-SUFFIX,adjust.io,Geosite-category-ads-all
 HOST-SUFFIX,adjust.net.in,Geosite-category-ads-all
 HOST-SUFFIX,adjust.world,Geosite-category-ads-all
 HOST-SUFFIX,adkwai.com,Geosite-category-ads-all
+HOST-SUFFIX,adlaunch.qingting.fm,Geosite-category-ads-all
+HOST-SUFFIX,adlaunch.qtfm.cn,Geosite-category-ads-all
 HOST-SUFFIX,admetrica.ru,Geosite-category-ads-all
 HOST-SUFFIX,admob-cn.com,Geosite-category-ads-all
 HOST-SUFFIX,admob.com,Geosite-category-ads-all
@@ -454,7 +459,6 @@ HOST-SUFFIX,cupid.iqiyi.com,Geosite-category-ads-all
 HOST-SUFFIX,cxhub.ru,Geosite-category-ads-all
 HOST-SUFFIX,da.hunantv.com,Geosite-category-ads-all
 HOST-SUFFIX,da.mgtv.com,Geosite-category-ads-all
-HOST-SUFFIX,data.flurry.com,Geosite-category-ads-all
 HOST-SUFFIX,data.mistat.india.xiaomi.com,Geosite-category-ads-all
 HOST-SUFFIX,data.mistat.intl.xiaomi.com,Geosite-category-ads-all
 HOST-SUFFIX,data.mistat.rus.xiaomi.com,Geosite-category-ads-all
@@ -467,6 +471,7 @@ HOST-SUFFIX,dig.bdurl.net,Geosite-category-ads-all
 HOST-SUFFIX,doubleclick-cn.net,Geosite-category-ads-all
 HOST-SUFFIX,doubleclick.cn,Geosite-category-ads-all
 HOST-SUFFIX,doubleclick.com,Geosite-category-ads-all
+HOST-SUFFIX,doubleclick.ne.jp,Geosite-category-ads-all
 HOST-SUFFIX,doubleclick.net,Geosite-category-ads-all
 HOST-SUFFIX,drmcmm.baidu.com,Geosite-category-ads-all
 HOST-SUFFIX,dt.dbankcloud.ru,Geosite-category-ads-all

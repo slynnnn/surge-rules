@@ -1,6 +1,6 @@
 # quantumultx/extended/geosite-geolocation-cn.list — 由 surge-rules 自动转换（源：rules/extended/geosite-geolocation-cn.list）
 
-# ── 默认（5574 条）──
+# ── 默认（5571 条）──
 HOST,ai.zhaomi.cn,Geosite-geolocation-cn
 HOST,api.blipsandchitz.me,Geosite-geolocation-cn
 HOST,app.moegirl.org.cn,Geosite-geolocation-cn
@@ -414,7 +414,6 @@ HOST-SUFFIX,88y.cn,Geosite-geolocation-cn
 HOST-SUFFIX,8btc.com,Geosite-geolocation-cn
 HOST-SUFFIX,8m2.net,Geosite-geolocation-cn
 HOST-SUFFIX,8uri.cn,Geosite-geolocation-cn
-HOST-SUFFIX,900.la,Geosite-geolocation-cn
 HOST-SUFFIX,900cha.com,Geosite-geolocation-cn
 HOST-SUFFIX,91.com,Geosite-geolocation-cn
 HOST-SUFFIX,917.com,Geosite-geolocation-cn
@@ -537,7 +536,6 @@ HOST-SUFFIX,akikocorp.cn,Geosite-geolocation-cn
 HOST-SUFFIX,akspeedy.com,Geosite-geolocation-cn
 HOST-SUFFIX,aldwx.com,Geosite-geolocation-cn
 HOST-SUFFIX,ali213.net,Geosite-geolocation-cn
-HOST-SUFFIX,alicloudccp.com,Geosite-geolocation-cn
 HOST-SUFFIX,aligames.com,Geosite-geolocation-cn
 HOST-SUFFIX,alipan.com,Geosite-geolocation-cn
 HOST-SUFFIX,alittle-tea.com,Geosite-geolocation-cn
@@ -3896,6 +3894,7 @@ HOST-SUFFIX,qingsongchou.com,Geosite-geolocation-cn
 HOST-SUFFIX,qingstor.com,Geosite-geolocation-cn
 HOST-SUFFIX,qingting.fm,Geosite-geolocation-cn
 HOST-SUFFIX,qingtingai.net,Geosite-geolocation-cn
+HOST-SUFFIX,qingtingfm.com,Geosite-geolocation-cn
 HOST-SUFFIX,qiniu.com,Geosite-geolocation-cn
 HOST-SUFFIX,qiniucdn.com,Geosite-geolocation-cn
 HOST-SUFFIX,qiniudn.com,Geosite-geolocation-cn
@@ -3962,8 +3961,6 @@ HOST-SUFFIX,qwdjapp.com,Geosite-geolocation-cn
 HOST-SUFFIX,qweather.com,Geosite-geolocation-cn
 HOST-SUFFIX,qweather.net,Geosite-geolocation-cn
 HOST-SUFFIX,qweatherapi.com,Geosite-geolocation-cn
-HOST-SUFFIX,qwen.ai,Geosite-geolocation-cn
-HOST-SUFFIX,qwenlm.ai,Geosite-geolocation-cn
 HOST-SUFFIX,qwps.cn,Geosite-geolocation-cn
 HOST-SUFFIX,qyer.com,Geosite-geolocation-cn
 HOST-SUFFIX,qyerstatic.com,Geosite-geolocation-cn

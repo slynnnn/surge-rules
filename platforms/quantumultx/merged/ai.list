@@ -78,13 +78,17 @@ HOST-SUFFIX,bing-shopping.microsoft-falcon.io,AI
 HOST-SUFFIX,challenges.cloudflare.com,AI
 HOST-SUFFIX,edgeservices.bing.com,AI
 
-# ── 其他 AI（362 条）──
+# ── 其他 AI（371 条）──
 HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,AI
 HOST,ai.developer.meta.com,AI
+HOST,aicode.clients.google.com,AI
+HOST,aicode.clients6.google.com,AI
 HOST,aicode.googleapis.com,AI
 HOST,aida.googleapis.com,AI
 HOST,aisandbox-pa.googleapis.com,AI
+HOST,alkalicore-pa.clients.google.com,AI
 HOST,alkalicore-pa.clients6.google.com,AI
+HOST,alkalimakersuite-pa.clients.google.com,AI
 HOST,anthropic-com.ghost.io,AI
 HOST,anthropic.auth0.com,AI
 HOST,anthropic.com.cdn.cloudflare.net,AI
@@ -92,6 +96,7 @@ HOST,antigravity-pa.googleapis.com,AI
 HOST,antigravity-unleash.goog,AI
 HOST,antigravity.google,AI
 HOST,antigravity.googleapis.com,AI
+HOST,antigravity.static.usercontent.goog,AI
 HOST,api.cloudflare.com,AI
 HOST,api.github.com,AI
 HOST,api.jetbrains.ai,AI
@@ -157,6 +162,7 @@ HOST,servd-anthropic-website.b-cdn.net,AI
 HOST,server.codeium.com,AI
 HOST,server.self-serve.windsurf.com,AI
 HOST,storage.googleapis.com,AI
+HOST,webchannel-alkalimakersuite-pa.clients.google.com,AI
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,AI
 HOST-SUFFIX,abtestvm-sg.bytedance.com,AI
 HOST-SUFFIX,agentclientprotocol.com,AI
@@ -384,6 +390,9 @@ HOST-SUFFIX,pplx.ai,AI
 HOST-SUFFIX,q.eu-central-1.amazonaws.com,AI
 HOST-SUFFIX,q.us-east-1.amazonaws.com,AI
 HOST-SUFFIX,qoder.com,AI
+HOST-SUFFIX,qwen.ai,AI
+HOST-SUFFIX,qwen.com,AI
+HOST-SUFFIX,qwenlm.ai,AI
 HOST-SUFFIX,recraft.ai,AI
 HOST-SUFFIX,repl.co,AI
 HOST-SUFFIX,repl.it,AI

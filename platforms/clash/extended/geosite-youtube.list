@@ -1,6 +1,6 @@
 # clash/extended/geosite-youtube.list — 由 surge-rules 自动转换（源：rules/extended/geosite-youtube.list）
 
-# ── 默认（190 条）──
+# ── 默认（191 条）──
 DOMAIN,3
 DOMAIN,c
 DOMAIN,e
@@ -22,6 +22,7 @@ DOMAIN-SUFFIX,wide-youtube.l.google.com
 DOMAIN-SUFFIX,withyoutube.com
 DOMAIN-SUFFIX,youtu.be
 DOMAIN-SUFFIX,youtube
+DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube-ui.l.google.com
 DOMAIN-SUFFIX,youtube.ae

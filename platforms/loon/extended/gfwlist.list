@@ -1,6 +1,6 @@
 # loon/extended/gfwlist.list — 由 surge-rules 自动转换（源：rules/extended/gfwlist.txt）
 
-# ── 域名集（4415 条）──
+# ── 域名集（4417 条）──
 DOMAIN,000webhost.com
 DOMAIN,0rz.tw
 DOMAIN,1-apple.com.tw
@@ -546,6 +546,7 @@ DOMAIN,business.page
 DOMAIN,businessinsider.com
 DOMAIN,businesstoday.com.tw
 DOMAIN,busu.org
+DOMAIN,buygpt.pro
 DOMAIN,buzzorange.com
 DOMAIN,buzzsprout.com
 DOMAIN,bvpn.com
@@ -788,6 +789,7 @@ DOMAIN,codeshare.io
 DOMAIN,codeskulptor.org
 DOMAIN,cofacts.tw
 DOMAIN,coffeemanga.to
+DOMAIN,cohere.com
 DOMAIN,coinbase.com
 DOMAIN,coinbene.com
 DOMAIN,coinex.com

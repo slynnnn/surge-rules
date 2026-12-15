@@ -1,12 +1,16 @@
 # quantumultx/extended/geosite-google.list — 由 surge-rules 自动转换（源：rules/extended/geosite-google.list）
 
-# ── 默认（1079 条）──
+# ── 默认（1088 条）──
 HOST,2mdn-cn.net,Geosite-google
 HOST,2mdn.net,Geosite-google
 HOST,admob-cn.com,Geosite-google
 HOST,adservice.google.com,Geosite-google
 HOST,ai.google.dev,Geosite-google
+HOST,aicode.clients.google.com,Geosite-google
+HOST,aicode.clients6.google.com,Geosite-google
+HOST,alkalicore-pa.clients.google.com,Geosite-google
 HOST,alkalicore-pa.clients6.google.com,Geosite-google
+HOST,alkalimakersuite-pa.clients.google.com,Geosite-google
 HOST,alkalimakersuite-pa.clients6.google.com,Geosite-google
 HOST,alt1-mtalk.google.com,Geosite-google
 HOST,alt2-mtalk.google.com,Geosite-google
@@ -20,6 +24,7 @@ HOST,analytics.google.com,Geosite-google
 HOST,android.googlesource.com,Geosite-google
 HOST,antigravity-pa.googleapis.com,Geosite-google
 HOST,antigravity.googleapis.com,Geosite-google
+HOST,antigravity.static.usercontent.goog,Geosite-google
 HOST,app-analytics-services.com,Geosite-google
 HOST,app-measurement-cn.com,Geosite-google
 HOST,app-measurement.com,Geosite-google
@@ -231,6 +236,7 @@ HOST,tools.google.com,Geosite-google
 HOST,update.crashlytics.com,Geosite-google
 HOST,update.googleapis.com,Geosite-google
 HOST,wear.googleapis.com,Geosite-google
+HOST,webchannel-alkalimakersuite-pa.clients.google.com,Geosite-google
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,Geosite-google
 HOST,www-google-analytics.l.google.com,Geosite-google
 HOST,www-googletagmanager.l.google.com,Geosite-google
@@ -420,6 +426,7 @@ HOST-SUFFIX,docs.new,Geosite-google
 HOST-SUFFIX,doubleclick-cn.net,Geosite-google
 HOST-SUFFIX,doubleclick.cn,Geosite-google
 HOST-SUFFIX,doubleclick.com,Geosite-google
+HOST-SUFFIX,doubleclick.ne.jp,Geosite-google
 HOST-SUFFIX,doubleclick.net,Geosite-google
 HOST-SUFFIX,episodic.com,Geosite-google
 HOST-SUFFIX,fastlane.ci,Geosite-google
@@ -440,6 +447,7 @@ HOST-SUFFIX,foofle.com,Geosite-google
 HOST-SUFFIX,froogle.com,Geosite-google
 HOST-SUFFIX,fuchsia.dev,Geosite-google
 HOST-SUFFIX,g-tun.com,Geosite-google
+HOST-SUFFIX,g.ai,Geosite-google
 HOST-SUFFIX,g.cn,Geosite-google
 HOST-SUFFIX,g.co,Geosite-google
 HOST-SUFFIX,g.dev,Geosite-google
@@ -914,6 +922,7 @@ HOST-SUFFIX,xn--qcka1pmc,Geosite-google
 HOST-SUFFIX,xplr.co,Geosite-google
 HOST-SUFFIX,youtu.be,Geosite-google
 HOST-SUFFIX,youtube,Geosite-google
+HOST-SUFFIX,youtube-3rd-party.com,Geosite-google
 HOST-SUFFIX,youtube-nocookie.com,Geosite-google
 HOST-SUFFIX,youtube.ae,Geosite-google
 HOST-SUFFIX,youtube.al,Geosite-google

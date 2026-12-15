@@ -76,13 +76,17 @@ domain:bing-shopping.microsoft-falcon.io
 domain:challenges.cloudflare.com
 domain:edgeservices.bing.com
 
-# ── 其他 AI（357 条）──
+# ── 其他 AI（366 条）──
 full:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 full:ai.developer.meta.com
+full:aicode.clients.google.com
+full:aicode.clients6.google.com
 full:aicode.googleapis.com
 full:aida.googleapis.com
 full:aisandbox-pa.googleapis.com
+full:alkalicore-pa.clients.google.com
 full:alkalicore-pa.clients6.google.com
+full:alkalimakersuite-pa.clients.google.com
 full:anthropic-com.ghost.io
 full:anthropic.auth0.com
 full:anthropic.com.cdn.cloudflare.net
@@ -90,6 +94,7 @@ full:antigravity-pa.googleapis.com
 full:antigravity-unleash.goog
 full:antigravity.google
 full:antigravity.googleapis.com
+full:antigravity.static.usercontent.goog
 full:api.cloudflare.com
 full:api.github.com
 full:api.jetbrains.ai
@@ -155,6 +160,7 @@ full:servd-anthropic-website.b-cdn.net
 full:server.codeium.com
 full:server.self-serve.windsurf.com
 full:storage.googleapis.com
+full:webchannel-alkalimakersuite-pa.clients.google.com
 full:webchannel-alkalimakersuite-pa.clients6.google.com
 domain:abtestvm-sg.bytedance.com
 domain:agentclientprotocol.com
@@ -382,6 +388,9 @@ domain:pplx.ai
 domain:q.eu-central-1.amazonaws.com
 domain:q.us-east-1.amazonaws.com
 domain:qoder.com
+domain:qwen.ai
+domain:qwen.com
+domain:qwenlm.ai
 domain:recraft.ai
 domain:repl.co
 domain:repl.it

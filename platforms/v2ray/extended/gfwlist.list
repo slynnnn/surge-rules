@@ -1,6 +1,6 @@
 # v2ray/extended/gfwlist.list — geosite 源格式（domain:/full:/keyword:/regexp:），由 surge-rules 自动转换
 
-# ── 域名集（4415 条）──
+# ── 域名集（4417 条）──
 full:000webhost.com
 full:0rz.tw
 full:1-apple.com.tw
@@ -546,6 +546,7 @@ full:business.page
 full:businessinsider.com
 full:businesstoday.com.tw
 full:busu.org
+full:buygpt.pro
 full:buzzorange.com
 full:buzzsprout.com
 full:bvpn.com
@@ -788,6 +789,7 @@ full:codeshare.io
 full:codeskulptor.org
 full:cofacts.tw
 full:coffeemanga.to
+full:cohere.com
 full:coinbase.com
 full:coinbene.com
 full:coinex.com

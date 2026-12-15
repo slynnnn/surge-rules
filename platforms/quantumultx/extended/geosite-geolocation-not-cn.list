@@ -1,6 +1,6 @@
 # quantumultx/extended/geosite-geolocation-not-cn.list — 由 surge-rules 自动转换（源：rules/extended/geosite-geolocation-not-cn.list）
 
-# ── 默认（27261 条）──
+# ── 默认（27271 条）──
 HOST,1password.drift.click,Geosite-geolocation-not-cn
 HOST,3dns-1.adobe.com,Geosite-geolocation-not-cn
 HOST,3dns-2.adobe.com,Geosite-geolocation-not-cn
@@ -28,7 +28,11 @@ HOST,adobeereg.com,Geosite-geolocation-not-cn
 HOST,afa7f374f51cc8991.awsglobalaccelerator.com,Geosite-geolocation-not-cn
 HOST,agb9r0ad.qllfkl.com,Geosite-geolocation-not-cn
 HOST,ai.google.dev,Geosite-geolocation-not-cn
+HOST,aicode.clients.google.com,Geosite-geolocation-not-cn
+HOST,aicode.clients6.google.com,Geosite-geolocation-not-cn
+HOST,alkalicore-pa.clients.google.com,Geosite-geolocation-not-cn
 HOST,alkalicore-pa.clients6.google.com,Geosite-geolocation-not-cn
+HOST,alkalimakersuite-pa.clients.google.com,Geosite-geolocation-not-cn
 HOST,alkalimakersuite-pa.clients6.google.com,Geosite-geolocation-not-cn
 HOST,alt1-mtalk.google.com,Geosite-geolocation-not-cn
 HOST,alt2-mtalk.google.com,Geosite-geolocation-not-cn
@@ -44,6 +48,7 @@ HOST,angle.com.tw,Geosite-geolocation-not-cn
 HOST,anime-rule34-world.b-cdn.net,Geosite-geolocation-not-cn
 HOST,antigravity-pa.googleapis.com,Geosite-geolocation-not-cn
 HOST,antigravity.googleapis.com,Geosite-geolocation-not-cn
+HOST,antigravity.static.usercontent.goog,Geosite-geolocation-not-cn
 HOST,aod-pod-uk-live.akamaized.net,Geosite-geolocation-not-cn
 HOST,api-p.videomarket.jp,Geosite-geolocation-not-cn
 HOST,api.viu.now.com,Geosite-geolocation-not-cn
@@ -336,12 +341,9 @@ HOST,ntdofifreemobile-tgc.cdn.hinet.net,Geosite-geolocation-not-cn
 HOST,ntdofifreepc-tgc.cdn.hinet.net,Geosite-geolocation-not-cn
 HOST,ntdofifreetv-tgc.cdn.hinet.net,Geosite-geolocation-not-cn
 HOST,ntdofifreevcpc-tgc.cdn.hinet.net,Geosite-geolocation-not-cn
-HOST,ntp-b.nist.gov,Geosite-geolocation-not-cn
-HOST,ntp-c.colorado.edu,Geosite-geolocation-not-cn
-HOST,ntp-d.nist.gov,Geosite-geolocation-not-cn
-HOST,ntp-wwv.nist.gov,Geosite-geolocation-not-cn
 HOST,ntp.time.nl,Geosite-geolocation-not-cn
 HOST,ntp.ubuntu.com,Geosite-geolocation-not-cn
+HOST,ntp.ufe.cz,Geosite-geolocation-not-cn
 HOST,ntp0.ntp-servers.net,Geosite-geolocation-not-cn
 HOST,ntp1.ntp-servers.net,Geosite-geolocation-not-cn
 HOST,ntp1.time.nl,Geosite-geolocation-not-cn
@@ -538,6 +540,7 @@ HOST,static.siege-amazon.com,Geosite-geolocation-not-cn
 HOST,statics-marketingsites-eas-ms-com.akamaized.net,Geosite-geolocation-not-cn
 HOST,statics-marketingsites-eus-ms-com.akamaized.net,Geosite-geolocation-not-cn
 HOST,statics-marketingsites-wcus-ms-com.akamaized.net,Geosite-geolocation-not-cn
+HOST,stdtime.gov.hk,Geosite-geolocation-not-cn
 HOST,steambroadcast.akamaized.net,Geosite-geolocation-not-cn
 HOST,steamcdn-a.akamaihd.net,Geosite-geolocation-not-cn
 HOST,steamcloudsweden.blob.core.windows.net,Geosite-geolocation-not-cn
@@ -580,11 +583,16 @@ HOST,time-e-wwv.nist.gov,Geosite-geolocation-not-cn
 HOST,time.apple.com,Geosite-geolocation-not-cn
 HOST,time.asia.apple.com,Geosite-geolocation-not-cn
 HOST,time.aws.com,Geosite-geolocation-not-cn
+HOST,time.chu.nrc.ca,Geosite-geolocation-not-cn
 HOST,time.cloudflare.com,Geosite-geolocation-not-cn
 HOST,time.euro.apple.com,Geosite-geolocation-not-cn
 HOST,time.facebook.com,Geosite-geolocation-not-cn
 HOST,time.google.com,Geosite-geolocation-not-cn
+HOST,time.hko.hk,Geosite-geolocation-not-cn
 HOST,time.nist.gov,Geosite-geolocation-not-cn
+HOST,time.nrc.ca,Geosite-geolocation-not-cn
+HOST,time.smg.gov.mo,Geosite-geolocation-not-cn
+HOST,time.ufe.cz,Geosite-geolocation-not-cn
 HOST,time.windows.com,Geosite-geolocation-not-cn
 HOST,time1.facebook.com,Geosite-geolocation-not-cn
 HOST,time1.google.com,Geosite-geolocation-not-cn
@@ -629,11 +637,7 @@ HOST,ubistatic7-a.akamaihd.net,Geosite-geolocation-not-cn
 HOST,ubistatic8-a.akamaihd.net,Geosite-geolocation-not-cn
 HOST,ubistatic9-a.akamaihd.net,Geosite-geolocation-not-cn
 HOST,ulrichsweb.serialssolutions.com,Geosite-geolocation-not-cn
-HOST,ut1-time.colorado.edu,Geosite-geolocation-not-cn
 HOST,ut1-wwv.nist.gov,Geosite-geolocation-not-cn
-HOST,utcnist.colorado.edu,Geosite-geolocation-not-cn
-HOST,utcnist2.colorado.edu,Geosite-geolocation-not-cn
-HOST,utcnist3.colorado.edu,Geosite-geolocation-not-cn
 HOST,uts-api.itunes.apple.com,Geosite-geolocation-not-cn
 HOST,ve-dash-uk-live.akamaized.net,Geosite-geolocation-not-cn
 HOST,ve-uhd-push-uk-live.akamaized.net,Geosite-geolocation-not-cn
@@ -657,6 +661,7 @@ HOST,vscode.blob.core.windows.net,Geosite-geolocation-not-cn
 HOST,vscode.search.windows.net,Geosite-geolocation-not-cn
 HOST,vsmarketplacebadge.apphb.com,Geosite-geolocation-not-cn
 HOST,wb-agora-hydra-file-storage-k1.s3.amazonaws.com,Geosite-geolocation-not-cn
+HOST,webchannel-alkalimakersuite-pa.clients.google.com,Geosite-geolocation-not-cn
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,Geosite-geolocation-not-cn
 HOST,weblive-hamivideo.cdn.hinet.net,Geosite-geolocation-not-cn
 HOST,weblivea-hamivideo.cdn.hinet.net,Geosite-geolocation-not-cn
@@ -2090,6 +2095,7 @@ HOST-SUFFIX,alexa.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,alexanderstreet.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,alfa.me,Geosite-geolocation-not-cn
 HOST-SUFFIX,alfabank.ru,Geosite-geolocation-not-cn
+HOST-SUFFIX,alfabank.sale,Geosite-geolocation-not-cn
 HOST-SUFFIX,alfabank.st,Geosite-geolocation-not-cn
 HOST-SUFFIX,alfadirect.ru,Geosite-geolocation-not-cn
 HOST-SUFFIX,alfera.com.hk,Geosite-geolocation-not-cn
@@ -5502,6 +5508,7 @@ HOST-SUFFIX,buycheapbeatsbydreshop.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,buycheapbeatsdreuk.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,buydrdrebeatbox.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,buyfast-paysmart.net,Geosite-geolocation-not-cn
+HOST-SUFFIX,buygpt.pro,Geosite-geolocation-not-cn
 HOST-SUFFIX,buyingfacebooklikes.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,buyitnow.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,buyitnow.net,Geosite-geolocation-not-cn
@@ -17813,7 +17820,6 @@ HOST-SUFFIX,ntp.se,Geosite-geolocation-not-cn
 HOST-SUFFIX,ntp.t.ring.gr.jp,Geosite-geolocation-not-cn
 HOST-SUFFIX,ntp.tohoku.ac.jp,Geosite-geolocation-not-cn
 HOST-SUFFIX,ntp.tut.ac.jp,Geosite-geolocation-not-cn
-HOST-SUFFIX,ntp.ufe.cz,Geosite-geolocation-not-cn
 HOST-SUFFIX,ntp0.ring.gr.jp,Geosite-geolocation-not-cn
 HOST-SUFFIX,ntp1.jst.mfeed.ad.jp,Geosite-geolocation-not-cn
 HOST-SUFFIX,ntp1.plala.or.jp,Geosite-geolocation-not-cn
@@ -20028,6 +20034,9 @@ HOST-SUFFIX,qwant.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,qwant.de,Geosite-geolocation-not-cn
 HOST-SUFFIX,qwant.fr,Geosite-geolocation-not-cn
 HOST-SUFFIX,qwant.it,Geosite-geolocation-not-cn
+HOST-SUFFIX,qwen.ai,Geosite-geolocation-not-cn
+HOST-SUFFIX,qwen.com,Geosite-geolocation-not-cn
+HOST-SUFFIX,qwenlm.ai,Geosite-geolocation-not-cn
 HOST-SUFFIX,qysg.cc,Geosite-geolocation-not-cn
 HOST-SUFFIX,qysg7.buzz,Geosite-geolocation-not-cn
 HOST-SUFFIX,qysg8.buzz,Geosite-geolocation-not-cn
@@ -22607,6 +22616,7 @@ HOST-SUFFIX,t-msedge.net,Geosite-geolocation-not-cn
 HOST-SUFFIX,t-ofp.ru,Geosite-geolocation-not-cn
 HOST-SUFFIX,t-pulse.ru,Geosite-geolocation-not-cn
 HOST-SUFFIX,t-splines.com,Geosite-geolocation-not-cn
+HOST-SUFFIX,t-static-wv.ru,Geosite-geolocation-not-cn
 HOST-SUFFIX,t-static.ru,Geosite-geolocation-not-cn
 HOST-SUFFIX,t-stekovka.ru,Geosite-geolocation-not-cn
 HOST-SUFFIX,t-tech.dev,Geosite-geolocation-not-cn
@@ -22718,6 +22728,7 @@ HOST-SUFFIX,taylorandfrancis.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,taylorfrancis.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,tb-esim.ru,Geosite-geolocation-not-cn
 HOST-SUFFIX,tb.pro,Geosite-geolocation-not-cn
+HOST-SUFFIX,tb.ru,Geosite-geolocation-not-cn
 HOST-SUFFIX,tbank-online.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,tbank.ru,Geosite-geolocation-not-cn
 HOST-SUFFIX,tbcollege.org,Geosite-geolocation-not-cn
@@ -23233,7 +23244,6 @@ HOST-SUFFIX,timdir.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,time-messenger.ru,Geosite-geolocation-not-cn
 HOST-SUFFIX,time.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,time.gov,Geosite-geolocation-not-cn
-HOST-SUFFIX,time.nrc.ca,Geosite-geolocation-not-cn
 HOST-SUFFIX,timefxapp.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,timelinestoryteller.com,Geosite-geolocation-not-cn
 HOST-SUFFIX,timerbank.ru,Geosite-geolocation-not-cn

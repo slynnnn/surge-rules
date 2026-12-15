@@ -1,6 +1,6 @@
 # v2ray/extended/geosite-geolocation-not-cn.list — geosite 源格式（domain:/full:/keyword:/regexp:），由 surge-rules 自动转换
 
-# ── 默认（27261 条）──
+# ── 默认（27271 条）──
 full:1password.drift.click
 full:3dns-1.adobe.com
 full:3dns-2.adobe.com
@@ -28,7 +28,11 @@ full:adobeereg.com
 full:afa7f374f51cc8991.awsglobalaccelerator.com
 full:agb9r0ad.qllfkl.com
 full:ai.google.dev
+full:aicode.clients.google.com
+full:aicode.clients6.google.com
+full:alkalicore-pa.clients.google.com
 full:alkalicore-pa.clients6.google.com
+full:alkalimakersuite-pa.clients.google.com
 full:alkalimakersuite-pa.clients6.google.com
 full:alt1-mtalk.google.com
 full:alt2-mtalk.google.com
@@ -44,6 +48,7 @@ full:angle.com.tw
 full:anime-rule34-world.b-cdn.net
 full:antigravity-pa.googleapis.com
 full:antigravity.googleapis.com
+full:antigravity.static.usercontent.goog
 full:aod-pod-uk-live.akamaized.net
 full:api-p.videomarket.jp
 full:api.viu.now.com
@@ -336,12 +341,9 @@ full:ntdofifreemobile-tgc.cdn.hinet.net
 full:ntdofifreepc-tgc.cdn.hinet.net
 full:ntdofifreetv-tgc.cdn.hinet.net
 full:ntdofifreevcpc-tgc.cdn.hinet.net
-full:ntp-b.nist.gov
-full:ntp-c.colorado.edu
-full:ntp-d.nist.gov
-full:ntp-wwv.nist.gov
 full:ntp.time.nl
 full:ntp.ubuntu.com
+full:ntp.ufe.cz
 full:ntp0.ntp-servers.net
 full:ntp1.ntp-servers.net
 full:ntp1.time.nl
@@ -538,6 +540,7 @@ full:static.siege-amazon.com
 full:statics-marketingsites-eas-ms-com.akamaized.net
 full:statics-marketingsites-eus-ms-com.akamaized.net
 full:statics-marketingsites-wcus-ms-com.akamaized.net
+full:stdtime.gov.hk
 full:steambroadcast.akamaized.net
 full:steamcdn-a.akamaihd.net
 full:steamcloudsweden.blob.core.windows.net
@@ -580,11 +583,16 @@ full:time-e-wwv.nist.gov
 full:time.apple.com
 full:time.asia.apple.com
 full:time.aws.com
+full:time.chu.nrc.ca
 full:time.cloudflare.com
 full:time.euro.apple.com
 full:time.facebook.com
 full:time.google.com
+full:time.hko.hk
 full:time.nist.gov
+full:time.nrc.ca
+full:time.smg.gov.mo
+full:time.ufe.cz
 full:time.windows.com
 full:time1.facebook.com
 full:time1.google.com
@@ -629,11 +637,7 @@ full:ubistatic7-a.akamaihd.net
 full:ubistatic8-a.akamaihd.net
 full:ubistatic9-a.akamaihd.net
 full:ulrichsweb.serialssolutions.com
-full:ut1-time.colorado.edu
 full:ut1-wwv.nist.gov
-full:utcnist.colorado.edu
-full:utcnist2.colorado.edu
-full:utcnist3.colorado.edu
 full:uts-api.itunes.apple.com
 full:ve-dash-uk-live.akamaized.net
 full:ve-uhd-push-uk-live.akamaized.net
@@ -657,6 +661,7 @@ full:vscode.blob.core.windows.net
 full:vscode.search.windows.net
 full:vsmarketplacebadge.apphb.com
 full:wb-agora-hydra-file-storage-k1.s3.amazonaws.com
+full:webchannel-alkalimakersuite-pa.clients.google.com
 full:webchannel-alkalimakersuite-pa.clients6.google.com
 full:weblive-hamivideo.cdn.hinet.net
 full:weblivea-hamivideo.cdn.hinet.net
@@ -2090,6 +2095,7 @@ domain:alexa.com
 domain:alexanderstreet.com
 domain:alfa.me
 domain:alfabank.ru
+domain:alfabank.sale
 domain:alfabank.st
 domain:alfadirect.ru
 domain:alfera.com.hk
@@ -5502,6 +5508,7 @@ domain:buycheapbeatsbydreshop.com
 domain:buycheapbeatsdreuk.com
 domain:buydrdrebeatbox.com
 domain:buyfast-paysmart.net
+domain:buygpt.pro
 domain:buyingfacebooklikes.com
 domain:buyitnow.com
 domain:buyitnow.net
@@ -17813,7 +17820,6 @@ domain:ntp.se
 domain:ntp.t.ring.gr.jp
 domain:ntp.tohoku.ac.jp
 domain:ntp.tut.ac.jp
-domain:ntp.ufe.cz
 domain:ntp0.ring.gr.jp
 domain:ntp1.jst.mfeed.ad.jp
 domain:ntp1.plala.or.jp
@@ -20028,6 +20034,9 @@ domain:qwant.com
 domain:qwant.de
 domain:qwant.fr
 domain:qwant.it
+domain:qwen.ai
+domain:qwen.com
+domain:qwenlm.ai
 domain:qysg.cc
 domain:qysg7.buzz
 domain:qysg8.buzz
@@ -22607,6 +22616,7 @@ domain:t-msedge.net
 domain:t-ofp.ru
 domain:t-pulse.ru
 domain:t-splines.com
+domain:t-static-wv.ru
 domain:t-static.ru
 domain:t-stekovka.ru
 domain:t-tech.dev
@@ -22718,6 +22728,7 @@ domain:taylorandfrancis.com
 domain:taylorfrancis.com
 domain:tb-esim.ru
 domain:tb.pro
+domain:tb.ru
 domain:tbank-online.com
 domain:tbank.ru
 domain:tbcollege.org
@@ -23233,7 +23244,6 @@ domain:timdir.com
 domain:time-messenger.ru
 domain:time.com
 domain:time.gov
-domain:time.nrc.ca
 domain:timefxapp.com
 domain:timelinestoryteller.com
 domain:timerbank.ru

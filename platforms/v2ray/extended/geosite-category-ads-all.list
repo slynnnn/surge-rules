@@ -1,6 +1,6 @@
 # v2ray/extended/geosite-category-ads-all.list — geosite 源格式（domain:/full:/keyword:/regexp:），由 surge-rules 自动转换
 
-# ── 默认（911 条）──
+# ── 默认（916 条）──
 full:1l-hit.mail.ru
 full:1l-hit.vkplay.ru
 full:ad-channel.diwodiwo.xyz
@@ -165,7 +165,6 @@ full:xray.mail.ru
 domain:1rx.io
 domain:2mdn-cn.net
 domain:2mdn.net
-domain:51.la
 domain:51y5.net
 domain:7box.vip
 domain:a.adtng.com
@@ -176,6 +175,8 @@ domain:a.youdao.com
 domain:aaid.umeng.com
 domain:aaxads.com
 domain:acjs.aliyun.com
+domain:ad-cdn.qingting.fm
+domain:ad-cdn.qtfm.cn
 domain:ad-delivery.net
 domain:ad-srv.net
 domain:ad.12306.cn
@@ -191,7 +192,9 @@ domain:ad.m.iqiyi.com
 domain:ad.mail.ru
 domain:ad.mi.com
 domain:ad.mobile.youku.com
+domain:ad.qingting.fm
 domain:ad.qq.com
+domain:ad.qtfm.cn
 domain:ad.qun.qq.com
 domain:ad.sina.com.cn
 domain:ad.tencentmusic.com
@@ -238,6 +241,8 @@ domain:adjust.io
 domain:adjust.net.in
 domain:adjust.world
 domain:adkwai.com
+domain:adlaunch.qingting.fm
+domain:adlaunch.qtfm.cn
 domain:admetrica.ru
 domain:admob-cn.com
 domain:admob.com
@@ -454,7 +459,6 @@ domain:cupid.iqiyi.com
 domain:cxhub.ru
 domain:da.hunantv.com
 domain:da.mgtv.com
-domain:data.flurry.com
 domain:data.mistat.india.xiaomi.com
 domain:data.mistat.intl.xiaomi.com
 domain:data.mistat.rus.xiaomi.com
@@ -467,6 +471,7 @@ domain:dig.bdurl.net
 domain:doubleclick-cn.net
 domain:doubleclick.cn
 domain:doubleclick.com
+domain:doubleclick.ne.jp
 domain:doubleclick.net
 domain:drmcmm.baidu.com
 domain:dt.dbankcloud.ru

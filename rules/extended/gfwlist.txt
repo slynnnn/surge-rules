@@ -1,6 +1,6 @@
 # extended/gfwlist.txt — GFWList 域名集
 # 源：gfwlist/gfwlist（LGPL-2.1）
-# 域名数：4415
+# 域名数：4417
 # 扩展集：不进 Ochiai.conf 默认引用链，按 rules/extended/README.md 说明按需引用
 
 000webhost.com
@@ -548,6 +548,7 @@ business.page
 businessinsider.com
 businesstoday.com.tw
 busu.org
+buygpt.pro
 buzzorange.com
 buzzsprout.com
 bvpn.com
@@ -790,6 +791,7 @@ codeshare.io
 codeskulptor.org
 cofacts.tw
 coffeemanga.to
+cohere.com
 coinbase.com
 coinbene.com
 coinex.com

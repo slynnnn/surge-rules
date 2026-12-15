@@ -1,6 +1,6 @@
 # v2ray/extended/geosite-gfw.list — geosite 源格式（domain:/full:/keyword:/regexp:），由 surge-rules 自动转换
 
-# ── 默认（4468 条）──
+# ── 默认（4470 条）──
 domain:000webhost.com
 domain:0rz.tw
 domain:1-apple.com.tw
@@ -611,6 +611,7 @@ domain:business.page
 domain:businessinsider.com
 domain:businesstoday.com.tw
 domain:busu.org
+domain:buygpt.pro
 domain:buzzorange.com
 domain:buzzsprout.com
 domain:bvpn.com
@@ -850,6 +851,7 @@ domain:codeshare.io
 domain:codeskulptor.org
 domain:cofacts.tw
 domain:coffeemanga.to
+domain:cohere.com
 domain:coinbase.com
 domain:coinbene.com
 domain:coinex.com
