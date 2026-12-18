@@ -3,7 +3,8 @@
 # 口径：只收 AV 相关站（自家站/资料库/播放源/片商/社区/磁力/导航），全部同表同走向
 
 # ===== 〇、自家站 =====
-# sakuav.com/javkan.com 已于 2026-12-18 移出本表（站主令不走台湾，quan.x 本地规则指 Global）
+DOMAIN-SUFFIX,sakuav.com
+DOMAIN-SUFFIX,javkan.com
 # 更新：2026-12-05 首版
 
 # ===== 一、JAV 资料库 / 番号检索 =====
@@ -12,6 +13,7 @@ DOMAIN-SUFFIX,javlibrary.com
 DOMAIN-SUFFIX,javlib.com
 DOMAIN-SUFFIX,javbus.com
 DOMAIN-SUFFIX,javbooks.com
+DOMAIN-SUFFIX,javcosmos.com
 DOMAIN-SUFFIX,avmoo.com
 DOMAIN-SUFFIX,avsox.com
 DOMAIN-SUFFIX,javverse.com
