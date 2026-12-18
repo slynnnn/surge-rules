@@ -8,3 +8,6 @@ DOMAIN-SUFFIX,sharepoint.com
 DOMAIN-SUFFIX,live.net
 DOMAIN,storage.live.com
 DOMAIN,graph.microsoft.com
+DOMAIN-SUFFIX,1drv.com
+DOMAIN,login.live.com
+DOMAIN-SUFFIX,microsoftonline.com
