@@ -1,6 +1,6 @@
 # quantumultx/extended/geosite-apple.list — 由 surge-rules 自动转换（源：rules/extended/geosite-apple.list）
 
-# ── 默认（1671 条）──
+# ── 默认（1673 条）──
 HOST,a1.mzstatic.com,Geosite-apple
 HOST,a2.mzstatic.com,Geosite-apple
 HOST,a3.mzstatic.com,Geosite-apple
@@ -11,6 +11,7 @@ HOST,adcdownload.apple.com.akadns.net,Geosite-apple
 HOST,amp-api-edge-lb-cn.itunes-apple.com.akadns.net,Geosite-apple
 HOST,amp-api-edge-lb.itunes-apple.com.akadns.net,Geosite-apple
 HOST,amp-api-edge.apps.apple.com,Geosite-apple
+HOST,amp-api-edge.media.apple.com,Geosite-apple
 HOST,amp-api-edge.music.apple.com,Geosite-apple
 HOST,amp-api-search-edge.apps.apple.com,Geosite-apple
 HOST,amp-api-updates.apps.apple.com,Geosite-apple
@@ -191,6 +192,7 @@ HOST,s2.mzstatic.com,Geosite-apple
 HOST,s3.mzstatic.com,Geosite-apple
 HOST,s4.mzstatic.com,Geosite-apple
 HOST,s5.mzstatic.com,Geosite-apple
+HOST,sandbox.itunes.apple.com,Geosite-apple
 HOST,se-edge.itunes.apple.com,Geosite-apple
 HOST,se2.itunes.apple.com,Geosite-apple
 HOST,search.itunes.apple.com,Geosite-apple

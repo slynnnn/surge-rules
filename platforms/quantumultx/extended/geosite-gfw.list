@@ -1,6 +1,6 @@
 # quantumultx/extended/geosite-gfw.list — 由 surge-rules 自动转换（源：rules/extended/geosite-gfw.list）
 
-# ── 默认（4470 条）──
+# ── 默认（4474 条）──
 HOST-SUFFIX,000webhost.com,Geosite-gfw
 HOST-SUFFIX,0rz.tw,Geosite-gfw
 HOST-SUFFIX,1-apple.com.tw,Geosite-gfw
@@ -1134,6 +1134,7 @@ HOST-SUFFIX,eesti.ee,Geosite-gfw
 HOST-SUFFIX,eevpn.com,Geosite-gfw
 HOST-SUFFIX,efksoft.com,Geosite-gfw
 HOST-SUFFIX,efukt.com,Geosite-gfw
+HOST-SUFFIX,ehgt.org,Geosite-gfw
 HOST-SUFFIX,eic-av.com,Geosite-gfw
 HOST-SUFFIX,eireinikotaerukai.com,Geosite-gfw
 HOST-SUFFIX,eksisozluk.com,Geosite-gfw
@@ -2139,6 +2140,7 @@ HOST-SUFFIX,itch.io,Geosite-gfw
 HOST-SUFFIX,itemfix.com,Geosite-gfw
 HOST-SUFFIX,itiger.com,Geosite-gfw
 HOST-SUFFIX,itigerup.com,Geosite-gfw
+HOST-SUFFIX,itsacg.com,Geosite-gfw
 HOST-SUFFIX,itshidden.com,Geosite-gfw
 HOST-SUFFIX,itweet.net,Geosite-gfw
 HOST-SUFFIX,iuhrdf.org,Geosite-gfw
@@ -2551,6 +2553,7 @@ HOST-SUFFIX,mo.nightlife141.com,Geosite-gfw
 HOST-SUFFIX,mobatek.net,Geosite-gfw
 HOST-SUFFIX,mobile01.com,Geosite-gfw
 HOST-SUFFIX,mobileways.de,Geosite-gfw
+HOST-SUFFIX,mobilism.org,Geosite-gfw
 HOST-SUFFIX,moby.to,Geosite-gfw
 HOST-SUFFIX,mod.io,Geosite-gfw
 HOST-SUFFIX,modernchinastudies.org,Geosite-gfw
@@ -2703,6 +2706,7 @@ HOST-SUFFIX,nfsc.press,Geosite-gfw
 HOST-SUFFIX,nfscofficial.com,Geosite-gfw
 HOST-SUFFIX,nftstorage.link,Geosite-gfw
 HOST-SUFFIX,nga.mil,Geosite-gfw
+HOST-SUFFIX,nhentai.com,Geosite-gfw
 HOST-SUFFIX,nhentai.net,Geosite-gfw
 HOST-SUFFIX,nic.cz.cc,Geosite-gfw
 HOST-SUFFIX,nic.gov,Geosite-gfw

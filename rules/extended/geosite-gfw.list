@@ -1,6 +1,6 @@
 # extended/geosite-gfw.list — MetaCubeX geosite:gfw
 # 源：MetaCubeX/meta-rules-dat（GPL-3.0）
-# 规则数：4470
+# 规则数：4474
 # 扩展集：不进 Ochiai.conf 默认引用链，按 rules/extended/README.md 说明按需引用
 
 DOMAIN-SUFFIX,000webhost.com
@@ -1136,6 +1136,7 @@ DOMAIN-SUFFIX,eesti.ee
 DOMAIN-SUFFIX,eevpn.com
 DOMAIN-SUFFIX,efksoft.com
 DOMAIN-SUFFIX,efukt.com
+DOMAIN-SUFFIX,ehgt.org
 DOMAIN-SUFFIX,eic-av.com
 DOMAIN-SUFFIX,eireinikotaerukai.com
 DOMAIN-SUFFIX,eksisozluk.com
@@ -2141,6 +2142,7 @@ DOMAIN-SUFFIX,itch.io
 DOMAIN-SUFFIX,itemfix.com
 DOMAIN-SUFFIX,itiger.com
 DOMAIN-SUFFIX,itigerup.com
+DOMAIN-SUFFIX,itsacg.com
 DOMAIN-SUFFIX,itshidden.com
 DOMAIN-SUFFIX,itweet.net
 DOMAIN-SUFFIX,iuhrdf.org
@@ -2553,6 +2555,7 @@ DOMAIN-SUFFIX,mo.nightlife141.com
 DOMAIN-SUFFIX,mobatek.net
 DOMAIN-SUFFIX,mobile01.com
 DOMAIN-SUFFIX,mobileways.de
+DOMAIN-SUFFIX,mobilism.org
 DOMAIN-SUFFIX,moby.to
 DOMAIN-SUFFIX,mod.io
 DOMAIN-SUFFIX,modernchinastudies.org
@@ -2705,6 +2708,7 @@ DOMAIN-SUFFIX,nfsc.press
 DOMAIN-SUFFIX,nfscofficial.com
 DOMAIN-SUFFIX,nftstorage.link
 DOMAIN-SUFFIX,nga.mil
+DOMAIN-SUFFIX,nhentai.com
 DOMAIN-SUFFIX,nhentai.net
 DOMAIN-SUFFIX,nic.cz.cc
 DOMAIN-SUFFIX,nic.gov

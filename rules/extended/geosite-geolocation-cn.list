@@ -1,6 +1,6 @@
 # extended/geosite-geolocation-cn.list — MetaCubeX geosite:geolocation-cn
 # 源：MetaCubeX/meta-rules-dat（GPL-3.0）
-# 规则数：5571
+# 规则数：5583
 # 扩展集：不进 Ochiai.conf 默认引用链，按 rules/extended/README.md 说明按需引用
 
 DOMAIN,ai.zhaomi.cn
@@ -616,6 +616,7 @@ DOMAIN-SUFFIX,appinn.com
 DOMAIN-SUFFIX,appjiagu.com
 DOMAIN-SUFFIX,applysquare.com
 DOMAIN-SUFFIX,applysquare.net
+DOMAIN-SUFFIX,appmiaoda.com
 DOMAIN-SUFFIX,appracle.com
 DOMAIN-SUFFIX,appsimg.com
 DOMAIN-SUFFIX,appvipshop.com
@@ -1874,6 +1875,8 @@ DOMAIN-SUFFIX,findlawimg.com
 DOMAIN-SUFFIX,fixdown.com
 DOMAIN-SUFFIX,fjctyiptv.cn
 DOMAIN-SUFFIX,fjsen.com
+DOMAIN-SUFFIX,flashcat.cloud
+DOMAIN-SUFFIX,flashduty.com
 DOMAIN-SUFFIX,flowus.cn
 DOMAIN-SUFFIX,flxdns.cn
 DOMAIN-SUFFIX,flxdns.com
@@ -2328,6 +2331,7 @@ DOMAIN-SUFFIX,hisilicon.com.cn
 DOMAIN-SUFFIX,hismarttv.com
 DOMAIN-SUFFIX,hitevision-solutions.com
 DOMAIN-SUFFIX,hitv.com
+DOMAIN-SUFFIX,hivoice.cn
 DOMAIN-SUFFIX,hiyd.com
 DOMAIN-SUFFIX,hjapi.com
 DOMAIN-SUFFIX,hjfile.cn
@@ -3311,6 +3315,7 @@ DOMAIN-SUFFIX,mapbar.com
 DOMAIN-SUFFIX,markji.com
 DOMAIN-SUFFIX,marscode.cn
 DOMAIN-SUFFIX,marscode.com.cn
+DOMAIN-SUFFIX,marvis.qq.com
 DOMAIN-SUFFIX,mashangfangxin.com
 DOMAIN-SUFFIX,matpool.com
 DOMAIN-SUFFIX,matpool.net
@@ -3422,6 +3427,8 @@ DOMAIN-SUFFIX,mihuashi.com
 DOMAIN-SUFFIX,mijisou.com
 DOMAIN-SUFFIX,mikecrm.com
 DOMAIN-SUFFIX,mil.cn
+DOMAIN-SUFFIX,mimo.mi.com
+DOMAIN-SUFFIX,mimo.xiaomi.com
 DOMAIN-SUFFIX,minapp.com
 DOMAIN-SUFFIX,mindspore.cn
 DOMAIN-SUFFIX,mingxuan.store
@@ -3443,6 +3450,7 @@ DOMAIN-SUFFIX,mmbang.info
 DOMAIN-SUFFIX,mnc015.mcc460.pub.3gppnetwork.org
 DOMAIN-SUFFIX,mndqlib.net
 DOMAIN-SUFFIX,mnw.cn
+DOMAIN-SUFFIX,moark.com
 DOMAIN-SUFFIX,mob.com
 DOMAIN-SUFFIX,mobsdks.com
 DOMAIN-SUFFIX,modaiyun.com
@@ -4311,6 +4319,7 @@ DOMAIN-SUFFIX,stcn.com
 DOMAIN-SUFFIX,stdaily.com
 DOMAIN-SUFFIX,steam302.xyz
 DOMAIN-SUFFIX,steampp.net
+DOMAIN-SUFFIX,stepfun.com
 DOMAIN-SUFFIX,stkfanli.com
 DOMAIN-SUFFIX,sto-express.cn
 DOMAIN-SUFFIX,sto-express.com
@@ -4389,6 +4398,7 @@ DOMAIN-SUFFIX,t1y5.com
 DOMAIN-SUFFIX,t3go.cn
 DOMAIN-SUFFIX,t8tms.com
 DOMAIN-SUFFIX,t9tms.com
+DOMAIN-SUFFIX,tabbit.com
 DOMAIN-SUFFIX,tacool.com
 DOMAIN-SUFFIX,tadu.com
 DOMAIN-SUFFIX,tai3.cn
@@ -4694,6 +4704,7 @@ DOMAIN-SUFFIX,uniscan.cn
 DOMAIN-SUFFIX,unisdigital.com
 DOMAIN-SUFFIX,unisemicon.com
 DOMAIN-SUFFIX,unisoc.com
+DOMAIN-SUFFIX,unisound.com
 DOMAIN-SUFFIX,unispc.com
 DOMAIN-SUFFIX,uniswdc.com
 DOMAIN-SUFFIX,unity.cn
@@ -5337,6 +5348,7 @@ DOMAIN-SUFFIX,yunshipei.com
 DOMAIN-SUFFIX,yunxi.tv
 DOMAIN-SUFFIX,yunxiao.com
 DOMAIN-SUFFIX,yunzhijia.com
+DOMAIN-SUFFIX,yunzhisheng.cn
 DOMAIN-SUFFIX,yunzhuxue.com
 DOMAIN-SUFFIX,yupao.com
 DOMAIN-SUFFIX,yupaowang.com

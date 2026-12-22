@@ -1,6 +1,6 @@
 # clash/extended/geosite-openai.list — 由 surge-rules 自动转换（源：rules/extended/geosite-openai.list）
 
-# ── 默认（28 条）──
+# ── 默认（29 条）──
 DOMAIN,browser-intake-datadoghq.com
 DOMAIN,o207216.ingest.sentry.io
 DOMAIN,o207216.ingest.us.sentry.io
@@ -25,6 +25,7 @@ DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,openai.org
+DOMAIN-SUFFIX,openaifoundation.org
 DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,sora.com

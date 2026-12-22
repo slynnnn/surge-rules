@@ -76,8 +76,8 @@ domain:bing-shopping.microsoft-falcon.io
 domain:challenges.cloudflare.com
 domain:edgeservices.bing.com
 
-# ── 其他 AI（366 条）──
-full:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+# ── 其他 AI（398 条）──
+full:ai-gateway.vercel.sh
 full:ai.developer.meta.com
 full:aicode.clients.google.com
 full:aicode.clients6.google.com
@@ -97,6 +97,7 @@ full:antigravity.googleapis.com
 full:antigravity.static.usercontent.goog
 full:api.cloudflare.com
 full:api.github.com
+full:api.inferera.com
 full:api.jetbrains.ai
 full:api.together.xyz
 full:apple-relay.apple.com
@@ -108,10 +109,15 @@ full:appsgenaiserver-pa.clients6.google.com
 full:appsgenaiserver-pa.googleapis.com
 full:aws-language-servers.us-east-1.amazonaws.com
 full:aws-toolkit-language-servers.amazonaws.com
+full:bing-shopping.microsoft-falcon.io
 full:bridge.claudeusercontent.com
 full:browser-intake-us5-datadoghq.com
+full:build.nvidia.com
 full:cdn.growthbook.io
+full:cdn.workos.com
+full:challenges.cloudflare.com
 full:claude.site
+full:client-api.arkoselabs.com
 full:client-telemetry.us-east-1.amazonaws.com
 full:cloud.zed.dev
 full:cloudaicompanion.googleapis.com
@@ -119,6 +125,7 @@ full:cloudcode-pa.googleapis.com
 full:codewhisperer.us-east-1.amazonaws.com
 full:cognito-identity.us-east-1.amazonaws.com
 full:copilot-proxy.githubusercontent.com
+full:copilot-reports.github.com
 full:copilot-telemetry-service.githubusercontent.com
 full:copilot-telemetry.githubusercontent.com
 full:copilot-workspace.githubnext.com
@@ -126,7 +133,11 @@ full:copilotprodattachments.blob.core.windows.net
 full:cp4.cloudflare.com
 full:daily-cloudcode-pa.googleapis.com
 full:daily-cloudcode-pa.sandbox.googleapis.com
+full:default.exp-tas.com
 full:developer.meta.com
+full:edgeservices.bing.com
+full:forwarder.workos.com
+full:frontend-apps-multi-region.workos.com
 full:gateway.ai.cloudflare.com
 full:gemini.google.com
 full:geminiweb-pa.clients.google.com
@@ -137,7 +148,10 @@ full:guzzoni.apple.com
 full:http-intake.logs.us5.datadoghq.com
 full:idetoolkits-hostedfiles.amazonaws.com
 full:idetoolkits.amazonwebservices.com
+full:images.workoscdn.com
 full:imagine.meta.com
+full:integrate.api.nvidia.com
+full:js.stripe.com
 full:jules.google.com
 full:llama.developer.meta.com
 full:notebooklm-pa.googleapis.com
@@ -151,17 +165,27 @@ full:openai.qualtrics.com
 full:openaiassets.blob.core.windows.net
 full:openaicom.imgix.net
 full:openrouter.ai
+full:origin-tracker.githubusercontent.com
 full:ppl-ai-file-upload.s3.amazonaws.com
 full:pplx-res.cloudinary.com
+full:production-copilot-host-austriaeast.webpubsub.azure.com
+full:production-copilot-host-centralus-02.webpubsub.azure.com
+full:production-copilot-host-centralus.webpubsub.azure.com
+full:production-copilot-host-eastasia.webpubsub.azure.com
 full:production-copilot-host-westus.webpubsub.azure.com
+full:production-copilot-host-westus3.webpubsub.azure.com
+full:production-copilot-host.webpubsub.azure.com
 full:q-developer-integration.us-east-1.api.aws
 full:robinfrontend-pa.googleapis.com
 full:servd-anthropic-website.b-cdn.net
 full:server.codeium.com
 full:server.self-serve.windsurf.com
+full:setup.workos.com
 full:storage.googleapis.com
 full:webchannel-alkalimakersuite-pa.clients.google.com
 full:webchannel-alkalimakersuite-pa.clients6.google.com
+full:workos.imgix.net
+domain:302.ai
 domain:abtestvm-sg.bytedance.com
 domain:agentclientprotocol.com
 domain:ai.azure.com
@@ -172,6 +196,7 @@ domain:ai.studio
 domain:aicode.googleapis.com
 domain:aida.googleapis.com
 domain:aidemos.meta.com
+domain:aihubmix.com
 domain:aisandbox-pa.googleapis.com
 domain:aistudio.google.com
 domain:ampcode.com
@@ -315,6 +340,7 @@ domain:kilo.ai
 domain:kilo.codes
 domain:kimi.ai
 domain:kiro.dev
+domain:kling.ai
 domain:labs.google
 domain:labs.google.com
 domain:labstailwind.pa.googleapis.com
@@ -329,7 +355,9 @@ domain:llama.com
 domain:llamameta.net
 domain:lmarena.ai
 domain:lmstudio.ai
+domain:lovable.app
 domain:lovable.dev
+domain:lovableproject.com
 domain:lovart.ai
 domain:lpsnmedia.net
 domain:lumalabs.ai
@@ -367,6 +395,7 @@ domain:opal.google
 domain:opal.google.com
 domain:openai.com.cdn.cloudflare.net
 domain:openai.org
+domain:openaifoundation.org
 domain:openaimerge.com
 domain:openart.ai
 domain:openclaw.ai
@@ -420,6 +449,7 @@ domain:suno.ai
 domain:suno.com
 domain:synthesia.io
 domain:syntx.ai
+domain:tabbit.ai
 domain:tabnine.com
 domain:talkai.info
 domain:tapnow.ai
@@ -432,9 +462,11 @@ domain:tripo3d.ai
 domain:tron-sg.bytelemon.com
 domain:typesafe.ai
 domain:udio.com
+domain:undetectable.ai
 domain:v0.app
 domain:v0.dev
 domain:vibes.ai
+domain:voyageai.com
 domain:windsurf.build
 domain:windsurf.com
 domain:x.ai

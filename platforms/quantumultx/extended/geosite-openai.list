@@ -1,6 +1,6 @@
 # quantumultx/extended/geosite-openai.list — 由 surge-rules 自动转换（源：rules/extended/geosite-openai.list）
 
-# ── 默认（28 条）──
+# ── 默认（29 条）──
 HOST,browser-intake-datadoghq.com,Geosite-openai
 HOST,o207216.ingest.sentry.io,Geosite-openai
 HOST,o207216.ingest.us.sentry.io,Geosite-openai
@@ -25,6 +25,7 @@ HOST-SUFFIX,oaiusercontent.com,Geosite-openai
 HOST-SUFFIX,openai.com,Geosite-openai
 HOST-SUFFIX,openai.com.cdn.cloudflare.net,Geosite-openai
 HOST-SUFFIX,openai.org,Geosite-openai
+HOST-SUFFIX,openaifoundation.org,Geosite-openai
 HOST-SUFFIX,openaimerge.com,Geosite-openai
 HOST-SUFFIX,searchgpt.com,Geosite-openai
 HOST-SUFFIX,sora.com,Geosite-openai

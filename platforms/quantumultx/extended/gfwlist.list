@@ -1,6 +1,6 @@
 # quantumultx/extended/gfwlist.list — 由 surge-rules 自动转换（源：rules/extended/gfwlist.txt）
 
-# ── 域名集（4417 条）──
+# ── 域名集（4421 条）──
 HOST,000webhost.com,Gfwlist
 HOST,0rz.tw,Gfwlist
 HOST,1-apple.com.tw,Gfwlist
@@ -1072,6 +1072,7 @@ HOST,eesti.ee,Gfwlist
 HOST,eevpn.com,Gfwlist
 HOST,efksoft.com,Gfwlist
 HOST,efukt.com,Gfwlist
+HOST,ehgt.org,Gfwlist
 HOST,eic-av.com,Gfwlist
 HOST,eireinikotaerukai.com,Gfwlist
 HOST,eksisozluk.com,Gfwlist
@@ -2081,6 +2082,7 @@ HOST,itch.io,Gfwlist
 HOST,itemfix.com,Gfwlist
 HOST,itiger.com,Gfwlist
 HOST,itigerup.com,Gfwlist
+HOST,itsacg.com,Gfwlist
 HOST,itshidden.com,Gfwlist
 HOST,itweet.net,Gfwlist
 HOST,iuhrdf.org,Gfwlist
@@ -2496,6 +2498,7 @@ HOST,mo.nightlife141.com,Gfwlist
 HOST,mobatek.net,Gfwlist
 HOST,mobile01.com,Gfwlist
 HOST,mobileways.de,Gfwlist
+HOST,mobilism.org,Gfwlist
 HOST,moby.to,Gfwlist
 HOST,mod.io,Gfwlist
 HOST,modernchinastudies.org,Gfwlist
@@ -2648,6 +2651,7 @@ HOST,nfsc.press,Gfwlist
 HOST,nfscofficial.com,Gfwlist
 HOST,nftstorage.link,Gfwlist
 HOST,nga.mil,Gfwlist
+HOST,nhentai.com,Gfwlist
 HOST,nhentai.net,Gfwlist
 HOST,nic.cz.cc,Gfwlist
 HOST,nic.gov,Gfwlist

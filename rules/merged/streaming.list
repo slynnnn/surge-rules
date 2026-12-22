@@ -1,5 +1,5 @@
 # streaming.list — 多源合一（blackmatrix7 + LceAn + Rabbit-Spec + Sukka）
-# 规则数：2026
+# 规则数：2025
 # 由 scripts/build.py 生成，勿手改；改源请改 build.py
 
 # ── Netflix（1158 条）──
@@ -1906,9 +1906,8 @@ IP-CIDR,210.71.227.202/32
 IP-CIDR,23.211.15.99/32
 IP-CIDR,23.53.32.88/32
 
-# ── Sukka 精选（134 条）──
+# ── Sukka 精选（133 条）──
 DOMAIN,4gtvfreepcvod-cds.cdn.hinet.net
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,akmcdnoversea-tw.inter.ptqy.gitv.tv
 DOMAIN,ana.video.friday.tw
 DOMAIN,athome.fandango.com

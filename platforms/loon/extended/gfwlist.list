@@ -1,6 +1,6 @@
 # loon/extended/gfwlist.list — 由 surge-rules 自动转换（源：rules/extended/gfwlist.txt）
 
-# ── 域名集（4417 条）──
+# ── 域名集（4421 条）──
 DOMAIN,000webhost.com
 DOMAIN,0rz.tw
 DOMAIN,1-apple.com.tw
@@ -1072,6 +1072,7 @@ DOMAIN,eesti.ee
 DOMAIN,eevpn.com
 DOMAIN,efksoft.com
 DOMAIN,efukt.com
+DOMAIN,ehgt.org
 DOMAIN,eic-av.com
 DOMAIN,eireinikotaerukai.com
 DOMAIN,eksisozluk.com
@@ -2081,6 +2082,7 @@ DOMAIN,itch.io
 DOMAIN,itemfix.com
 DOMAIN,itiger.com
 DOMAIN,itigerup.com
+DOMAIN,itsacg.com
 DOMAIN,itshidden.com
 DOMAIN,itweet.net
 DOMAIN,iuhrdf.org
@@ -2496,6 +2498,7 @@ DOMAIN,mo.nightlife141.com
 DOMAIN,mobatek.net
 DOMAIN,mobile01.com
 DOMAIN,mobileways.de
+DOMAIN,mobilism.org
 DOMAIN,moby.to
 DOMAIN,mod.io
 DOMAIN,modernchinastudies.org
@@ -2648,6 +2651,7 @@ DOMAIN,nfsc.press
 DOMAIN,nfscofficial.com
 DOMAIN,nftstorage.link
 DOMAIN,nga.mil
+DOMAIN,nhentai.com
 DOMAIN,nhentai.net
 DOMAIN,nic.cz.cc
 DOMAIN,nic.gov

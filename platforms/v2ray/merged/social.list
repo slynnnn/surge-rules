@@ -1,7 +1,6 @@
 # v2ray/merged/social.list — geosite 源格式（domain:/full:/keyword:/regexp:），由 surge-rules 自动转换
 
-# ── Telegram（26 条）──
-full:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+# ── Telegram（25 条）──
 full:api.imem.app
 full:api.swiftgram.app
 keyword:nicegram

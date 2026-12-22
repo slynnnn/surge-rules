@@ -1,6 +1,6 @@
 # v2ray/extended/geosite-geolocation-cn.list — geosite 源格式（domain:/full:/keyword:/regexp:），由 surge-rules 自动转换
 
-# ── 默认（5571 条）──
+# ── 默认（5583 条）──
 full:ai.zhaomi.cn
 full:api.blipsandchitz.me
 full:app.moegirl.org.cn
@@ -614,6 +614,7 @@ domain:appinn.com
 domain:appjiagu.com
 domain:applysquare.com
 domain:applysquare.net
+domain:appmiaoda.com
 domain:appracle.com
 domain:appsimg.com
 domain:appvipshop.com
@@ -1872,6 +1873,8 @@ domain:findlawimg.com
 domain:fixdown.com
 domain:fjctyiptv.cn
 domain:fjsen.com
+domain:flashcat.cloud
+domain:flashduty.com
 domain:flowus.cn
 domain:flxdns.cn
 domain:flxdns.com
@@ -2326,6 +2329,7 @@ domain:hisilicon.com.cn
 domain:hismarttv.com
 domain:hitevision-solutions.com
 domain:hitv.com
+domain:hivoice.cn
 domain:hiyd.com
 domain:hjapi.com
 domain:hjfile.cn
@@ -3309,6 +3313,7 @@ domain:mapbar.com
 domain:markji.com
 domain:marscode.cn
 domain:marscode.com.cn
+domain:marvis.qq.com
 domain:mashangfangxin.com
 domain:matpool.com
 domain:matpool.net
@@ -3420,6 +3425,8 @@ domain:mihuashi.com
 domain:mijisou.com
 domain:mikecrm.com
 domain:mil.cn
+domain:mimo.mi.com
+domain:mimo.xiaomi.com
 domain:minapp.com
 domain:mindspore.cn
 domain:mingxuan.store
@@ -3441,6 +3448,7 @@ domain:mmbang.info
 domain:mnc015.mcc460.pub.3gppnetwork.org
 domain:mndqlib.net
 domain:mnw.cn
+domain:moark.com
 domain:mob.com
 domain:mobsdks.com
 domain:modaiyun.com
@@ -4309,6 +4317,7 @@ domain:stcn.com
 domain:stdaily.com
 domain:steam302.xyz
 domain:steampp.net
+domain:stepfun.com
 domain:stkfanli.com
 domain:sto-express.cn
 domain:sto-express.com
@@ -4387,6 +4396,7 @@ domain:t1y5.com
 domain:t3go.cn
 domain:t8tms.com
 domain:t9tms.com
+domain:tabbit.com
 domain:tacool.com
 domain:tadu.com
 domain:tai3.cn
@@ -4692,6 +4702,7 @@ domain:uniscan.cn
 domain:unisdigital.com
 domain:unisemicon.com
 domain:unisoc.com
+domain:unisound.com
 domain:unispc.com
 domain:uniswdc.com
 domain:unity.cn
@@ -5335,6 +5346,7 @@ domain:yunshipei.com
 domain:yunxi.tv
 domain:yunxiao.com
 domain:yunzhijia.com
+domain:yunzhisheng.cn
 domain:yunzhuxue.com
 domain:yupao.com
 domain:yupaowang.com

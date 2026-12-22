@@ -1,7 +1,6 @@
 # shadowrocket/merged/social.list — 由 surge-rules 自动转换（源：rules/merged/social.list）
 
-# ── Telegram（52 条）──
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+# ── Telegram（49 条）──
 DOMAIN,api.imem.app
 DOMAIN,api.swiftgram.app
 DOMAIN-KEYWORD,nicegram
@@ -48,8 +47,6 @@ IP-CIDR,91.108.8.0/21
 IP-CIDR,95.161.64.0/20
 IP-CIDR6,2001:67c:4e8::/48
 IP-CIDR6,2001:b28:f23c::/47
-IP-CIDR6,2001:b28:f23c::/48
-IP-CIDR6,2001:b28:f23d::/48
 IP-CIDR6,2001:b28:f23f::/48
 IP-CIDR6,2a0a:f280::/29
 IP-CIDR6,2a0a:f280::/32

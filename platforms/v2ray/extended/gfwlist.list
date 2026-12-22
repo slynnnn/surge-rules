@@ -1,6 +1,6 @@
 # v2ray/extended/gfwlist.list — geosite 源格式（domain:/full:/keyword:/regexp:），由 surge-rules 自动转换
 
-# ── 域名集（4417 条）──
+# ── 域名集（4421 条）──
 full:000webhost.com
 full:0rz.tw
 full:1-apple.com.tw
@@ -1072,6 +1072,7 @@ full:eesti.ee
 full:eevpn.com
 full:efksoft.com
 full:efukt.com
+full:ehgt.org
 full:eic-av.com
 full:eireinikotaerukai.com
 full:eksisozluk.com
@@ -2081,6 +2082,7 @@ full:itch.io
 full:itemfix.com
 full:itiger.com
 full:itigerup.com
+full:itsacg.com
 full:itshidden.com
 full:itweet.net
 full:iuhrdf.org
@@ -2496,6 +2498,7 @@ full:mo.nightlife141.com
 full:mobatek.net
 full:mobile01.com
 full:mobileways.de
+full:mobilism.org
 full:moby.to
 full:mod.io
 full:modernchinastudies.org
@@ -2648,6 +2651,7 @@ full:nfsc.press
 full:nfscofficial.com
 full:nftstorage.link
 full:nga.mil
+full:nhentai.com
 full:nhentai.net
 full:nic.cz.cc
 full:nic.gov

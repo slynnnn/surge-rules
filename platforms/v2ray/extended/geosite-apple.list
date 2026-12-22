@@ -1,6 +1,6 @@
 # v2ray/extended/geosite-apple.list — geosite 源格式（domain:/full:/keyword:/regexp:），由 surge-rules 自动转换
 
-# ── 默认（1671 条）──
+# ── 默认（1673 条）──
 full:a1.mzstatic.com
 full:a2.mzstatic.com
 full:a3.mzstatic.com
@@ -11,6 +11,7 @@ full:adcdownload.apple.com.akadns.net
 full:amp-api-edge-lb-cn.itunes-apple.com.akadns.net
 full:amp-api-edge-lb.itunes-apple.com.akadns.net
 full:amp-api-edge.apps.apple.com
+full:amp-api-edge.media.apple.com
 full:amp-api-edge.music.apple.com
 full:amp-api-search-edge.apps.apple.com
 full:amp-api-updates.apps.apple.com
@@ -191,6 +192,7 @@ full:s2.mzstatic.com
 full:s3.mzstatic.com
 full:s4.mzstatic.com
 full:s5.mzstatic.com
+full:sandbox.itunes.apple.com
 full:se-edge.itunes.apple.com
 full:se2.itunes.apple.com
 full:search.itunes.apple.com

@@ -1,6 +1,6 @@
 # v2ray/extended/geosite-gfw.list — geosite 源格式（domain:/full:/keyword:/regexp:），由 surge-rules 自动转换
 
-# ── 默认（4470 条）──
+# ── 默认（4474 条）──
 domain:000webhost.com
 domain:0rz.tw
 domain:1-apple.com.tw
@@ -1134,6 +1134,7 @@ domain:eesti.ee
 domain:eevpn.com
 domain:efksoft.com
 domain:efukt.com
+domain:ehgt.org
 domain:eic-av.com
 domain:eireinikotaerukai.com
 domain:eksisozluk.com
@@ -2139,6 +2140,7 @@ domain:itch.io
 domain:itemfix.com
 domain:itiger.com
 domain:itigerup.com
+domain:itsacg.com
 domain:itshidden.com
 domain:itweet.net
 domain:iuhrdf.org
@@ -2551,6 +2553,7 @@ domain:mo.nightlife141.com
 domain:mobatek.net
 domain:mobile01.com
 domain:mobileways.de
+domain:mobilism.org
 domain:moby.to
 domain:mod.io
 domain:modernchinastudies.org
@@ -2703,6 +2706,7 @@ domain:nfsc.press
 domain:nfscofficial.com
 domain:nftstorage.link
 domain:nga.mil
+domain:nhentai.com
 domain:nhentai.net
 domain:nic.cz.cc
 domain:nic.gov

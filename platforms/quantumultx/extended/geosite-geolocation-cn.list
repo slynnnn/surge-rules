@@ -1,6 +1,6 @@
 # quantumultx/extended/geosite-geolocation-cn.list — 由 surge-rules 自动转换（源：rules/extended/geosite-geolocation-cn.list）
 
-# ── 默认（5571 条）──
+# ── 默认（5583 条）──
 HOST,ai.zhaomi.cn,Geosite-geolocation-cn
 HOST,api.blipsandchitz.me,Geosite-geolocation-cn
 HOST,app.moegirl.org.cn,Geosite-geolocation-cn
@@ -614,6 +614,7 @@ HOST-SUFFIX,appinn.com,Geosite-geolocation-cn
 HOST-SUFFIX,appjiagu.com,Geosite-geolocation-cn
 HOST-SUFFIX,applysquare.com,Geosite-geolocation-cn
 HOST-SUFFIX,applysquare.net,Geosite-geolocation-cn
+HOST-SUFFIX,appmiaoda.com,Geosite-geolocation-cn
 HOST-SUFFIX,appracle.com,Geosite-geolocation-cn
 HOST-SUFFIX,appsimg.com,Geosite-geolocation-cn
 HOST-SUFFIX,appvipshop.com,Geosite-geolocation-cn
@@ -1872,6 +1873,8 @@ HOST-SUFFIX,findlawimg.com,Geosite-geolocation-cn
 HOST-SUFFIX,fixdown.com,Geosite-geolocation-cn
 HOST-SUFFIX,fjctyiptv.cn,Geosite-geolocation-cn
 HOST-SUFFIX,fjsen.com,Geosite-geolocation-cn
+HOST-SUFFIX,flashcat.cloud,Geosite-geolocation-cn
+HOST-SUFFIX,flashduty.com,Geosite-geolocation-cn
 HOST-SUFFIX,flowus.cn,Geosite-geolocation-cn
 HOST-SUFFIX,flxdns.cn,Geosite-geolocation-cn
 HOST-SUFFIX,flxdns.com,Geosite-geolocation-cn
@@ -2326,6 +2329,7 @@ HOST-SUFFIX,hisilicon.com.cn,Geosite-geolocation-cn
 HOST-SUFFIX,hismarttv.com,Geosite-geolocation-cn
 HOST-SUFFIX,hitevision-solutions.com,Geosite-geolocation-cn
 HOST-SUFFIX,hitv.com,Geosite-geolocation-cn
+HOST-SUFFIX,hivoice.cn,Geosite-geolocation-cn
 HOST-SUFFIX,hiyd.com,Geosite-geolocation-cn
 HOST-SUFFIX,hjapi.com,Geosite-geolocation-cn
 HOST-SUFFIX,hjfile.cn,Geosite-geolocation-cn
@@ -3309,6 +3313,7 @@ HOST-SUFFIX,mapbar.com,Geosite-geolocation-cn
 HOST-SUFFIX,markji.com,Geosite-geolocation-cn
 HOST-SUFFIX,marscode.cn,Geosite-geolocation-cn
 HOST-SUFFIX,marscode.com.cn,Geosite-geolocation-cn
+HOST-SUFFIX,marvis.qq.com,Geosite-geolocation-cn
 HOST-SUFFIX,mashangfangxin.com,Geosite-geolocation-cn
 HOST-SUFFIX,matpool.com,Geosite-geolocation-cn
 HOST-SUFFIX,matpool.net,Geosite-geolocation-cn
@@ -3420,6 +3425,8 @@ HOST-SUFFIX,mihuashi.com,Geosite-geolocation-cn
 HOST-SUFFIX,mijisou.com,Geosite-geolocation-cn
 HOST-SUFFIX,mikecrm.com,Geosite-geolocation-cn
 HOST-SUFFIX,mil.cn,Geosite-geolocation-cn
+HOST-SUFFIX,mimo.mi.com,Geosite-geolocation-cn
+HOST-SUFFIX,mimo.xiaomi.com,Geosite-geolocation-cn
 HOST-SUFFIX,minapp.com,Geosite-geolocation-cn
 HOST-SUFFIX,mindspore.cn,Geosite-geolocation-cn
 HOST-SUFFIX,mingxuan.store,Geosite-geolocation-cn
@@ -3441,6 +3448,7 @@ HOST-SUFFIX,mmbang.info,Geosite-geolocation-cn
 HOST-SUFFIX,mnc015.mcc460.pub.3gppnetwork.org,Geosite-geolocation-cn
 HOST-SUFFIX,mndqlib.net,Geosite-geolocation-cn
 HOST-SUFFIX,mnw.cn,Geosite-geolocation-cn
+HOST-SUFFIX,moark.com,Geosite-geolocation-cn
 HOST-SUFFIX,mob.com,Geosite-geolocation-cn
 HOST-SUFFIX,mobsdks.com,Geosite-geolocation-cn
 HOST-SUFFIX,modaiyun.com,Geosite-geolocation-cn
@@ -4309,6 +4317,7 @@ HOST-SUFFIX,stcn.com,Geosite-geolocation-cn
 HOST-SUFFIX,stdaily.com,Geosite-geolocation-cn
 HOST-SUFFIX,steam302.xyz,Geosite-geolocation-cn
 HOST-SUFFIX,steampp.net,Geosite-geolocation-cn
+HOST-SUFFIX,stepfun.com,Geosite-geolocation-cn
 HOST-SUFFIX,stkfanli.com,Geosite-geolocation-cn
 HOST-SUFFIX,sto-express.cn,Geosite-geolocation-cn
 HOST-SUFFIX,sto-express.com,Geosite-geolocation-cn
@@ -4387,6 +4396,7 @@ HOST-SUFFIX,t1y5.com,Geosite-geolocation-cn
 HOST-SUFFIX,t3go.cn,Geosite-geolocation-cn
 HOST-SUFFIX,t8tms.com,Geosite-geolocation-cn
 HOST-SUFFIX,t9tms.com,Geosite-geolocation-cn
+HOST-SUFFIX,tabbit.com,Geosite-geolocation-cn
 HOST-SUFFIX,tacool.com,Geosite-geolocation-cn
 HOST-SUFFIX,tadu.com,Geosite-geolocation-cn
 HOST-SUFFIX,tai3.cn,Geosite-geolocation-cn
@@ -4692,6 +4702,7 @@ HOST-SUFFIX,uniscan.cn,Geosite-geolocation-cn
 HOST-SUFFIX,unisdigital.com,Geosite-geolocation-cn
 HOST-SUFFIX,unisemicon.com,Geosite-geolocation-cn
 HOST-SUFFIX,unisoc.com,Geosite-geolocation-cn
+HOST-SUFFIX,unisound.com,Geosite-geolocation-cn
 HOST-SUFFIX,unispc.com,Geosite-geolocation-cn
 HOST-SUFFIX,uniswdc.com,Geosite-geolocation-cn
 HOST-SUFFIX,unity.cn,Geosite-geolocation-cn
@@ -5335,6 +5346,7 @@ HOST-SUFFIX,yunshipei.com,Geosite-geolocation-cn
 HOST-SUFFIX,yunxi.tv,Geosite-geolocation-cn
 HOST-SUFFIX,yunxiao.com,Geosite-geolocation-cn
 HOST-SUFFIX,yunzhijia.com,Geosite-geolocation-cn
+HOST-SUFFIX,yunzhisheng.cn,Geosite-geolocation-cn
 HOST-SUFFIX,yunzhuxue.com,Geosite-geolocation-cn
 HOST-SUFFIX,yupao.com,Geosite-geolocation-cn
 HOST-SUFFIX,yupaowang.com,Geosite-geolocation-cn
