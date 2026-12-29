@@ -2,8 +2,8 @@
 
 各平台由 Surge canonical 列表转换；丢弃数 = 该平台不支持的规则类型。
 
-- merged/ai.list（源 480 条）： clash 479 条/丢 1；loon 480 条/丢 0；shadowrocket 480 条/丢 0；quantumultx 475 条/丢 5；v2ray 469 条/丢 4；singbox 476 条/丢 4
-- merged/china.list（源 108673 条）： clash 108636 条/丢 37；loon 108667 条/丢 6；shadowrocket 108667 条/丢 6；quantumultx 108666 条/丢 7；v2ray 108548 条/丢 44；singbox 108635 条/丢 38
+- merged/ai.list（源 595 条）： clash 594 条/丢 1；loon 595 条/丢 0；shadowrocket 595 条/丢 0；quantumultx 590 条/丢 5；v2ray 584 条/丢 4；singbox 591 条/丢 4
+- merged/china.list（源 108598 条）： clash 108561 条/丢 37；loon 108592 条/丢 6；shadowrocket 108592 条/丢 6；quantumultx 108591 条/丢 7；v2ray 108473 条/丢 44；singbox 108560 条/丢 38
 - merged/global.list（源 2990 条）： clash 2959 条/丢 31；loon 2970 条/丢 20；shadowrocket 2970 条/丢 20；quantumultx 2970 条/丢 20；v2ray 2909 条/丢 51；singbox 2959 条/丢 31
 - merged/social.list（源 687 条）： clash 687 条/丢 0；loon 681 条/丢 6；shadowrocket 681 条/丢 6；quantumultx 675 条/丢 12；v2ray 602 条/丢 12；singbox 680 条/丢 7
 - merged/streaming.list（源 2025 条）： clash 1972 条/丢 53；loon 2007 条/丢 18；shadowrocket 2007 条/丢 18；quantumultx 2007 条/丢 18；v2ray 814 条/丢 71；singbox 1972 条/丢 53
@@ -33,23 +33,23 @@
 - company/meta.list（源 602 条）： clash 602 条/丢 0；loon 602 条/丢 0；shadowrocket 602 条/丢 0；quantumultx 601 条/丢 1；v2ray 553 条/丢 1；singbox 601 条/丢 1
 - company/microsoft.list（源 724 条）： clash 721 条/丢 3；loon 722 条/丢 2；shadowrocket 722 条/丢 2；quantumultx 720 条/丢 4；v2ray 715 条/丢 7；singbox 719 条/丢 5
 - extended/acl4ssr-banad.list（源 1597 条）： clash 1597 条/丢 0；loon 1597 条/丢 0；shadowrocket 1597 条/丢 0；quantumultx 1597 条/丢 0；v2ray 1578 条/丢 0；singbox 1597 条/丢 0
-- extended/cats-adrules.list（源 229771 条）： clash 229771 条/丢 0；loon 229771 条/丢 0；shadowrocket 229771 条/丢 0；quantumultx 229771 条/丢 0；v2ray 229771 条/丢 0；singbox 229771 条/丢 0
-- extended/geosite-apple.list（源 1673 条）： clash 1673 条/丢 0；loon 1673 条/丢 0；shadowrocket 1673 条/丢 0；quantumultx 1673 条/丢 0；v2ray 1673 条/丢 0；singbox 1673 条/丢 0
-- extended/geosite-category-ads-all.list（源 916 条）： clash 916 条/丢 0；loon 916 条/丢 0；shadowrocket 916 条/丢 0；quantumultx 916 条/丢 0；v2ray 916 条/丢 0；singbox 916 条/丢 0
-- extended/geosite-geolocation-cn.list（源 5583 条）： clash 5583 条/丢 0；loon 5583 条/丢 0；shadowrocket 5583 条/丢 0；quantumultx 5583 条/丢 0；v2ray 5583 条/丢 0；singbox 5583 条/丢 0
-- extended/geosite-geolocation-not-cn.list（源 26855 条）： clash 26855 条/丢 0；loon 26855 条/丢 0；shadowrocket 26855 条/丢 0；quantumultx 26855 条/丢 0；v2ray 26855 条/丢 0；singbox 26855 条/丢 0
-- extended/geosite-gfw.list（源 4474 条）： clash 4474 条/丢 0；loon 4474 条/丢 0；shadowrocket 4474 条/丢 0；quantumultx 4474 条/丢 0；v2ray 4474 条/丢 0；singbox 4474 条/丢 0
-- extended/geosite-github.list（源 66 条）： clash 66 条/丢 0；loon 66 条/丢 0；shadowrocket 66 条/丢 0；quantumultx 66 条/丢 0；v2ray 66 条/丢 0；singbox 66 条/丢 0
-- extended/geosite-google.list（源 1088 条）： clash 1088 条/丢 0；loon 1088 条/丢 0；shadowrocket 1088 条/丢 0；quantumultx 1088 条/丢 0；v2ray 1088 条/丢 0；singbox 1088 条/丢 0
-- extended/geosite-microsoft.list（源 761 条）： clash 761 条/丢 0；loon 761 条/丢 0；shadowrocket 761 条/丢 0；quantumultx 761 条/丢 0；v2ray 761 条/丢 0；singbox 761 条/丢 0
+- extended/cats-adrules.list（源 233062 条）： clash 233062 条/丢 0；loon 233062 条/丢 0；shadowrocket 233062 条/丢 0；quantumultx 233062 条/丢 0；v2ray 233062 条/丢 0；singbox 233062 条/丢 0
+- extended/geosite-apple.list（源 1669 条）： clash 1669 条/丢 0；loon 1669 条/丢 0；shadowrocket 1669 条/丢 0；quantumultx 1669 条/丢 0；v2ray 1669 条/丢 0；singbox 1669 条/丢 0
+- extended/geosite-category-ads-all.list（源 917 条）： clash 917 条/丢 0；loon 917 条/丢 0；shadowrocket 917 条/丢 0；quantumultx 917 条/丢 0；v2ray 917 条/丢 0；singbox 917 条/丢 0
+- extended/geosite-geolocation-cn.list（源 8599 条）： clash 8599 条/丢 0；loon 8599 条/丢 0；shadowrocket 8599 条/丢 0；quantumultx 8599 条/丢 0；v2ray 8599 条/丢 0；singbox 8599 条/丢 0
+- extended/geosite-geolocation-not-cn.list（源 26988 条）： clash 26988 条/丢 0；loon 26988 条/丢 0；shadowrocket 26988 条/丢 0；quantumultx 26988 条/丢 0；v2ray 26988 条/丢 0；singbox 26988 条/丢 0
+- extended/geosite-gfw.list（源 4515 条）： clash 4515 条/丢 0；loon 4515 条/丢 0；shadowrocket 4515 条/丢 0；quantumultx 4515 条/丢 0；v2ray 4515 条/丢 0；singbox 4515 条/丢 0
+- extended/geosite-github.list（源 44 条）： clash 44 条/丢 0；loon 44 条/丢 0；shadowrocket 44 条/丢 0；quantumultx 44 条/丢 0；v2ray 44 条/丢 0；singbox 44 条/丢 0
+- extended/geosite-google.list（源 983 条）： clash 983 条/丢 0；loon 983 条/丢 0；shadowrocket 983 条/丢 0；quantumultx 983 条/丢 0；v2ray 983 条/丢 0；singbox 983 条/丢 0
+- extended/geosite-microsoft.list（源 713 条）： clash 713 条/丢 0；loon 713 条/丢 0；shadowrocket 713 条/丢 0；quantumultx 713 条/丢 0；v2ray 713 条/丢 0；singbox 713 条/丢 0
 - extended/geosite-netflix.list（源 24 条）： clash 24 条/丢 0；loon 24 条/丢 0；shadowrocket 24 条/丢 0；quantumultx 24 条/丢 0；v2ray 24 条/丢 0；singbox 24 条/丢 0
 - extended/geosite-openai.list（源 29 条）： clash 29 条/丢 0；loon 29 条/丢 0；shadowrocket 29 条/丢 0；quantumultx 29 条/丢 0；v2ray 29 条/丢 0；singbox 29 条/丢 0
-- extended/geosite-telegram.list（源 21 条）： clash 21 条/丢 0；loon 21 条/丢 0；shadowrocket 21 条/丢 0；quantumultx 21 条/丢 0；v2ray 21 条/丢 0；singbox 21 条/丢 0
-- extended/geosite-youtube.list（源 191 条）： clash 191 条/丢 0；loon 191 条/丢 0；shadowrocket 191 条/丢 0；quantumultx 191 条/丢 0；v2ray 191 条/丢 0；singbox 191 条/丢 0
-- extended/johnshall-adblock.list（源 60110 条）： clash 60110 条/丢 0；loon 60110 条/丢 0；shadowrocket 60110 条/丢 0；quantumultx 60110 条/丢 0；v2ray 59958 条/丢 0；singbox 60110 条/丢 0
-- merged/ads.list（源 456428 条）： clash 456428 条/丢 0；loon 456428 条/丢 0；shadowrocket 456428 条/丢 0；quantumultx 456428 条/丢 0；v2ray 456428 条/丢 0；singbox 456428 条/丢 0
-- extended/adguard-sdns.list（源 208016 条）： clash 208016 条/丢 0；loon 208016 条/丢 0；shadowrocket 208016 条/丢 0；quantumultx 208016 条/丢 0；v2ray 208016 条/丢 0；singbox 208016 条/丢 0
-- extended/gfwlist.list（源 4421 条）： clash 4421 条/丢 0；loon 4421 条/丢 0；shadowrocket 4421 条/丢 0；quantumultx 4421 条/丢 0；v2ray 4421 条/丢 0；singbox 4421 条/丢 0
+- extended/geosite-telegram.list（源 22 条）： clash 22 条/丢 0；loon 22 条/丢 0；shadowrocket 22 条/丢 0；quantumultx 22 条/丢 0；v2ray 22 条/丢 0；singbox 22 条/丢 0
+- extended/geosite-youtube.list（源 194 条）： clash 194 条/丢 0；loon 194 条/丢 0；shadowrocket 194 条/丢 0；quantumultx 194 条/丢 0；v2ray 194 条/丢 0；singbox 194 条/丢 0
+- extended/johnshall-adblock.list（源 62333 条）： clash 62333 条/丢 0；loon 62333 条/丢 0；shadowrocket 62333 条/丢 0；quantumultx 62333 条/丢 0；v2ray 62181 条/丢 0；singbox 62333 条/丢 0
+- merged/ads.list（源 464899 条）： clash 464899 条/丢 0；loon 464899 条/丢 0；shadowrocket 464899 条/丢 0；quantumultx 464899 条/丢 0；v2ray 464899 条/丢 0；singbox 464899 条/丢 0
+- extended/adguard-sdns.list（源 211621 条）： clash 211621 条/丢 0；loon 211621 条/丢 0；shadowrocket 211621 条/丢 0；quantumultx 211621 条/丢 0；v2ray 211621 条/丢 0；singbox 211621 条/丢 0
+- extended/gfwlist.list（源 4462 条）： clash 4462 条/丢 0；loon 4462 条/丢 0；shadowrocket 4462 条/丢 0；quantumultx 4462 条/丢 0；v2ray 4462 条/丢 0；singbox 4462 条/丢 0
 - extended/goodbyeads.list（源 277779 条）： clash 277779 条/丢 0；loon 277779 条/丢 0；shadowrocket 277779 条/丢 0；quantumultx 277779 条/丢 0；v2ray 277779 条/丢 0；singbox 277779 条/丢 0
 - extended/heidai-domains.list（源 241657 条）： clash 241657 条/丢 0；loon 241657 条/丢 0；shadowrocket 241657 条/丢 0；quantumultx 241657 条/丢 0；v2ray 241657 条/丢 0；singbox 241657 条/丢 0
-- extended/stevenblack.list（源 91618 条）： clash 91618 条/丢 0；loon 91618 条/丢 0；shadowrocket 91618 条/丢 0；quantumultx 91618 条/丢 0；v2ray 91618 条/丢 0；singbox 91618 条/丢 0
+- extended/stevenblack.list（源 85167 条）： clash 85167 条/丢 0；loon 85167 条/丢 0；shadowrocket 85167 条/丢 0；quantumultx 85167 条/丢 0；v2ray 85167 条/丢 0；singbox 85167 条/丢 0

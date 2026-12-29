@@ -1,6 +1,6 @@
 # v2ray/extended/geosite-gfw.list — geosite 源格式（domain:/full:/keyword:/regexp:），由 surge-rules 自动转换
 
-# ── 默认（4474 条）──
+# ── 默认（4515 条）──
 domain:000webhost.com
 domain:0rz.tw
 domain:1-apple.com.tw
@@ -205,6 +205,7 @@ domain:aniscartujo.com
 domain:annas-archive.gd
 domain:annas-archive.gl
 domain:annas-archive.pk
+domain:anntw.com
 domain:anobii.com
 domain:anonfiles.com
 domain:anonymouse.org
@@ -288,6 +289,7 @@ domain:asianfanfics.com
 domain:asiansexdiary.com
 domain:asiaone.com
 domain:asiasociety.org
+domain:asiatimes.com
 domain:ask.com
 domain:askstudent.com
 domain:askynz.net
@@ -605,10 +607,12 @@ domain:bullog.org
 domain:bullogger.com
 domain:bumingbai.net
 domain:bunbunhk.com
+domain:bunshun.jp
 domain:busayari.com
 domain:business-humanrights.org
 domain:business.page
 domain:businessinsider.com
+domain:businessinsider.jp
 domain:businesstoday.com.tw
 domain:busu.org
 domain:buygpt.pro
@@ -690,6 +694,7 @@ domain:cdn.seatguru.com
 domain:cdn.softlayer.net
 domain:cdn.statically.io
 domain:cdninstagram.com
+domain:cdns.com.tw
 domain:cdp1998.org
 domain:cdp2006.org
 domain:cdpeu.org
@@ -730,6 +735,8 @@ domain:chenpokong.com
 domain:chenpokongvip.com
 domain:cherrysave.com
 domain:chhongbi.org
+domain:chiangraitimes.com
+domain:chibanippo.co.jp
 domain:chii.in
 domain:china-mmm.net
 domain:china-review.com.ua
@@ -786,6 +793,7 @@ domain:chromecast.com
 domain:chromeexperiments.com
 domain:chromestatus.com
 domain:cht.com.tw
+domain:chugoku-np.co.jp
 domain:ci-en.jp
 domain:cia.gov
 domain:cici.com
@@ -840,6 +848,7 @@ domain:cn.theaustralian.com.au
 domain:cna.com.tw
 domain:cnbeta.com.tw
 domain:cnd.org
+domain:cnews.com.tw
 domain:cnnews.chosun.com
 domain:cnpolitics.org
 domain:cnyes.com
@@ -1005,6 +1014,7 @@ domain:devio.us
 domain:devpn.com
 domain:devv.ai
 domain:dh.net
+domain:diamond.jp
 domain:diaoyuislands.org
 domain:digiland.tw
 domain:digisfera.com
@@ -1522,6 +1532,7 @@ domain:glass8.eu
 domain:global.bing.com
 domain:global.ssl.fastly.net
 domain:globaljihad.net
+domain:globalnewstv.com.tw
 domain:globalrescue.net
 domain:globalvoices.org
 domain:globalvoicesonline.org
@@ -1831,6 +1842,7 @@ domain:guaguass.com
 domain:guangming.com.my
 domain:guishan.org
 domain:gumroad.com
+domain:gunosy.com
 domain:gunsamerica.com
 domain:gutteruncensored.com
 domain:gvlib.com
@@ -1935,6 +1947,7 @@ domain:hmvdigital.ca
 domain:hmvdigital.com
 domain:hnjhj.com
 domain:hojemacau.com.mo
+domain:hokkaido-np.co.jp
 domain:hola.com
 domain:hola.org
 domain:hole.thu.monster
@@ -2010,6 +2023,7 @@ domain:hybrid-analysis.com
 domain:hyperbeam.com
 domain:hyperrate.com
 domain:hypothes.is
+domain:i-meihua.com
 domain:i-scmp.com
 domain:i.111666.best
 domain:i.lithium.com
@@ -2151,6 +2165,7 @@ domain:iwara.tv
 domain:ixquick.com
 domain:iyouport.com
 domain:iyouport.org
+domain:j-cast.com
 domain:j.mp
 domain:jable.tv
 domain:jamestown.org
@@ -2172,6 +2187,7 @@ domain:javhuge.com
 domain:javlibrary.com
 domain:javmobile.net
 domain:javseen.com
+domain:jbpress.ismedia.jp
 domain:jcpenney.com
 domain:jex.com
 domain:jgoodies.com
@@ -2217,6 +2233,7 @@ domain:kagyuoffice.org
 domain:kagyuoffice.org.tw
 domain:kakao.com
 domain:kanald.com.tr
+domain:kanaloco.jp
 domain:kannewyork.com
 domain:kanshifang.com
 domain:kantie.org
@@ -2254,6 +2271,7 @@ domain:kk-whys.co.jp
 domain:kkbox.com
 domain:kknews.cc
 domain:knowyourmeme.com
+domain:kobe-np.co.jp
 domain:kobo.com
 domain:kobobooks.com
 domain:kompozer.net
@@ -2273,6 +2291,7 @@ domain:kurtmunger.com
 domain:kwcg.ca
 domain:kwongwah.com.my
 domain:kxsw.life
+domain:kyoto-np.co.jp
 domain:kzaobao.com
 domain:kzeng.info
 domain:lab.skk.moe
@@ -2414,6 +2433,7 @@ domain:madrau.com
 domain:madthumbs.com
 domain:mahjongsoul.com
 domain:main-ecnpaper-economist.content.pugpig.com
+domain:mainichi.jp
 domain:maiplus.com
 domain:makemymood.com
 domain:mandiant.com
@@ -2673,7 +2693,9 @@ domain:newhighlandvision.com
 domain:newindianexpress.com
 domain:newmitbbs.com
 domain:news.ebc.net.tw
+domain:news.livedoor.com
 domain:news.mt.co.kr
+domain:news.ntv.co.jp
 domain:news.seehua.com
 domain:news.tvbs.com.tw
 domain:news.ycombinator.com
@@ -2681,8 +2703,10 @@ domain:news1.kr
 domain:news18.com
 domain:newsancai.com
 domain:newsblur.com
+domain:newsdig.tbs.co.jp
 domain:newshub.co.nz
 domain:newsmax.com
+domain:newspicks.com
 domain:newstamago.com
 domain:newstapa.org
 domain:newstatesman.com
@@ -2712,6 +2736,7 @@ domain:nic.cz.cc
 domain:nic.gov
 domain:nicoseiga.jp
 domain:nicovideo.jp
+domain:nifty.com
 domain:nightswatch.top
 domain:nikke-en.com
 domain:nikke-jp.com
@@ -2720,6 +2745,7 @@ domain:nikke.hotcool.tw
 domain:nikkei.com
 domain:ninjaproxy.ninja
 domain:nirsoft.net
+domain:nishinippon.co.jp
 domain:nitter.cc
 domain:nitter.net
 domain:niu.moe
@@ -2796,6 +2822,7 @@ domain:ok.ru
 domain:okayfreedom.com
 domain:okcoin.com
 domain:okex.com
+domain:okinawatimes.co.jp
 domain:okk.tw
 domain:oklink.com
 domain:okpool.me
@@ -2962,6 +2989,7 @@ domain:pinterest.nz
 domain:pinterest.ph
 domain:pinterest.pt
 domain:pinterest.se
+domain:pinview.com.tw
 domain:pixeldrain.com
 domain:pixelqi.com
 domain:pixiv.net
@@ -3031,6 +3059,7 @@ domain:premproxy.com
 domain:presentation.new
 domain:presentationzen.com
 domain:president.ir
+domain:president.jp
 domain:presidentlee.tw
 domain:prestige-av.com
 domain:primevideo.com
@@ -3365,9 +3394,11 @@ domain:slickvpn.com
 domain:slides.com
 domain:slides.new
 domain:slideshare.net
+domain:slownews.com
 domain:slutmoonbeam.com
 domain:sm-miracle.com
 domain:smartdnsproxy.com
+domain:smartnews.com
 domain:smh.com.au
 domain:smn.news
 domain:snapseed.com
@@ -3546,6 +3577,7 @@ domain:taiwanhot.net
 domain:taiwanjustice.net
 domain:taiwanncf.org.tw
 domain:taiwannews.com.tw
+domain:taiwantimes.com.tw
 domain:taiwantoday.tw
 domain:taiwantt.org.tw
 domain:talkatone.com
@@ -3560,6 +3592,7 @@ domain:tapanwap.com
 domain:tapatalk.com
 domain:taptap.io
 domain:tardigrade.io
+domain:taronews.tw
 domain:tarr.uspto.gov
 domain:taup.net
 domain:taweet.com
@@ -3601,6 +3634,9 @@ domain:tfiflve.com
 domain:tg-me.com
 domain:tg.dev
 domain:tgstat.com
+domain:thaiexaminer.com
+domain:thaipbsworld.com
+domain:thaipublica.org
 domain:the-sun.com
 domain:theatlantic.com
 domain:theatrum-belli.com
@@ -3751,6 +3787,7 @@ domain:togetter.com
 domain:token.im
 domain:tokenlon.im
 domain:tokenplus.app
+domain:tokyo-np.co.jp
 domain:tokyo-porn-tube.com
 domain:tokyocn.com
 domain:tomp3.cc
@@ -3891,6 +3928,7 @@ domain:twt.tl
 domain:twtkr.com
 domain:twttr.com
 domain:tx.me
+domain:txbiz.tv-tokyo.co.jp
 domain:tybio.com.tw
 domain:tycool.com
 domain:typepad.com
@@ -4137,6 +4175,7 @@ domain:weights.com
 domain:weijingsheng.org
 domain:weiming.info
 domain:weisuo.ws
+domain:welib.gl
 domain:welt.de
 domain:wemigrate.org
 domain:wengewang.org
@@ -4272,6 +4311,7 @@ domain:www.wan-press.org
 domain:www.websnapr.com
 domain:www.xicons.org
 domain:www.zensur.freerk.com
+domain:www3.nhk.or.jp
 domain:wxw.cat
 domain:wxw.moe
 domain:x-art.com
@@ -4377,6 +4417,7 @@ domain:yizhihongxing.com
 domain:yobit.net
 domain:yobt.tv
 domain:yogichen.org
+domain:yomiuri.co.jp
 domain:you-get.org
 domain:you.com
 domain:youjizz.com

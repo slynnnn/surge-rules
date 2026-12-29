@@ -7,23 +7,23 @@
 
 | 文件 | 来源 | 许可证 | 形态 | 条数 |
 |---|---|---|---|---|
-| stevenblack.txt | StevenBlack/hosts | MIT | 域名集 | 91618 |
+| stevenblack.txt | StevenBlack/hosts | MIT | 域名集 | 85167 |
 | goodbyeads.txt | jerryn70/GoodbyeAds | MIT | 域名集 | 277779 |
-| adguard-sdns.txt | AdguardTeam/AdguardSDNSFilter | GPL-3.0 | 域名集 | 208016 |
+| adguard-sdns.txt | AdguardTeam/AdguardSDNSFilter | GPL-3.0 | 域名集 | 211621 |
 | heidai-domains.txt | 217heidai/adblockfilters | GPL-3.0 | 域名集 | 241657 |
-| gfwlist.txt | gfwlist/gfwlist | LGPL-2.1 | 域名集 | 4421 |
-| cats-adrules.list | Cats-Team/AdRules | 0BSD | typed 规则 | 229771 |
-| johnshall-adblock.list | Johnshall/Shadowrocket-ADBlock-Rules-Forever | CC-BY-SA-4.0 | typed 规则 | 60110 |
+| gfwlist.txt | gfwlist/gfwlist | LGPL-2.1 | 域名集 | 4462 |
+| cats-adrules.list | Cats-Team/AdRules | 0BSD | typed 规则 | 233062 |
+| johnshall-adblock.list | Johnshall/Shadowrocket-ADBlock-Rules-Forever | CC-BY-SA-4.0 | typed 规则 | 62333 |
 | acl4ssr-banad.list | ACL4SSR/ACL4SSR | CC-BY-SA-4.0 | typed 规则 | 1597 |
-| geosite-category-ads-all.list | MetaCubeX/meta-rules-dat | GPL-3.0 | typed 规则 | 916 |
-| geosite-geolocation-cn.list | MetaCubeX/meta-rules-dat | GPL-3.0 | typed 规则 | 5583 |
-| geosite-geolocation-not-cn.list | MetaCubeX/meta-rules-dat | GPL-3.0 | typed 规则 | 26855 |
-| geosite-gfw.list | MetaCubeX/meta-rules-dat | GPL-3.0 | typed 规则 | 4474 |
-| geosite-telegram.list | MetaCubeX/meta-rules-dat | GPL-3.0 | typed 规则 | 21 |
-| geosite-youtube.list | MetaCubeX/meta-rules-dat | GPL-3.0 | typed 规则 | 191 |
+| geosite-category-ads-all.list | MetaCubeX/meta-rules-dat | GPL-3.0 | typed 规则 | 917 |
+| geosite-geolocation-cn.list | MetaCubeX/meta-rules-dat | GPL-3.0 | typed 规则 | 8599 |
+| geosite-geolocation-not-cn.list | MetaCubeX/meta-rules-dat | GPL-3.0 | typed 规则 | 26988 |
+| geosite-gfw.list | MetaCubeX/meta-rules-dat | GPL-3.0 | typed 规则 | 4515 |
+| geosite-telegram.list | MetaCubeX/meta-rules-dat | GPL-3.0 | typed 规则 | 22 |
+| geosite-youtube.list | MetaCubeX/meta-rules-dat | GPL-3.0 | typed 规则 | 194 |
 | geosite-netflix.list | MetaCubeX/meta-rules-dat | GPL-3.0 | typed 规则 | 24 |
-| geosite-google.list | MetaCubeX/meta-rules-dat | GPL-3.0 | typed 规则 | 1088 |
-| geosite-github.list | MetaCubeX/meta-rules-dat | GPL-3.0 | typed 规则 | 66 |
+| geosite-google.list | MetaCubeX/meta-rules-dat | GPL-3.0 | typed 规则 | 983 |
+| geosite-github.list | MetaCubeX/meta-rules-dat | GPL-3.0 | typed 规则 | 44 |
 | geosite-openai.list | MetaCubeX/meta-rules-dat | GPL-3.0 | typed 规则 | 29 |
-| geosite-microsoft.list | MetaCubeX/meta-rules-dat | GPL-3.0 | typed 规则 | 761 |
-| geosite-apple.list | MetaCubeX/meta-rules-dat | GPL-3.0 | typed 规则 | 1673 |
+| geosite-microsoft.list | MetaCubeX/meta-rules-dat | GPL-3.0 | typed 规则 | 713 |
+| geosite-apple.list | MetaCubeX/meta-rules-dat | GPL-3.0 | typed 规则 | 1669 |

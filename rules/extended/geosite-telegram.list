@@ -1,6 +1,6 @@
 # extended/geosite-telegram.list — MetaCubeX geosite:telegram
 # 源：MetaCubeX/meta-rules-dat（GPL-3.0）
-# 规则数：21
+# 规则数：22
 # 扩展集：不进 Ochiai.conf 默认引用链，按 rules/extended/README.md 说明按需引用
 
 DOMAIN-SUFFIX,cdn-telegram.org
@@ -9,6 +9,7 @@ DOMAIN-SUFFIX,contest.com
 DOMAIN-SUFFIX,fragment.com
 DOMAIN-SUFFIX,graph.org
 DOMAIN-SUFFIX,quiz.directory
+DOMAIN-SUFFIX,stel.com
 DOMAIN-SUFFIX,t.me
 DOMAIN-SUFFIX,tdesktop.com
 DOMAIN-SUFFIX,telega.one

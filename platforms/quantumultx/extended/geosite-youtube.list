@@ -1,30 +1,22 @@
 # quantumultx/extended/geosite-youtube.list — 由 surge-rules 自动转换（源：rules/extended/geosite-youtube.list）
 
-# ── 默认（191 条）──
-HOST,3,Geosite-youtube
-HOST,c,Geosite-youtube
-HOST,e,Geosite-youtube
-HOST,g,Geosite-youtube
-HOST,l,Geosite-youtube
-HOST,m,Geosite-youtube
-HOST,n,Geosite-youtube
-HOST,o,Geosite-youtube
-HOST,r,Geosite-youtube
-HOST,s,Geosite-youtube
-HOST,t,Geosite-youtube
-HOST,u,Geosite-youtube
-HOST,y,Geosite-youtube
+# ── 默认（194 条）──
+HOST,jnn-pa.googleapis.com,Geosite-youtube
+HOST,wide-youtube.l.google.com,Geosite-youtube
+HOST,youtube-ui.l.google.com,Geosite-youtube
+HOST,youtube.googleapis.com,Geosite-youtube
+HOST,youtubeembeddedplayer.googleapis.com,Geosite-youtube
+HOST,youtubei.googleapis.com,Geosite-youtube
+HOST,yt3.googleusercontent.com,Geosite-youtube
 HOST-SUFFIX,ads.youtube.com,Geosite-youtube
 HOST-SUFFIX,ggpht.cn,Geosite-youtube
 HOST-SUFFIX,ggpht.com,Geosite-youtube
 HOST-SUFFIX,googlevideo.com,Geosite-youtube
-HOST-SUFFIX,wide-youtube.l.google.com,Geosite-youtube
 HOST-SUFFIX,withyoutube.com,Geosite-youtube
 HOST-SUFFIX,youtu.be,Geosite-youtube
 HOST-SUFFIX,youtube,Geosite-youtube
 HOST-SUFFIX,youtube-3rd-party.com,Geosite-youtube
 HOST-SUFFIX,youtube-nocookie.com,Geosite-youtube
-HOST-SUFFIX,youtube-ui.l.google.com,Geosite-youtube
 HOST-SUFFIX,youtube.ae,Geosite-youtube
 HOST-SUFFIX,youtube.al,Geosite-youtube
 HOST-SUFFIX,youtube.am,Geosite-youtube
@@ -48,11 +40,16 @@ HOST-SUFFIX,youtube.co.hu,Geosite-youtube
 HOST-SUFFIX,youtube.co.id,Geosite-youtube
 HOST-SUFFIX,youtube.co.il,Geosite-youtube
 HOST-SUFFIX,youtube.co.in,Geosite-youtube
+HOST-SUFFIX,youtube.co.it,Geosite-youtube
 HOST-SUFFIX,youtube.co.jp,Geosite-youtube
 HOST-SUFFIX,youtube.co.ke,Geosite-youtube
 HOST-SUFFIX,youtube.co.kr,Geosite-youtube
 HOST-SUFFIX,youtube.co.ma,Geosite-youtube
+HOST-SUFFIX,youtube.co.me,Geosite-youtube
+HOST-SUFFIX,youtube.co.ni,Geosite-youtube
+HOST-SUFFIX,youtube.co.nl,Geosite-youtube
 HOST-SUFFIX,youtube.co.nz,Geosite-youtube
+HOST-SUFFIX,youtube.co.rs,Geosite-youtube
 HOST-SUFFIX,youtube.co.th,Geosite-youtube
 HOST-SUFFIX,youtube.co.tz,Geosite-youtube
 HOST-SUFFIX,youtube.co.ug,Geosite-youtube
@@ -70,6 +67,7 @@ HOST-SUFFIX,youtube.com.bo,Geosite-youtube
 HOST-SUFFIX,youtube.com.br,Geosite-youtube
 HOST-SUFFIX,youtube.com.by,Geosite-youtube
 HOST-SUFFIX,youtube.com.co,Geosite-youtube
+HOST-SUFFIX,youtube.com.cy,Geosite-youtube
 HOST-SUFFIX,youtube.com.do,Geosite-youtube
 HOST-SUFFIX,youtube.com.ec,Geosite-youtube
 HOST-SUFFIX,youtube.com.ee,Geosite-youtube
@@ -83,6 +81,7 @@ HOST-SUFFIX,youtube.com.hn,Geosite-youtube
 HOST-SUFFIX,youtube.com.hr,Geosite-youtube
 HOST-SUFFIX,youtube.com.jm,Geosite-youtube
 HOST-SUFFIX,youtube.com.jo,Geosite-youtube
+HOST-SUFFIX,youtube.com.kh,Geosite-youtube
 HOST-SUFFIX,youtube.com.kw,Geosite-youtube
 HOST-SUFFIX,youtube.com.lb,Geosite-youtube
 HOST-SUFFIX,youtube.com.lv,Geosite-youtube
@@ -115,17 +114,19 @@ HOST-SUFFIX,youtube.cr,Geosite-youtube
 HOST-SUFFIX,youtube.cz,Geosite-youtube
 HOST-SUFFIX,youtube.de,Geosite-youtube
 HOST-SUFFIX,youtube.dk,Geosite-youtube
+HOST-SUFFIX,youtube.ec,Geosite-youtube
 HOST-SUFFIX,youtube.ee,Geosite-youtube
 HOST-SUFFIX,youtube.es,Geosite-youtube
 HOST-SUFFIX,youtube.fi,Geosite-youtube
 HOST-SUFFIX,youtube.fr,Geosite-youtube
 HOST-SUFFIX,youtube.ge,Geosite-youtube
-HOST-SUFFIX,youtube.googleapis.com,Geosite-youtube
 HOST-SUFFIX,youtube.gr,Geosite-youtube
 HOST-SUFFIX,youtube.gt,Geosite-youtube
 HOST-SUFFIX,youtube.hk,Geosite-youtube
+HOST-SUFFIX,youtube.hn,Geosite-youtube
 HOST-SUFFIX,youtube.hr,Geosite-youtube
 HOST-SUFFIX,youtube.hu,Geosite-youtube
+HOST-SUFFIX,youtube.id,Geosite-youtube
 HOST-SUFFIX,youtube.ie,Geosite-youtube
 HOST-SUFFIX,youtube.in,Geosite-youtube
 HOST-SUFFIX,youtube.iq,Geosite-youtube
@@ -136,6 +137,7 @@ HOST-SUFFIX,youtube.jp,Geosite-youtube
 HOST-SUFFIX,youtube.kr,Geosite-youtube
 HOST-SUFFIX,youtube.kz,Geosite-youtube
 HOST-SUFFIX,youtube.la,Geosite-youtube
+HOST-SUFFIX,youtube.li,Geosite-youtube
 HOST-SUFFIX,youtube.lk,Geosite-youtube
 HOST-SUFFIX,youtube.lt,Geosite-youtube
 HOST-SUFFIX,youtube.lu,Geosite-youtube
@@ -177,8 +179,8 @@ HOST-SUFFIX,youtube.ua,Geosite-youtube
 HOST-SUFFIX,youtube.ug,Geosite-youtube
 HOST-SUFFIX,youtube.uy,Geosite-youtube
 HOST-SUFFIX,youtube.vn,Geosite-youtube
+HOST-SUFFIX,youtubebrandcast.com,Geosite-youtube
 HOST-SUFFIX,youtubeeducation.com,Geosite-youtube
-HOST-SUFFIX,youtubeembeddedplayer.googleapis.com,Geosite-youtube
 HOST-SUFFIX,youtubefanfest.com,Geosite-youtube
 HOST-SUFFIX,youtubegaming.com,Geosite-youtube
 HOST-SUFFIX,youtubego.co.id,Geosite-youtube
@@ -187,8 +189,9 @@ HOST-SUFFIX,youtubego.com,Geosite-youtube
 HOST-SUFFIX,youtubego.com.br,Geosite-youtube
 HOST-SUFFIX,youtubego.id,Geosite-youtube
 HOST-SUFFIX,youtubego.in,Geosite-youtube
-HOST-SUFFIX,youtubei.googleapis.com,Geosite-youtube
 HOST-SUFFIX,youtubekids.com,Geosite-youtube
 HOST-SUFFIX,youtubemobilesupport.com,Geosite-youtube
+HOST-SUFFIX,youtubemusic.com,Geosite-youtube
+HOST-SUFFIX,youtubetv.com,Geosite-youtube
 HOST-SUFFIX,yt.be,Geosite-youtube
 HOST-SUFFIX,ytimg.com,Geosite-youtube

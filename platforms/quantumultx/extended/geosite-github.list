@@ -1,10 +1,8 @@
 # quantumultx/extended/geosite-github.list — 由 surge-rules 自动转换（源：rules/extended/geosite-github.list）
 
-# ── 默认（66 条）──
-HOST,copilot-proxy.githubusercontent.com,Geosite-github
+# ── 默认（44 条）──
 HOST,copilot-telemetry-service.githubusercontent.com,Geosite-github
 HOST,copilot-telemetry.githubusercontent.com,Geosite-github
-HOST,copilot-workspace.githubnext.com,Geosite-github
 HOST,copilotprodattachments.blob.core.windows.net,Geosite-github
 HOST,github-api.arkoselabs.com,Geosite-github
 HOST,github-cloud.s3.amazonaws.com,Geosite-github
@@ -14,26 +12,6 @@ HOST,github-production-repository-image-32fea6.s3.amazonaws.com,Geosite-github
 HOST,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com,Geosite-github
 HOST,github-production-user-asset-6210df.s3.amazonaws.com,Geosite-github
 HOST,production-copilot-host-westus.webpubsub.azure.com,Geosite-github
-HOST,productionresultssa0.blob.core.windows.net,Geosite-github
-HOST,productionresultssa1.blob.core.windows.net,Geosite-github
-HOST,productionresultssa10.blob.core.windows.net,Geosite-github
-HOST,productionresultssa11.blob.core.windows.net,Geosite-github
-HOST,productionresultssa12.blob.core.windows.net,Geosite-github
-HOST,productionresultssa13.blob.core.windows.net,Geosite-github
-HOST,productionresultssa14.blob.core.windows.net,Geosite-github
-HOST,productionresultssa15.blob.core.windows.net,Geosite-github
-HOST,productionresultssa16.blob.core.windows.net,Geosite-github
-HOST,productionresultssa17.blob.core.windows.net,Geosite-github
-HOST,productionresultssa18.blob.core.windows.net,Geosite-github
-HOST,productionresultssa19.blob.core.windows.net,Geosite-github
-HOST,productionresultssa2.blob.core.windows.net,Geosite-github
-HOST,productionresultssa3.blob.core.windows.net,Geosite-github
-HOST,productionresultssa4.blob.core.windows.net,Geosite-github
-HOST,productionresultssa5.blob.core.windows.net,Geosite-github
-HOST,productionresultssa6.blob.core.windows.net,Geosite-github
-HOST,productionresultssa7.blob.core.windows.net,Geosite-github
-HOST,productionresultssa8.blob.core.windows.net,Geosite-github
-HOST,productionresultssa9.blob.core.windows.net,Geosite-github
 HOST-SUFFIX,atom.io,Geosite-github
 HOST-SUFFIX,cafe.github.com,Geosite-github
 HOST-SUFFIX,collector.github.com,Geosite-github

@@ -1,6 +1,6 @@
 # v2ray/extended/geosite-apple.list — geosite 源格式（domain:/full:/keyword:/regexp:），由 surge-rules 自动转换
 
-# ── 默认（1673 条）──
+# ── 默认（1669 条）──
 full:a1.mzstatic.com
 full:a2.mzstatic.com
 full:a3.mzstatic.com
@@ -25,7 +25,6 @@ full:api-edge.apps.apple.com
 full:app-site-association.cdn-apple.com
 full:appldnld.apple.com
 full:appldnld.g.aaplimg.com
-full:apple-tv-plus-press.apple.com
 full:appleid.cdn-apple.com
 full:appleworldwidedeveloper.hb-api.omtrdc.net
 full:appleworldwidedeveloper.sc.omtrdc.net
@@ -79,6 +78,7 @@ full:cstat.apple.com
 full:cstat.cdn-apple.com
 full:dd-cdn.origin-apple.com.akadns.net
 full:dejavu.apple.com
+full:device-config.pcms.apple.com
 full:devimages-cdn.apple.com
 full:devstreaming-cdn.apple.com
 full:discussionschinese.apple.com
@@ -112,8 +112,6 @@ full:gspe85-cn-ssl.ls.apple.com
 full:guzzoni-apple-com.v.aaplimg.com
 full:guzzoni.apple.com
 full:guzzoni.smoot.apple.com
-full:hls-amt.itunes.apple.com
-full:hls.itunes.apple.com
 full:images.apple.com.edgekey.net.globalredir.akadns.net
 full:inappcheck-cn.itunes-apple.com.akadns.net
 full:inappcheck-lb.itunes-apple.com.akadns.net
@@ -236,13 +234,11 @@ full:tf-feedback.itunes.apple.com
 full:tj-pod1-smp-device.apple.com
 full:tj-pod2-smp-device.apple.com
 full:tj-pod3-smp-device.apple.com
-full:tv.applemusic.com
 full:universal-activity-service.itunes.apple.com
 full:updates-http.cdn-apple.com
 full:updates-http.cdn-apple.com.akadns.net
 full:updates.cdn-apple.com
 full:upp.itunes.apple.com
-full:uts-api.itunes.apple.com
 full:valid.apple.com
 full:valid.origin-apple.com.akadns.net
 full:weather-data.apple.com

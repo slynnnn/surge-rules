@@ -1,12 +1,13 @@
 # quantumultx/extended/geosite-telegram.list — 由 surge-rules 自动转换（源：rules/extended/geosite-telegram.list）
 
-# ── 默认（21 条）──
+# ── 默认（22 条）──
 HOST-SUFFIX,cdn-telegram.org,Geosite-telegram
 HOST-SUFFIX,comments.app,Geosite-telegram
 HOST-SUFFIX,contest.com,Geosite-telegram
 HOST-SUFFIX,fragment.com,Geosite-telegram
 HOST-SUFFIX,graph.org,Geosite-telegram
 HOST-SUFFIX,quiz.directory,Geosite-telegram
+HOST-SUFFIX,stel.com,Geosite-telegram
 HOST-SUFFIX,t.me,Geosite-telegram
 HOST-SUFFIX,tdesktop.com,Geosite-telegram
 HOST-SUFFIX,telega.one,Geosite-telegram

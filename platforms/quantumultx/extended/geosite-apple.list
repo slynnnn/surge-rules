@@ -1,6 +1,6 @@
 # quantumultx/extended/geosite-apple.list — 由 surge-rules 自动转换（源：rules/extended/geosite-apple.list）
 
-# ── 默认（1673 条）──
+# ── 默认（1669 条）──
 HOST,a1.mzstatic.com,Geosite-apple
 HOST,a2.mzstatic.com,Geosite-apple
 HOST,a3.mzstatic.com,Geosite-apple
@@ -25,7 +25,6 @@ HOST,api-edge.apps.apple.com,Geosite-apple
 HOST,app-site-association.cdn-apple.com,Geosite-apple
 HOST,appldnld.apple.com,Geosite-apple
 HOST,appldnld.g.aaplimg.com,Geosite-apple
-HOST,apple-tv-plus-press.apple.com,Geosite-apple
 HOST,appleid.cdn-apple.com,Geosite-apple
 HOST,appleworldwidedeveloper.hb-api.omtrdc.net,Geosite-apple
 HOST,appleworldwidedeveloper.sc.omtrdc.net,Geosite-apple
@@ -79,6 +78,7 @@ HOST,cstat.apple.com,Geosite-apple
 HOST,cstat.cdn-apple.com,Geosite-apple
 HOST,dd-cdn.origin-apple.com.akadns.net,Geosite-apple
 HOST,dejavu.apple.com,Geosite-apple
+HOST,device-config.pcms.apple.com,Geosite-apple
 HOST,devimages-cdn.apple.com,Geosite-apple
 HOST,devstreaming-cdn.apple.com,Geosite-apple
 HOST,discussionschinese.apple.com,Geosite-apple
@@ -112,8 +112,6 @@ HOST,gspe85-cn-ssl.ls.apple.com,Geosite-apple
 HOST,guzzoni-apple-com.v.aaplimg.com,Geosite-apple
 HOST,guzzoni.apple.com,Geosite-apple
 HOST,guzzoni.smoot.apple.com,Geosite-apple
-HOST,hls-amt.itunes.apple.com,Geosite-apple
-HOST,hls.itunes.apple.com,Geosite-apple
 HOST,images.apple.com.edgekey.net.globalredir.akadns.net,Geosite-apple
 HOST,inappcheck-cn.itunes-apple.com.akadns.net,Geosite-apple
 HOST,inappcheck-lb.itunes-apple.com.akadns.net,Geosite-apple
@@ -236,13 +234,11 @@ HOST,tf-feedback.itunes.apple.com,Geosite-apple
 HOST,tj-pod1-smp-device.apple.com,Geosite-apple
 HOST,tj-pod2-smp-device.apple.com,Geosite-apple
 HOST,tj-pod3-smp-device.apple.com,Geosite-apple
-HOST,tv.applemusic.com,Geosite-apple
 HOST,universal-activity-service.itunes.apple.com,Geosite-apple
 HOST,updates-http.cdn-apple.com,Geosite-apple
 HOST,updates-http.cdn-apple.com.akadns.net,Geosite-apple
 HOST,updates.cdn-apple.com,Geosite-apple
 HOST,upp.itunes.apple.com,Geosite-apple
-HOST,uts-api.itunes.apple.com,Geosite-apple
 HOST,valid.apple.com,Geosite-apple
 HOST,valid.origin-apple.com.akadns.net,Geosite-apple
 HOST,weather-data.apple.com,Geosite-apple

@@ -1,6 +1,6 @@
 # quantumultx/extended/gfwlist.list — 由 surge-rules 自动转换（源：rules/extended/gfwlist.txt）
 
-# ── 域名集（4421 条）──
+# ── 域名集（4462 条）──
 HOST,000webhost.com,Gfwlist
 HOST,0rz.tw,Gfwlist
 HOST,1-apple.com.tw,Gfwlist
@@ -203,6 +203,7 @@ HOST,aniscartujo.com,Gfwlist
 HOST,annas-archive.gd,Gfwlist
 HOST,annas-archive.gl,Gfwlist
 HOST,annas-archive.pk,Gfwlist
+HOST,anntw.com,Gfwlist
 HOST,anobii.com,Gfwlist
 HOST,anonfiles.com,Gfwlist
 HOST,anonymouse.org,Gfwlist
@@ -286,6 +287,7 @@ HOST,asianfanfics.com,Gfwlist
 HOST,asiansexdiary.com,Gfwlist
 HOST,asiaone.com,Gfwlist
 HOST,asiasociety.org,Gfwlist
+HOST,asiatimes.com,Gfwlist
 HOST,ask.com,Gfwlist
 HOST,askstudent.com,Gfwlist
 HOST,askynz.net,Gfwlist
@@ -540,10 +542,12 @@ HOST,bullog.org,Gfwlist
 HOST,bullogger.com,Gfwlist
 HOST,bumingbai.net,Gfwlist
 HOST,bunbunhk.com,Gfwlist
+HOST,bunshun.jp,Gfwlist
 HOST,busayari.com,Gfwlist
 HOST,business-humanrights.org,Gfwlist
 HOST,business.page,Gfwlist
 HOST,businessinsider.com,Gfwlist
+HOST,businessinsider.jp,Gfwlist
 HOST,businesstoday.com.tw,Gfwlist
 HOST,busu.org,Gfwlist
 HOST,buygpt.pro,Gfwlist
@@ -625,6 +629,7 @@ HOST,cdn.seatguru.com,Gfwlist
 HOST,cdn.softlayer.net,Gfwlist
 HOST,cdn.statically.io,Gfwlist
 HOST,cdninstagram.com,Gfwlist
+HOST,cdns.com.tw,Gfwlist
 HOST,cdp1998.org,Gfwlist
 HOST,cdp2006.org,Gfwlist
 HOST,cdpeu.org,Gfwlist
@@ -666,6 +671,8 @@ HOST,chenpokongvip.com,Gfwlist
 HOST,chenshan20042005.wordpress.com,Gfwlist
 HOST,cherrysave.com,Gfwlist
 HOST,chhongbi.org,Gfwlist
+HOST,chiangraitimes.com,Gfwlist
+HOST,chibanippo.co.jp,Gfwlist
 HOST,chii.in,Gfwlist
 HOST,china-mmm.net,Gfwlist
 HOST,china-review.com.ua,Gfwlist
@@ -723,6 +730,7 @@ HOST,chromecast.com,Gfwlist
 HOST,chromeexperiments.com,Gfwlist
 HOST,chromestatus.com,Gfwlist
 HOST,cht.com.tw,Gfwlist
+HOST,chugoku-np.co.jp,Gfwlist
 HOST,ci-en.jp,Gfwlist
 HOST,cia.gov,Gfwlist
 HOST,cici.com,Gfwlist
@@ -778,6 +786,7 @@ HOST,cna.com.tw,Gfwlist
 HOST,cnbbnews.wordpress.com,Gfwlist
 HOST,cnbeta.com.tw,Gfwlist
 HOST,cnd.org,Gfwlist
+HOST,cnews.com.tw,Gfwlist
 HOST,cnnews.chosun.com,Gfwlist
 HOST,cnpolitics.org,Gfwlist
 HOST,cnyes.com,Gfwlist
@@ -943,6 +952,7 @@ HOST,devio.us,Gfwlist
 HOST,devpn.com,Gfwlist
 HOST,devv.ai,Gfwlist
 HOST,dh.net,Gfwlist
+HOST,diamond.jp,Gfwlist
 HOST,diaoyuislands.org,Gfwlist
 HOST,digiland.tw,Gfwlist
 HOST,digisfera.com,Gfwlist
@@ -1461,6 +1471,7 @@ HOST,glass8.eu,Gfwlist
 HOST,global.bing.com,Gfwlist
 HOST,global.ssl.fastly.net,Gfwlist
 HOST,globaljihad.net,Gfwlist
+HOST,globalnewstv.com.tw,Gfwlist
 HOST,globalrescue.net,Gfwlist
 HOST,globalvoices.org,Gfwlist
 HOST,globalvoicesonline.org,Gfwlist
@@ -1768,6 +1779,7 @@ HOST,guaguass.com,Gfwlist
 HOST,guangming.com.my,Gfwlist
 HOST,guishan.org,Gfwlist
 HOST,gumroad.com,Gfwlist
+HOST,gunosy.com,Gfwlist
 HOST,gunsamerica.com,Gfwlist
 HOST,gutteruncensored.com,Gfwlist
 HOST,gvlib.com,Gfwlist
@@ -1874,6 +1886,7 @@ HOST,hmvdigital.ca,Gfwlist
 HOST,hmvdigital.com,Gfwlist
 HOST,hnjhj.com,Gfwlist
 HOST,hojemacau.com.mo,Gfwlist
+HOST,hokkaido-np.co.jp,Gfwlist
 HOST,hola.com,Gfwlist
 HOST,hola.org,Gfwlist
 HOST,hole.thu.monster,Gfwlist
@@ -1951,6 +1964,7 @@ HOST,hybrid-analysis.com,Gfwlist
 HOST,hyperbeam.com,Gfwlist
 HOST,hyperrate.com,Gfwlist
 HOST,hypothes.is,Gfwlist
+HOST,i-meihua.com,Gfwlist
 HOST,i.111666.best,Gfwlist
 HOST,i.lithium.com,Gfwlist
 HOST,i2p2.de,Gfwlist
@@ -2093,6 +2107,7 @@ HOST,iwara.tv,Gfwlist
 HOST,ixquick.com,Gfwlist
 HOST,iyouport.com,Gfwlist
 HOST,iyouport.org,Gfwlist
+HOST,j-cast.com,Gfwlist
 HOST,j.mp,Gfwlist
 HOST,jable.tv,Gfwlist
 HOST,jamestown.org,Gfwlist
@@ -2114,6 +2129,7 @@ HOST,javhuge.com,Gfwlist
 HOST,javlibrary.com,Gfwlist
 HOST,javmobile.net,Gfwlist
 HOST,javseen.com,Gfwlist
+HOST,jbpress.ismedia.jp,Gfwlist
 HOST,jcpenney.com,Gfwlist
 HOST,jex.com,Gfwlist
 HOST,jgoodies.com,Gfwlist
@@ -2160,6 +2176,7 @@ HOST,kagyuoffice.org,Gfwlist
 HOST,kagyuoffice.org.tw,Gfwlist
 HOST,kakao.com,Gfwlist
 HOST,kanald.com.tr,Gfwlist
+HOST,kanaloco.jp,Gfwlist
 HOST,kannewyork.com,Gfwlist
 HOST,kanshifang.com,Gfwlist
 HOST,kantie.org,Gfwlist
@@ -2197,6 +2214,7 @@ HOST,kk-whys.co.jp,Gfwlist
 HOST,kkbox.com,Gfwlist
 HOST,kknews.cc,Gfwlist
 HOST,knowyourmeme.com,Gfwlist
+HOST,kobe-np.co.jp,Gfwlist
 HOST,kobo.com,Gfwlist
 HOST,kobobooks.com,Gfwlist
 HOST,kompozer.net,Gfwlist
@@ -2216,6 +2234,7 @@ HOST,kurtmunger.com,Gfwlist
 HOST,kwcg.ca,Gfwlist
 HOST,kwongwah.com.my,Gfwlist
 HOST,kxsw.life,Gfwlist
+HOST,kyoto-np.co.jp,Gfwlist
 HOST,kzaobao.com,Gfwlist
 HOST,kzeng.info,Gfwlist
 HOST,lab.skk.moe,Gfwlist
@@ -2357,6 +2376,7 @@ HOST,madrau.com,Gfwlist
 HOST,madthumbs.com,Gfwlist
 HOST,mahjongsoul.com,Gfwlist
 HOST,main-ecnpaper-economist.content.pugpig.com,Gfwlist
+HOST,mainichi.jp,Gfwlist
 HOST,maiplus.com,Gfwlist
 HOST,makemymood.com,Gfwlist
 HOST,mandiant.com,Gfwlist
@@ -2618,7 +2638,9 @@ HOST,newhighlandvision.com,Gfwlist
 HOST,newindianexpress.com,Gfwlist
 HOST,newmitbbs.com,Gfwlist
 HOST,news.ebc.net.tw,Gfwlist
+HOST,news.livedoor.com,Gfwlist
 HOST,news.mt.co.kr,Gfwlist
+HOST,news.ntv.co.jp,Gfwlist
 HOST,news.seehua.com,Gfwlist
 HOST,news.tvbs.com.tw,Gfwlist
 HOST,news.ycombinator.com,Gfwlist
@@ -2626,8 +2648,10 @@ HOST,news1.kr,Gfwlist
 HOST,news18.com,Gfwlist
 HOST,newsancai.com,Gfwlist
 HOST,newsblur.com,Gfwlist
+HOST,newsdig.tbs.co.jp,Gfwlist
 HOST,newshub.co.nz,Gfwlist
 HOST,newsmax.com,Gfwlist
+HOST,newspicks.com,Gfwlist
 HOST,newstamago.com,Gfwlist
 HOST,newstapa.org,Gfwlist
 HOST,newstatesman.com,Gfwlist
@@ -2657,6 +2681,7 @@ HOST,nic.cz.cc,Gfwlist
 HOST,nic.gov,Gfwlist
 HOST,nicoseiga.jp,Gfwlist
 HOST,nicovideo.jp,Gfwlist
+HOST,nifty.com,Gfwlist
 HOST,nightswatch.top,Gfwlist
 HOST,nikke-en.com,Gfwlist
 HOST,nikke-jp.com,Gfwlist
@@ -2665,6 +2690,7 @@ HOST,nikke.hotcool.tw,Gfwlist
 HOST,nikkei.com,Gfwlist
 HOST,ninjaproxy.ninja,Gfwlist
 HOST,nirsoft.net,Gfwlist
+HOST,nishinippon.co.jp,Gfwlist
 HOST,nitter.cc,Gfwlist
 HOST,nitter.net,Gfwlist
 HOST,niu.moe,Gfwlist
@@ -2741,6 +2767,7 @@ HOST,ok.ru,Gfwlist
 HOST,okayfreedom.com,Gfwlist
 HOST,okcoin.com,Gfwlist
 HOST,okex.com,Gfwlist
+HOST,okinawatimes.co.jp,Gfwlist
 HOST,okk.tw,Gfwlist
 HOST,oklink.com,Gfwlist
 HOST,okpool.me,Gfwlist
@@ -2906,6 +2933,7 @@ HOST,pinterest.nz,Gfwlist
 HOST,pinterest.ph,Gfwlist
 HOST,pinterest.pt,Gfwlist
 HOST,pinterest.se,Gfwlist
+HOST,pinview.com.tw,Gfwlist
 HOST,pixeldrain.com,Gfwlist
 HOST,pixelqi.com,Gfwlist
 HOST,pixiv.net,Gfwlist
@@ -2975,6 +3003,7 @@ HOST,premproxy.com,Gfwlist
 HOST,presentation.new,Gfwlist
 HOST,presentationzen.com,Gfwlist
 HOST,president.ir,Gfwlist
+HOST,president.jp,Gfwlist
 HOST,presidentlee.tw,Gfwlist
 HOST,prestige-av.com,Gfwlist
 HOST,primevideo.com,Gfwlist
@@ -3309,9 +3338,11 @@ HOST,slickvpn.com,Gfwlist
 HOST,slides.com,Gfwlist
 HOST,slides.new,Gfwlist
 HOST,slideshare.net,Gfwlist
+HOST,slownews.com,Gfwlist
 HOST,slutmoonbeam.com,Gfwlist
 HOST,sm-miracle.com,Gfwlist
 HOST,smartdnsproxy.com,Gfwlist
+HOST,smartnews.com,Gfwlist
 HOST,smh.com.au,Gfwlist
 HOST,smn.news,Gfwlist
 HOST,snapseed.com,Gfwlist
@@ -3491,6 +3522,7 @@ HOST,taiwanhot.net,Gfwlist
 HOST,taiwanjustice.net,Gfwlist
 HOST,taiwanncf.org.tw,Gfwlist
 HOST,taiwannews.com.tw,Gfwlist
+HOST,taiwantimes.com.tw,Gfwlist
 HOST,taiwantoday.tw,Gfwlist
 HOST,taiwantt.org.tw,Gfwlist
 HOST,talkatone.com,Gfwlist
@@ -3505,6 +3537,7 @@ HOST,tapanwap.com,Gfwlist
 HOST,tapatalk.com,Gfwlist
 HOST,taptap.io,Gfwlist
 HOST,tardigrade.io,Gfwlist
+HOST,taronews.tw,Gfwlist
 HOST,tarr.uspto.gov,Gfwlist
 HOST,taup.net,Gfwlist
 HOST,taweet.com,Gfwlist
@@ -3546,6 +3579,9 @@ HOST,tfiflve.com,Gfwlist
 HOST,tg-me.com,Gfwlist
 HOST,tg.dev,Gfwlist
 HOST,tgstat.com,Gfwlist
+HOST,thaiexaminer.com,Gfwlist
+HOST,thaipbsworld.com,Gfwlist
+HOST,thaipublica.org,Gfwlist
 HOST,the-sun.com,Gfwlist
 HOST,theatlantic.com,Gfwlist
 HOST,theatrum-belli.com,Gfwlist
@@ -3696,6 +3732,7 @@ HOST,togetter.com,Gfwlist
 HOST,token.im,Gfwlist
 HOST,tokenlon.im,Gfwlist
 HOST,tokenplus.app,Gfwlist
+HOST,tokyo-np.co.jp,Gfwlist
 HOST,tokyo-porn-tube.com,Gfwlist
 HOST,tokyocn.com,Gfwlist
 HOST,tomp3.cc,Gfwlist
@@ -3835,6 +3872,7 @@ HOST,twt.tl,Gfwlist
 HOST,twtkr.com,Gfwlist
 HOST,twttr.com,Gfwlist
 HOST,tx.me,Gfwlist
+HOST,txbiz.tv-tokyo.co.jp,Gfwlist
 HOST,tybio.com.tw,Gfwlist
 HOST,tycool.com,Gfwlist
 HOST,typepad.com,Gfwlist
@@ -4080,6 +4118,7 @@ HOST,weights.com,Gfwlist
 HOST,weijingsheng.org,Gfwlist
 HOST,weiming.info,Gfwlist
 HOST,weisuo.ws,Gfwlist
+HOST,welib.gl,Gfwlist
 HOST,welt.de,Gfwlist
 HOST,wemigrate.org,Gfwlist
 HOST,wengewang.org,Gfwlist
@@ -4218,6 +4257,7 @@ HOST,www.wan-press.org,Gfwlist
 HOST,www.websnapr.com,Gfwlist
 HOST,www.xicons.org,Gfwlist
 HOST,www.zensur.freerk.com,Gfwlist
+HOST,www3.nhk.or.jp,Gfwlist
 HOST,wxw.cat,Gfwlist
 HOST,wxw.moe,Gfwlist
 HOST,x-art.com,Gfwlist
@@ -4324,6 +4364,7 @@ HOST,yizhihongxing.com,Gfwlist
 HOST,yobit.net,Gfwlist
 HOST,yobt.tv,Gfwlist
 HOST,yogichen.org,Gfwlist
+HOST,yomiuri.co.jp,Gfwlist
 HOST,you-get.org,Gfwlist
 HOST,you.com,Gfwlist
 HOST,youjizz.com,Gfwlist

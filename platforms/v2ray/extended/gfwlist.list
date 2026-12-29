@@ -1,6 +1,6 @@
 # v2ray/extended/gfwlist.list — geosite 源格式（domain:/full:/keyword:/regexp:），由 surge-rules 自动转换
 
-# ── 域名集（4421 条）──
+# ── 域名集（4462 条）──
 full:000webhost.com
 full:0rz.tw
 full:1-apple.com.tw
@@ -203,6 +203,7 @@ full:aniscartujo.com
 full:annas-archive.gd
 full:annas-archive.gl
 full:annas-archive.pk
+full:anntw.com
 full:anobii.com
 full:anonfiles.com
 full:anonymouse.org
@@ -286,6 +287,7 @@ full:asianfanfics.com
 full:asiansexdiary.com
 full:asiaone.com
 full:asiasociety.org
+full:asiatimes.com
 full:ask.com
 full:askstudent.com
 full:askynz.net
@@ -540,10 +542,12 @@ full:bullog.org
 full:bullogger.com
 full:bumingbai.net
 full:bunbunhk.com
+full:bunshun.jp
 full:busayari.com
 full:business-humanrights.org
 full:business.page
 full:businessinsider.com
+full:businessinsider.jp
 full:businesstoday.com.tw
 full:busu.org
 full:buygpt.pro
@@ -625,6 +629,7 @@ full:cdn.seatguru.com
 full:cdn.softlayer.net
 full:cdn.statically.io
 full:cdninstagram.com
+full:cdns.com.tw
 full:cdp1998.org
 full:cdp2006.org
 full:cdpeu.org
@@ -666,6 +671,8 @@ full:chenpokongvip.com
 full:chenshan20042005.wordpress.com
 full:cherrysave.com
 full:chhongbi.org
+full:chiangraitimes.com
+full:chibanippo.co.jp
 full:chii.in
 full:china-mmm.net
 full:china-review.com.ua
@@ -723,6 +730,7 @@ full:chromecast.com
 full:chromeexperiments.com
 full:chromestatus.com
 full:cht.com.tw
+full:chugoku-np.co.jp
 full:ci-en.jp
 full:cia.gov
 full:cici.com
@@ -778,6 +786,7 @@ full:cna.com.tw
 full:cnbbnews.wordpress.com
 full:cnbeta.com.tw
 full:cnd.org
+full:cnews.com.tw
 full:cnnews.chosun.com
 full:cnpolitics.org
 full:cnyes.com
@@ -943,6 +952,7 @@ full:devio.us
 full:devpn.com
 full:devv.ai
 full:dh.net
+full:diamond.jp
 full:diaoyuislands.org
 full:digiland.tw
 full:digisfera.com
@@ -1461,6 +1471,7 @@ full:glass8.eu
 full:global.bing.com
 full:global.ssl.fastly.net
 full:globaljihad.net
+full:globalnewstv.com.tw
 full:globalrescue.net
 full:globalvoices.org
 full:globalvoicesonline.org
@@ -1768,6 +1779,7 @@ full:guaguass.com
 full:guangming.com.my
 full:guishan.org
 full:gumroad.com
+full:gunosy.com
 full:gunsamerica.com
 full:gutteruncensored.com
 full:gvlib.com
@@ -1874,6 +1886,7 @@ full:hmvdigital.ca
 full:hmvdigital.com
 full:hnjhj.com
 full:hojemacau.com.mo
+full:hokkaido-np.co.jp
 full:hola.com
 full:hola.org
 full:hole.thu.monster
@@ -1951,6 +1964,7 @@ full:hybrid-analysis.com
 full:hyperbeam.com
 full:hyperrate.com
 full:hypothes.is
+full:i-meihua.com
 full:i.111666.best
 full:i.lithium.com
 full:i2p2.de
@@ -2093,6 +2107,7 @@ full:iwara.tv
 full:ixquick.com
 full:iyouport.com
 full:iyouport.org
+full:j-cast.com
 full:j.mp
 full:jable.tv
 full:jamestown.org
@@ -2114,6 +2129,7 @@ full:javhuge.com
 full:javlibrary.com
 full:javmobile.net
 full:javseen.com
+full:jbpress.ismedia.jp
 full:jcpenney.com
 full:jex.com
 full:jgoodies.com
@@ -2160,6 +2176,7 @@ full:kagyuoffice.org
 full:kagyuoffice.org.tw
 full:kakao.com
 full:kanald.com.tr
+full:kanaloco.jp
 full:kannewyork.com
 full:kanshifang.com
 full:kantie.org
@@ -2197,6 +2214,7 @@ full:kk-whys.co.jp
 full:kkbox.com
 full:kknews.cc
 full:knowyourmeme.com
+full:kobe-np.co.jp
 full:kobo.com
 full:kobobooks.com
 full:kompozer.net
@@ -2216,6 +2234,7 @@ full:kurtmunger.com
 full:kwcg.ca
 full:kwongwah.com.my
 full:kxsw.life
+full:kyoto-np.co.jp
 full:kzaobao.com
 full:kzeng.info
 full:lab.skk.moe
@@ -2357,6 +2376,7 @@ full:madrau.com
 full:madthumbs.com
 full:mahjongsoul.com
 full:main-ecnpaper-economist.content.pugpig.com
+full:mainichi.jp
 full:maiplus.com
 full:makemymood.com
 full:mandiant.com
@@ -2618,7 +2638,9 @@ full:newhighlandvision.com
 full:newindianexpress.com
 full:newmitbbs.com
 full:news.ebc.net.tw
+full:news.livedoor.com
 full:news.mt.co.kr
+full:news.ntv.co.jp
 full:news.seehua.com
 full:news.tvbs.com.tw
 full:news.ycombinator.com
@@ -2626,8 +2648,10 @@ full:news1.kr
 full:news18.com
 full:newsancai.com
 full:newsblur.com
+full:newsdig.tbs.co.jp
 full:newshub.co.nz
 full:newsmax.com
+full:newspicks.com
 full:newstamago.com
 full:newstapa.org
 full:newstatesman.com
@@ -2657,6 +2681,7 @@ full:nic.cz.cc
 full:nic.gov
 full:nicoseiga.jp
 full:nicovideo.jp
+full:nifty.com
 full:nightswatch.top
 full:nikke-en.com
 full:nikke-jp.com
@@ -2665,6 +2690,7 @@ full:nikke.hotcool.tw
 full:nikkei.com
 full:ninjaproxy.ninja
 full:nirsoft.net
+full:nishinippon.co.jp
 full:nitter.cc
 full:nitter.net
 full:niu.moe
@@ -2741,6 +2767,7 @@ full:ok.ru
 full:okayfreedom.com
 full:okcoin.com
 full:okex.com
+full:okinawatimes.co.jp
 full:okk.tw
 full:oklink.com
 full:okpool.me
@@ -2906,6 +2933,7 @@ full:pinterest.nz
 full:pinterest.ph
 full:pinterest.pt
 full:pinterest.se
+full:pinview.com.tw
 full:pixeldrain.com
 full:pixelqi.com
 full:pixiv.net
@@ -2975,6 +3003,7 @@ full:premproxy.com
 full:presentation.new
 full:presentationzen.com
 full:president.ir
+full:president.jp
 full:presidentlee.tw
 full:prestige-av.com
 full:primevideo.com
@@ -3309,9 +3338,11 @@ full:slickvpn.com
 full:slides.com
 full:slides.new
 full:slideshare.net
+full:slownews.com
 full:slutmoonbeam.com
 full:sm-miracle.com
 full:smartdnsproxy.com
+full:smartnews.com
 full:smh.com.au
 full:smn.news
 full:snapseed.com
@@ -3491,6 +3522,7 @@ full:taiwanhot.net
 full:taiwanjustice.net
 full:taiwanncf.org.tw
 full:taiwannews.com.tw
+full:taiwantimes.com.tw
 full:taiwantoday.tw
 full:taiwantt.org.tw
 full:talkatone.com
@@ -3505,6 +3537,7 @@ full:tapanwap.com
 full:tapatalk.com
 full:taptap.io
 full:tardigrade.io
+full:taronews.tw
 full:tarr.uspto.gov
 full:taup.net
 full:taweet.com
@@ -3546,6 +3579,9 @@ full:tfiflve.com
 full:tg-me.com
 full:tg.dev
 full:tgstat.com
+full:thaiexaminer.com
+full:thaipbsworld.com
+full:thaipublica.org
 full:the-sun.com
 full:theatlantic.com
 full:theatrum-belli.com
@@ -3696,6 +3732,7 @@ full:togetter.com
 full:token.im
 full:tokenlon.im
 full:tokenplus.app
+full:tokyo-np.co.jp
 full:tokyo-porn-tube.com
 full:tokyocn.com
 full:tomp3.cc
@@ -3835,6 +3872,7 @@ full:twt.tl
 full:twtkr.com
 full:twttr.com
 full:tx.me
+full:txbiz.tv-tokyo.co.jp
 full:tybio.com.tw
 full:tycool.com
 full:typepad.com
@@ -4080,6 +4118,7 @@ full:weights.com
 full:weijingsheng.org
 full:weiming.info
 full:weisuo.ws
+full:welib.gl
 full:welt.de
 full:wemigrate.org
 full:wengewang.org
@@ -4218,6 +4257,7 @@ full:www.wan-press.org
 full:www.websnapr.com
 full:www.xicons.org
 full:www.zensur.freerk.com
+full:www3.nhk.or.jp
 full:wxw.cat
 full:wxw.moe
 full:x-art.com
@@ -4324,6 +4364,7 @@ full:yizhihongxing.com
 full:yobit.net
 full:yobt.tv
 full:yogichen.org
+full:yomiuri.co.jp
 full:you-get.org
 full:you.com
 full:youjizz.com

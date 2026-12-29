@@ -1,12 +1,13 @@
 # v2ray/extended/geosite-telegram.list — geosite 源格式（domain:/full:/keyword:/regexp:），由 surge-rules 自动转换
 
-# ── 默认（21 条）──
+# ── 默认（22 条）──
 domain:cdn-telegram.org
 domain:comments.app
 domain:contest.com
 domain:fragment.com
 domain:graph.org
 domain:quiz.directory
+domain:stel.com
 domain:t.me
 domain:tdesktop.com
 domain:telega.one

@@ -1,6 +1,6 @@
 # quantumultx/extended/geosite-gfw.list — 由 surge-rules 自动转换（源：rules/extended/geosite-gfw.list）
 
-# ── 默认（4474 条）──
+# ── 默认（4515 条）──
 HOST-SUFFIX,000webhost.com,Geosite-gfw
 HOST-SUFFIX,0rz.tw,Geosite-gfw
 HOST-SUFFIX,1-apple.com.tw,Geosite-gfw
@@ -205,6 +205,7 @@ HOST-SUFFIX,aniscartujo.com,Geosite-gfw
 HOST-SUFFIX,annas-archive.gd,Geosite-gfw
 HOST-SUFFIX,annas-archive.gl,Geosite-gfw
 HOST-SUFFIX,annas-archive.pk,Geosite-gfw
+HOST-SUFFIX,anntw.com,Geosite-gfw
 HOST-SUFFIX,anobii.com,Geosite-gfw
 HOST-SUFFIX,anonfiles.com,Geosite-gfw
 HOST-SUFFIX,anonymouse.org,Geosite-gfw
@@ -288,6 +289,7 @@ HOST-SUFFIX,asianfanfics.com,Geosite-gfw
 HOST-SUFFIX,asiansexdiary.com,Geosite-gfw
 HOST-SUFFIX,asiaone.com,Geosite-gfw
 HOST-SUFFIX,asiasociety.org,Geosite-gfw
+HOST-SUFFIX,asiatimes.com,Geosite-gfw
 HOST-SUFFIX,ask.com,Geosite-gfw
 HOST-SUFFIX,askstudent.com,Geosite-gfw
 HOST-SUFFIX,askynz.net,Geosite-gfw
@@ -605,10 +607,12 @@ HOST-SUFFIX,bullog.org,Geosite-gfw
 HOST-SUFFIX,bullogger.com,Geosite-gfw
 HOST-SUFFIX,bumingbai.net,Geosite-gfw
 HOST-SUFFIX,bunbunhk.com,Geosite-gfw
+HOST-SUFFIX,bunshun.jp,Geosite-gfw
 HOST-SUFFIX,busayari.com,Geosite-gfw
 HOST-SUFFIX,business-humanrights.org,Geosite-gfw
 HOST-SUFFIX,business.page,Geosite-gfw
 HOST-SUFFIX,businessinsider.com,Geosite-gfw
+HOST-SUFFIX,businessinsider.jp,Geosite-gfw
 HOST-SUFFIX,businesstoday.com.tw,Geosite-gfw
 HOST-SUFFIX,busu.org,Geosite-gfw
 HOST-SUFFIX,buygpt.pro,Geosite-gfw
@@ -690,6 +694,7 @@ HOST-SUFFIX,cdn.seatguru.com,Geosite-gfw
 HOST-SUFFIX,cdn.softlayer.net,Geosite-gfw
 HOST-SUFFIX,cdn.statically.io,Geosite-gfw
 HOST-SUFFIX,cdninstagram.com,Geosite-gfw
+HOST-SUFFIX,cdns.com.tw,Geosite-gfw
 HOST-SUFFIX,cdp1998.org,Geosite-gfw
 HOST-SUFFIX,cdp2006.org,Geosite-gfw
 HOST-SUFFIX,cdpeu.org,Geosite-gfw
@@ -730,6 +735,8 @@ HOST-SUFFIX,chenpokong.com,Geosite-gfw
 HOST-SUFFIX,chenpokongvip.com,Geosite-gfw
 HOST-SUFFIX,cherrysave.com,Geosite-gfw
 HOST-SUFFIX,chhongbi.org,Geosite-gfw
+HOST-SUFFIX,chiangraitimes.com,Geosite-gfw
+HOST-SUFFIX,chibanippo.co.jp,Geosite-gfw
 HOST-SUFFIX,chii.in,Geosite-gfw
 HOST-SUFFIX,china-mmm.net,Geosite-gfw
 HOST-SUFFIX,china-review.com.ua,Geosite-gfw
@@ -786,6 +793,7 @@ HOST-SUFFIX,chromecast.com,Geosite-gfw
 HOST-SUFFIX,chromeexperiments.com,Geosite-gfw
 HOST-SUFFIX,chromestatus.com,Geosite-gfw
 HOST-SUFFIX,cht.com.tw,Geosite-gfw
+HOST-SUFFIX,chugoku-np.co.jp,Geosite-gfw
 HOST-SUFFIX,ci-en.jp,Geosite-gfw
 HOST-SUFFIX,cia.gov,Geosite-gfw
 HOST-SUFFIX,cici.com,Geosite-gfw
@@ -840,6 +848,7 @@ HOST-SUFFIX,cn.theaustralian.com.au,Geosite-gfw
 HOST-SUFFIX,cna.com.tw,Geosite-gfw
 HOST-SUFFIX,cnbeta.com.tw,Geosite-gfw
 HOST-SUFFIX,cnd.org,Geosite-gfw
+HOST-SUFFIX,cnews.com.tw,Geosite-gfw
 HOST-SUFFIX,cnnews.chosun.com,Geosite-gfw
 HOST-SUFFIX,cnpolitics.org,Geosite-gfw
 HOST-SUFFIX,cnyes.com,Geosite-gfw
@@ -1005,6 +1014,7 @@ HOST-SUFFIX,devio.us,Geosite-gfw
 HOST-SUFFIX,devpn.com,Geosite-gfw
 HOST-SUFFIX,devv.ai,Geosite-gfw
 HOST-SUFFIX,dh.net,Geosite-gfw
+HOST-SUFFIX,diamond.jp,Geosite-gfw
 HOST-SUFFIX,diaoyuislands.org,Geosite-gfw
 HOST-SUFFIX,digiland.tw,Geosite-gfw
 HOST-SUFFIX,digisfera.com,Geosite-gfw
@@ -1522,6 +1532,7 @@ HOST-SUFFIX,glass8.eu,Geosite-gfw
 HOST-SUFFIX,global.bing.com,Geosite-gfw
 HOST-SUFFIX,global.ssl.fastly.net,Geosite-gfw
 HOST-SUFFIX,globaljihad.net,Geosite-gfw
+HOST-SUFFIX,globalnewstv.com.tw,Geosite-gfw
 HOST-SUFFIX,globalrescue.net,Geosite-gfw
 HOST-SUFFIX,globalvoices.org,Geosite-gfw
 HOST-SUFFIX,globalvoicesonline.org,Geosite-gfw
@@ -1831,6 +1842,7 @@ HOST-SUFFIX,guaguass.com,Geosite-gfw
 HOST-SUFFIX,guangming.com.my,Geosite-gfw
 HOST-SUFFIX,guishan.org,Geosite-gfw
 HOST-SUFFIX,gumroad.com,Geosite-gfw
+HOST-SUFFIX,gunosy.com,Geosite-gfw
 HOST-SUFFIX,gunsamerica.com,Geosite-gfw
 HOST-SUFFIX,gutteruncensored.com,Geosite-gfw
 HOST-SUFFIX,gvlib.com,Geosite-gfw
@@ -1935,6 +1947,7 @@ HOST-SUFFIX,hmvdigital.ca,Geosite-gfw
 HOST-SUFFIX,hmvdigital.com,Geosite-gfw
 HOST-SUFFIX,hnjhj.com,Geosite-gfw
 HOST-SUFFIX,hojemacau.com.mo,Geosite-gfw
+HOST-SUFFIX,hokkaido-np.co.jp,Geosite-gfw
 HOST-SUFFIX,hola.com,Geosite-gfw
 HOST-SUFFIX,hola.org,Geosite-gfw
 HOST-SUFFIX,hole.thu.monster,Geosite-gfw
@@ -2010,6 +2023,7 @@ HOST-SUFFIX,hybrid-analysis.com,Geosite-gfw
 HOST-SUFFIX,hyperbeam.com,Geosite-gfw
 HOST-SUFFIX,hyperrate.com,Geosite-gfw
 HOST-SUFFIX,hypothes.is,Geosite-gfw
+HOST-SUFFIX,i-meihua.com,Geosite-gfw
 HOST-SUFFIX,i-scmp.com,Geosite-gfw
 HOST-SUFFIX,i.111666.best,Geosite-gfw
 HOST-SUFFIX,i.lithium.com,Geosite-gfw
@@ -2151,6 +2165,7 @@ HOST-SUFFIX,iwara.tv,Geosite-gfw
 HOST-SUFFIX,ixquick.com,Geosite-gfw
 HOST-SUFFIX,iyouport.com,Geosite-gfw
 HOST-SUFFIX,iyouport.org,Geosite-gfw
+HOST-SUFFIX,j-cast.com,Geosite-gfw
 HOST-SUFFIX,j.mp,Geosite-gfw
 HOST-SUFFIX,jable.tv,Geosite-gfw
 HOST-SUFFIX,jamestown.org,Geosite-gfw
@@ -2172,6 +2187,7 @@ HOST-SUFFIX,javhuge.com,Geosite-gfw
 HOST-SUFFIX,javlibrary.com,Geosite-gfw
 HOST-SUFFIX,javmobile.net,Geosite-gfw
 HOST-SUFFIX,javseen.com,Geosite-gfw
+HOST-SUFFIX,jbpress.ismedia.jp,Geosite-gfw
 HOST-SUFFIX,jcpenney.com,Geosite-gfw
 HOST-SUFFIX,jex.com,Geosite-gfw
 HOST-SUFFIX,jgoodies.com,Geosite-gfw
@@ -2217,6 +2233,7 @@ HOST-SUFFIX,kagyuoffice.org,Geosite-gfw
 HOST-SUFFIX,kagyuoffice.org.tw,Geosite-gfw
 HOST-SUFFIX,kakao.com,Geosite-gfw
 HOST-SUFFIX,kanald.com.tr,Geosite-gfw
+HOST-SUFFIX,kanaloco.jp,Geosite-gfw
 HOST-SUFFIX,kannewyork.com,Geosite-gfw
 HOST-SUFFIX,kanshifang.com,Geosite-gfw
 HOST-SUFFIX,kantie.org,Geosite-gfw
@@ -2254,6 +2271,7 @@ HOST-SUFFIX,kk-whys.co.jp,Geosite-gfw
 HOST-SUFFIX,kkbox.com,Geosite-gfw
 HOST-SUFFIX,kknews.cc,Geosite-gfw
 HOST-SUFFIX,knowyourmeme.com,Geosite-gfw
+HOST-SUFFIX,kobe-np.co.jp,Geosite-gfw
 HOST-SUFFIX,kobo.com,Geosite-gfw
 HOST-SUFFIX,kobobooks.com,Geosite-gfw
 HOST-SUFFIX,kompozer.net,Geosite-gfw
@@ -2273,6 +2291,7 @@ HOST-SUFFIX,kurtmunger.com,Geosite-gfw
 HOST-SUFFIX,kwcg.ca,Geosite-gfw
 HOST-SUFFIX,kwongwah.com.my,Geosite-gfw
 HOST-SUFFIX,kxsw.life,Geosite-gfw
+HOST-SUFFIX,kyoto-np.co.jp,Geosite-gfw
 HOST-SUFFIX,kzaobao.com,Geosite-gfw
 HOST-SUFFIX,kzeng.info,Geosite-gfw
 HOST-SUFFIX,lab.skk.moe,Geosite-gfw
@@ -2414,6 +2433,7 @@ HOST-SUFFIX,madrau.com,Geosite-gfw
 HOST-SUFFIX,madthumbs.com,Geosite-gfw
 HOST-SUFFIX,mahjongsoul.com,Geosite-gfw
 HOST-SUFFIX,main-ecnpaper-economist.content.pugpig.com,Geosite-gfw
+HOST-SUFFIX,mainichi.jp,Geosite-gfw
 HOST-SUFFIX,maiplus.com,Geosite-gfw
 HOST-SUFFIX,makemymood.com,Geosite-gfw
 HOST-SUFFIX,mandiant.com,Geosite-gfw
@@ -2673,7 +2693,9 @@ HOST-SUFFIX,newhighlandvision.com,Geosite-gfw
 HOST-SUFFIX,newindianexpress.com,Geosite-gfw
 HOST-SUFFIX,newmitbbs.com,Geosite-gfw
 HOST-SUFFIX,news.ebc.net.tw,Geosite-gfw
+HOST-SUFFIX,news.livedoor.com,Geosite-gfw
 HOST-SUFFIX,news.mt.co.kr,Geosite-gfw
+HOST-SUFFIX,news.ntv.co.jp,Geosite-gfw
 HOST-SUFFIX,news.seehua.com,Geosite-gfw
 HOST-SUFFIX,news.tvbs.com.tw,Geosite-gfw
 HOST-SUFFIX,news.ycombinator.com,Geosite-gfw
@@ -2681,8 +2703,10 @@ HOST-SUFFIX,news1.kr,Geosite-gfw
 HOST-SUFFIX,news18.com,Geosite-gfw
 HOST-SUFFIX,newsancai.com,Geosite-gfw
 HOST-SUFFIX,newsblur.com,Geosite-gfw
+HOST-SUFFIX,newsdig.tbs.co.jp,Geosite-gfw
 HOST-SUFFIX,newshub.co.nz,Geosite-gfw
 HOST-SUFFIX,newsmax.com,Geosite-gfw
+HOST-SUFFIX,newspicks.com,Geosite-gfw
 HOST-SUFFIX,newstamago.com,Geosite-gfw
 HOST-SUFFIX,newstapa.org,Geosite-gfw
 HOST-SUFFIX,newstatesman.com,Geosite-gfw
@@ -2712,6 +2736,7 @@ HOST-SUFFIX,nic.cz.cc,Geosite-gfw
 HOST-SUFFIX,nic.gov,Geosite-gfw
 HOST-SUFFIX,nicoseiga.jp,Geosite-gfw
 HOST-SUFFIX,nicovideo.jp,Geosite-gfw
+HOST-SUFFIX,nifty.com,Geosite-gfw
 HOST-SUFFIX,nightswatch.top,Geosite-gfw
 HOST-SUFFIX,nikke-en.com,Geosite-gfw
 HOST-SUFFIX,nikke-jp.com,Geosite-gfw
@@ -2720,6 +2745,7 @@ HOST-SUFFIX,nikke.hotcool.tw,Geosite-gfw
 HOST-SUFFIX,nikkei.com,Geosite-gfw
 HOST-SUFFIX,ninjaproxy.ninja,Geosite-gfw
 HOST-SUFFIX,nirsoft.net,Geosite-gfw
+HOST-SUFFIX,nishinippon.co.jp,Geosite-gfw
 HOST-SUFFIX,nitter.cc,Geosite-gfw
 HOST-SUFFIX,nitter.net,Geosite-gfw
 HOST-SUFFIX,niu.moe,Geosite-gfw
@@ -2796,6 +2822,7 @@ HOST-SUFFIX,ok.ru,Geosite-gfw
 HOST-SUFFIX,okayfreedom.com,Geosite-gfw
 HOST-SUFFIX,okcoin.com,Geosite-gfw
 HOST-SUFFIX,okex.com,Geosite-gfw
+HOST-SUFFIX,okinawatimes.co.jp,Geosite-gfw
 HOST-SUFFIX,okk.tw,Geosite-gfw
 HOST-SUFFIX,oklink.com,Geosite-gfw
 HOST-SUFFIX,okpool.me,Geosite-gfw
@@ -2962,6 +2989,7 @@ HOST-SUFFIX,pinterest.nz,Geosite-gfw
 HOST-SUFFIX,pinterest.ph,Geosite-gfw
 HOST-SUFFIX,pinterest.pt,Geosite-gfw
 HOST-SUFFIX,pinterest.se,Geosite-gfw
+HOST-SUFFIX,pinview.com.tw,Geosite-gfw
 HOST-SUFFIX,pixeldrain.com,Geosite-gfw
 HOST-SUFFIX,pixelqi.com,Geosite-gfw
 HOST-SUFFIX,pixiv.net,Geosite-gfw
@@ -3031,6 +3059,7 @@ HOST-SUFFIX,premproxy.com,Geosite-gfw
 HOST-SUFFIX,presentation.new,Geosite-gfw
 HOST-SUFFIX,presentationzen.com,Geosite-gfw
 HOST-SUFFIX,president.ir,Geosite-gfw
+HOST-SUFFIX,president.jp,Geosite-gfw
 HOST-SUFFIX,presidentlee.tw,Geosite-gfw
 HOST-SUFFIX,prestige-av.com,Geosite-gfw
 HOST-SUFFIX,primevideo.com,Geosite-gfw
@@ -3365,9 +3394,11 @@ HOST-SUFFIX,slickvpn.com,Geosite-gfw
 HOST-SUFFIX,slides.com,Geosite-gfw
 HOST-SUFFIX,slides.new,Geosite-gfw
 HOST-SUFFIX,slideshare.net,Geosite-gfw
+HOST-SUFFIX,slownews.com,Geosite-gfw
 HOST-SUFFIX,slutmoonbeam.com,Geosite-gfw
 HOST-SUFFIX,sm-miracle.com,Geosite-gfw
 HOST-SUFFIX,smartdnsproxy.com,Geosite-gfw
+HOST-SUFFIX,smartnews.com,Geosite-gfw
 HOST-SUFFIX,smh.com.au,Geosite-gfw
 HOST-SUFFIX,smn.news,Geosite-gfw
 HOST-SUFFIX,snapseed.com,Geosite-gfw
@@ -3546,6 +3577,7 @@ HOST-SUFFIX,taiwanhot.net,Geosite-gfw
 HOST-SUFFIX,taiwanjustice.net,Geosite-gfw
 HOST-SUFFIX,taiwanncf.org.tw,Geosite-gfw
 HOST-SUFFIX,taiwannews.com.tw,Geosite-gfw
+HOST-SUFFIX,taiwantimes.com.tw,Geosite-gfw
 HOST-SUFFIX,taiwantoday.tw,Geosite-gfw
 HOST-SUFFIX,taiwantt.org.tw,Geosite-gfw
 HOST-SUFFIX,talkatone.com,Geosite-gfw
@@ -3560,6 +3592,7 @@ HOST-SUFFIX,tapanwap.com,Geosite-gfw
 HOST-SUFFIX,tapatalk.com,Geosite-gfw
 HOST-SUFFIX,taptap.io,Geosite-gfw
 HOST-SUFFIX,tardigrade.io,Geosite-gfw
+HOST-SUFFIX,taronews.tw,Geosite-gfw
 HOST-SUFFIX,tarr.uspto.gov,Geosite-gfw
 HOST-SUFFIX,taup.net,Geosite-gfw
 HOST-SUFFIX,taweet.com,Geosite-gfw
@@ -3601,6 +3634,9 @@ HOST-SUFFIX,tfiflve.com,Geosite-gfw
 HOST-SUFFIX,tg-me.com,Geosite-gfw
 HOST-SUFFIX,tg.dev,Geosite-gfw
 HOST-SUFFIX,tgstat.com,Geosite-gfw
+HOST-SUFFIX,thaiexaminer.com,Geosite-gfw
+HOST-SUFFIX,thaipbsworld.com,Geosite-gfw
+HOST-SUFFIX,thaipublica.org,Geosite-gfw
 HOST-SUFFIX,the-sun.com,Geosite-gfw
 HOST-SUFFIX,theatlantic.com,Geosite-gfw
 HOST-SUFFIX,theatrum-belli.com,Geosite-gfw
@@ -3751,6 +3787,7 @@ HOST-SUFFIX,togetter.com,Geosite-gfw
 HOST-SUFFIX,token.im,Geosite-gfw
 HOST-SUFFIX,tokenlon.im,Geosite-gfw
 HOST-SUFFIX,tokenplus.app,Geosite-gfw
+HOST-SUFFIX,tokyo-np.co.jp,Geosite-gfw
 HOST-SUFFIX,tokyo-porn-tube.com,Geosite-gfw
 HOST-SUFFIX,tokyocn.com,Geosite-gfw
 HOST-SUFFIX,tomp3.cc,Geosite-gfw
@@ -3891,6 +3928,7 @@ HOST-SUFFIX,twt.tl,Geosite-gfw
 HOST-SUFFIX,twtkr.com,Geosite-gfw
 HOST-SUFFIX,twttr.com,Geosite-gfw
 HOST-SUFFIX,tx.me,Geosite-gfw
+HOST-SUFFIX,txbiz.tv-tokyo.co.jp,Geosite-gfw
 HOST-SUFFIX,tybio.com.tw,Geosite-gfw
 HOST-SUFFIX,tycool.com,Geosite-gfw
 HOST-SUFFIX,typepad.com,Geosite-gfw
@@ -4137,6 +4175,7 @@ HOST-SUFFIX,weights.com,Geosite-gfw
 HOST-SUFFIX,weijingsheng.org,Geosite-gfw
 HOST-SUFFIX,weiming.info,Geosite-gfw
 HOST-SUFFIX,weisuo.ws,Geosite-gfw
+HOST-SUFFIX,welib.gl,Geosite-gfw
 HOST-SUFFIX,welt.de,Geosite-gfw
 HOST-SUFFIX,wemigrate.org,Geosite-gfw
 HOST-SUFFIX,wengewang.org,Geosite-gfw
@@ -4272,6 +4311,7 @@ HOST-SUFFIX,www.wan-press.org,Geosite-gfw
 HOST-SUFFIX,www.websnapr.com,Geosite-gfw
 HOST-SUFFIX,www.xicons.org,Geosite-gfw
 HOST-SUFFIX,www.zensur.freerk.com,Geosite-gfw
+HOST-SUFFIX,www3.nhk.or.jp,Geosite-gfw
 HOST-SUFFIX,wxw.cat,Geosite-gfw
 HOST-SUFFIX,wxw.moe,Geosite-gfw
 HOST-SUFFIX,x-art.com,Geosite-gfw
@@ -4377,6 +4417,7 @@ HOST-SUFFIX,yizhihongxing.com,Geosite-gfw
 HOST-SUFFIX,yobit.net,Geosite-gfw
 HOST-SUFFIX,yobt.tv,Geosite-gfw
 HOST-SUFFIX,yogichen.org,Geosite-gfw
+HOST-SUFFIX,yomiuri.co.jp,Geosite-gfw
 HOST-SUFFIX,you-get.org,Geosite-gfw
 HOST-SUFFIX,you.com,Geosite-gfw
 HOST-SUFFIX,youjizz.com,Geosite-gfw

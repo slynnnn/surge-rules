@@ -1,6 +1,6 @@
 # clash/extended/gfwlist.list — 由 surge-rules 自动转换（源：rules/extended/gfwlist.txt）
 
-# ── 域名集（4421 条）──
+# ── 域名集（4462 条）──
 DOMAIN,000webhost.com
 DOMAIN,0rz.tw
 DOMAIN,1-apple.com.tw
@@ -203,6 +203,7 @@ DOMAIN,aniscartujo.com
 DOMAIN,annas-archive.gd
 DOMAIN,annas-archive.gl
 DOMAIN,annas-archive.pk
+DOMAIN,anntw.com
 DOMAIN,anobii.com
 DOMAIN,anonfiles.com
 DOMAIN,anonymouse.org
@@ -286,6 +287,7 @@ DOMAIN,asianfanfics.com
 DOMAIN,asiansexdiary.com
 DOMAIN,asiaone.com
 DOMAIN,asiasociety.org
+DOMAIN,asiatimes.com
 DOMAIN,ask.com
 DOMAIN,askstudent.com
 DOMAIN,askynz.net
@@ -540,10 +542,12 @@ DOMAIN,bullog.org
 DOMAIN,bullogger.com
 DOMAIN,bumingbai.net
 DOMAIN,bunbunhk.com
+DOMAIN,bunshun.jp
 DOMAIN,busayari.com
 DOMAIN,business-humanrights.org
 DOMAIN,business.page
 DOMAIN,businessinsider.com
+DOMAIN,businessinsider.jp
 DOMAIN,businesstoday.com.tw
 DOMAIN,busu.org
 DOMAIN,buygpt.pro
@@ -625,6 +629,7 @@ DOMAIN,cdn.seatguru.com
 DOMAIN,cdn.softlayer.net
 DOMAIN,cdn.statically.io
 DOMAIN,cdninstagram.com
+DOMAIN,cdns.com.tw
 DOMAIN,cdp1998.org
 DOMAIN,cdp2006.org
 DOMAIN,cdpeu.org
@@ -666,6 +671,8 @@ DOMAIN,chenpokongvip.com
 DOMAIN,chenshan20042005.wordpress.com
 DOMAIN,cherrysave.com
 DOMAIN,chhongbi.org
+DOMAIN,chiangraitimes.com
+DOMAIN,chibanippo.co.jp
 DOMAIN,chii.in
 DOMAIN,china-mmm.net
 DOMAIN,china-review.com.ua
@@ -723,6 +730,7 @@ DOMAIN,chromecast.com
 DOMAIN,chromeexperiments.com
 DOMAIN,chromestatus.com
 DOMAIN,cht.com.tw
+DOMAIN,chugoku-np.co.jp
 DOMAIN,ci-en.jp
 DOMAIN,cia.gov
 DOMAIN,cici.com
@@ -778,6 +786,7 @@ DOMAIN,cna.com.tw
 DOMAIN,cnbbnews.wordpress.com
 DOMAIN,cnbeta.com.tw
 DOMAIN,cnd.org
+DOMAIN,cnews.com.tw
 DOMAIN,cnnews.chosun.com
 DOMAIN,cnpolitics.org
 DOMAIN,cnyes.com
@@ -943,6 +952,7 @@ DOMAIN,devio.us
 DOMAIN,devpn.com
 DOMAIN,devv.ai
 DOMAIN,dh.net
+DOMAIN,diamond.jp
 DOMAIN,diaoyuislands.org
 DOMAIN,digiland.tw
 DOMAIN,digisfera.com
@@ -1461,6 +1471,7 @@ DOMAIN,glass8.eu
 DOMAIN,global.bing.com
 DOMAIN,global.ssl.fastly.net
 DOMAIN,globaljihad.net
+DOMAIN,globalnewstv.com.tw
 DOMAIN,globalrescue.net
 DOMAIN,globalvoices.org
 DOMAIN,globalvoicesonline.org
@@ -1768,6 +1779,7 @@ DOMAIN,guaguass.com
 DOMAIN,guangming.com.my
 DOMAIN,guishan.org
 DOMAIN,gumroad.com
+DOMAIN,gunosy.com
 DOMAIN,gunsamerica.com
 DOMAIN,gutteruncensored.com
 DOMAIN,gvlib.com
@@ -1874,6 +1886,7 @@ DOMAIN,hmvdigital.ca
 DOMAIN,hmvdigital.com
 DOMAIN,hnjhj.com
 DOMAIN,hojemacau.com.mo
+DOMAIN,hokkaido-np.co.jp
 DOMAIN,hola.com
 DOMAIN,hola.org
 DOMAIN,hole.thu.monster
@@ -1951,6 +1964,7 @@ DOMAIN,hybrid-analysis.com
 DOMAIN,hyperbeam.com
 DOMAIN,hyperrate.com
 DOMAIN,hypothes.is
+DOMAIN,i-meihua.com
 DOMAIN,i.111666.best
 DOMAIN,i.lithium.com
 DOMAIN,i2p2.de
@@ -2093,6 +2107,7 @@ DOMAIN,iwara.tv
 DOMAIN,ixquick.com
 DOMAIN,iyouport.com
 DOMAIN,iyouport.org
+DOMAIN,j-cast.com
 DOMAIN,j.mp
 DOMAIN,jable.tv
 DOMAIN,jamestown.org
@@ -2114,6 +2129,7 @@ DOMAIN,javhuge.com
 DOMAIN,javlibrary.com
 DOMAIN,javmobile.net
 DOMAIN,javseen.com
+DOMAIN,jbpress.ismedia.jp
 DOMAIN,jcpenney.com
 DOMAIN,jex.com
 DOMAIN,jgoodies.com
@@ -2160,6 +2176,7 @@ DOMAIN,kagyuoffice.org
 DOMAIN,kagyuoffice.org.tw
 DOMAIN,kakao.com
 DOMAIN,kanald.com.tr
+DOMAIN,kanaloco.jp
 DOMAIN,kannewyork.com
 DOMAIN,kanshifang.com
 DOMAIN,kantie.org
@@ -2197,6 +2214,7 @@ DOMAIN,kk-whys.co.jp
 DOMAIN,kkbox.com
 DOMAIN,kknews.cc
 DOMAIN,knowyourmeme.com
+DOMAIN,kobe-np.co.jp
 DOMAIN,kobo.com
 DOMAIN,kobobooks.com
 DOMAIN,kompozer.net
@@ -2216,6 +2234,7 @@ DOMAIN,kurtmunger.com
 DOMAIN,kwcg.ca
 DOMAIN,kwongwah.com.my
 DOMAIN,kxsw.life
+DOMAIN,kyoto-np.co.jp
 DOMAIN,kzaobao.com
 DOMAIN,kzeng.info
 DOMAIN,lab.skk.moe
@@ -2357,6 +2376,7 @@ DOMAIN,madrau.com
 DOMAIN,madthumbs.com
 DOMAIN,mahjongsoul.com
 DOMAIN,main-ecnpaper-economist.content.pugpig.com
+DOMAIN,mainichi.jp
 DOMAIN,maiplus.com
 DOMAIN,makemymood.com
 DOMAIN,mandiant.com
@@ -2618,7 +2638,9 @@ DOMAIN,newhighlandvision.com
 DOMAIN,newindianexpress.com
 DOMAIN,newmitbbs.com
 DOMAIN,news.ebc.net.tw
+DOMAIN,news.livedoor.com
 DOMAIN,news.mt.co.kr
+DOMAIN,news.ntv.co.jp
 DOMAIN,news.seehua.com
 DOMAIN,news.tvbs.com.tw
 DOMAIN,news.ycombinator.com
@@ -2626,8 +2648,10 @@ DOMAIN,news1.kr
 DOMAIN,news18.com
 DOMAIN,newsancai.com
 DOMAIN,newsblur.com
+DOMAIN,newsdig.tbs.co.jp
 DOMAIN,newshub.co.nz
 DOMAIN,newsmax.com
+DOMAIN,newspicks.com
 DOMAIN,newstamago.com
 DOMAIN,newstapa.org
 DOMAIN,newstatesman.com
@@ -2657,6 +2681,7 @@ DOMAIN,nic.cz.cc
 DOMAIN,nic.gov
 DOMAIN,nicoseiga.jp
 DOMAIN,nicovideo.jp
+DOMAIN,nifty.com
 DOMAIN,nightswatch.top
 DOMAIN,nikke-en.com
 DOMAIN,nikke-jp.com
@@ -2665,6 +2690,7 @@ DOMAIN,nikke.hotcool.tw
 DOMAIN,nikkei.com
 DOMAIN,ninjaproxy.ninja
 DOMAIN,nirsoft.net
+DOMAIN,nishinippon.co.jp
 DOMAIN,nitter.cc
 DOMAIN,nitter.net
 DOMAIN,niu.moe
@@ -2741,6 +2767,7 @@ DOMAIN,ok.ru
 DOMAIN,okayfreedom.com
 DOMAIN,okcoin.com
 DOMAIN,okex.com
+DOMAIN,okinawatimes.co.jp
 DOMAIN,okk.tw
 DOMAIN,oklink.com
 DOMAIN,okpool.me
@@ -2906,6 +2933,7 @@ DOMAIN,pinterest.nz
 DOMAIN,pinterest.ph
 DOMAIN,pinterest.pt
 DOMAIN,pinterest.se
+DOMAIN,pinview.com.tw
 DOMAIN,pixeldrain.com
 DOMAIN,pixelqi.com
 DOMAIN,pixiv.net
@@ -2975,6 +3003,7 @@ DOMAIN,premproxy.com
 DOMAIN,presentation.new
 DOMAIN,presentationzen.com
 DOMAIN,president.ir
+DOMAIN,president.jp
 DOMAIN,presidentlee.tw
 DOMAIN,prestige-av.com
 DOMAIN,primevideo.com
@@ -3309,9 +3338,11 @@ DOMAIN,slickvpn.com
 DOMAIN,slides.com
 DOMAIN,slides.new
 DOMAIN,slideshare.net
+DOMAIN,slownews.com
 DOMAIN,slutmoonbeam.com
 DOMAIN,sm-miracle.com
 DOMAIN,smartdnsproxy.com
+DOMAIN,smartnews.com
 DOMAIN,smh.com.au
 DOMAIN,smn.news
 DOMAIN,snapseed.com
@@ -3491,6 +3522,7 @@ DOMAIN,taiwanhot.net
 DOMAIN,taiwanjustice.net
 DOMAIN,taiwanncf.org.tw
 DOMAIN,taiwannews.com.tw
+DOMAIN,taiwantimes.com.tw
 DOMAIN,taiwantoday.tw
 DOMAIN,taiwantt.org.tw
 DOMAIN,talkatone.com
@@ -3505,6 +3537,7 @@ DOMAIN,tapanwap.com
 DOMAIN,tapatalk.com
 DOMAIN,taptap.io
 DOMAIN,tardigrade.io
+DOMAIN,taronews.tw
 DOMAIN,tarr.uspto.gov
 DOMAIN,taup.net
 DOMAIN,taweet.com
@@ -3546,6 +3579,9 @@ DOMAIN,tfiflve.com
 DOMAIN,tg-me.com
 DOMAIN,tg.dev
 DOMAIN,tgstat.com
+DOMAIN,thaiexaminer.com
+DOMAIN,thaipbsworld.com
+DOMAIN,thaipublica.org
 DOMAIN,the-sun.com
 DOMAIN,theatlantic.com
 DOMAIN,theatrum-belli.com
@@ -3696,6 +3732,7 @@ DOMAIN,togetter.com
 DOMAIN,token.im
 DOMAIN,tokenlon.im
 DOMAIN,tokenplus.app
+DOMAIN,tokyo-np.co.jp
 DOMAIN,tokyo-porn-tube.com
 DOMAIN,tokyocn.com
 DOMAIN,tomp3.cc
@@ -3835,6 +3872,7 @@ DOMAIN,twt.tl
 DOMAIN,twtkr.com
 DOMAIN,twttr.com
 DOMAIN,tx.me
+DOMAIN,txbiz.tv-tokyo.co.jp
 DOMAIN,tybio.com.tw
 DOMAIN,tycool.com
 DOMAIN,typepad.com
@@ -4080,6 +4118,7 @@ DOMAIN,weights.com
 DOMAIN,weijingsheng.org
 DOMAIN,weiming.info
 DOMAIN,weisuo.ws
+DOMAIN,welib.gl
 DOMAIN,welt.de
 DOMAIN,wemigrate.org
 DOMAIN,wengewang.org
@@ -4218,6 +4257,7 @@ DOMAIN,www.wan-press.org
 DOMAIN,www.websnapr.com
 DOMAIN,www.xicons.org
 DOMAIN,www.zensur.freerk.com
+DOMAIN,www3.nhk.or.jp
 DOMAIN,wxw.cat
 DOMAIN,wxw.moe
 DOMAIN,x-art.com
@@ -4324,6 +4364,7 @@ DOMAIN,yizhihongxing.com
 DOMAIN,yobit.net
 DOMAIN,yobt.tv
 DOMAIN,yogichen.org
+DOMAIN,yomiuri.co.jp
 DOMAIN,you-get.org
 DOMAIN,you.com
 DOMAIN,youjizz.com
